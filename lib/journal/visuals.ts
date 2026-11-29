@@ -168,7 +168,7 @@ export const journalVisuals: Record<string, VisualDirection> = {
     ],
     detailTitle: "Let the layers do different jobs.",
     detailText:
-      "Twilight's genuine installation shows the visual difference between a translucent inner layer and a heavier outer curtain. Use that material relationship as a discussion point. It is not a claim that this photograph documents a rectangular panoramic installation.",
+      "The Hemel Hempstead detail shows how deeper folds gather into a tieback. Use it to consider cloth volume and the leading edge, not as evidence of a panoramic installation. The separate Twilight image below illustrates the visual relationship between a voile and a heavier outer layer.",
     dressingTitle: "Protect the view and the operating route.",
     dressingSteps: [
       "Before opening a door or moving curtains, check the resting cloth and any reachable tiebacks.",

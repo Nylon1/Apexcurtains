@@ -38,7 +38,7 @@ Before operating a moving curtain, release tiebacks and check that chairs, pets 
 
 ## Let the layers do different jobs.
 
-Twilight's genuine installation shows the visual difference between a translucent inner layer and a heavier outer curtain. Use that material relationship as a discussion point. It is not a claim that this photograph documents a rectangular panoramic installation.
+The Hemel Hempstead detail shows how deeper folds gather into a tieback. Use it to consider cloth volume and the leading edge, not as evidence of a panoramic installation. The separate Twilight image below illustrates the visual relationship between a voile and a heavier outer layer.
 
 Photo reference: Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.
 
