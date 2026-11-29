@@ -97,8 +97,9 @@ export default function CurvedWindowPage() {
             width={1536}
             height={1024}
             alt="AI-generated architectural concept: ivory curtains and a separate voile at a curved glazed wall; not an Apex installation"
-            sizes="(max-width: 900px) 100vw, 64vw"
-            preload
+            sizes="(max-width: 900px) 90vw, 52vw"
+            loading="eager"
+            fetchPriority="high"
           />
           <figcaption>
             Architectural concept · AI-generated illustration, not an Apex
