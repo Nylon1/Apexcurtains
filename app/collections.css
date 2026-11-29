@@ -169,7 +169,8 @@
   color: #263c35;
   padding: 80px max(24px, calc((100vw - 1200px) / 2));
 }
-.reading-room > h2 {
+/* Shared public typography must win regardless of route stylesheet order. */
+:where(.reading-room) > h2 {
   font-size: clamp(2.8rem, 4vw, 4.5rem);
   line-height: 1.1;
   max-width: 800px;
@@ -185,7 +186,7 @@
   height: 300px;
   object-fit: cover;
 }
-.reading-grid h3 {
+:where(.reading-grid) h3 {
   font:
     400 1.8rem/1.25 Georgia,
     serif;

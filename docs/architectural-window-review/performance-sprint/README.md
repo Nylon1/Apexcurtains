@@ -2,11 +2,11 @@
 
 29 November 2026 · Draft PR #58 · Production unchanged
 
-**The approved design and content are frozen. The mobile LCP acceptance requirement is not yet met. This candidate is not ready to merge.**
+**The approved design and content are frozen. The original simulated-mobile LCP gate remains unmet, although directly throttled Chrome runs are below 2.5 seconds. This candidate requires performance review before merging.**
 
-[Homepage preview](https://apexcurtains-43nc-e2kpncs3k-hamzas-projects-4ef62f35.vercel.app/?_vercel_share=nahiHboQHz4YoCKFHePPx27t2BGWQ7mH) · [Curved guide](https://apexcurtains-43nc-e2kpncs3k-hamzas-projects-4ef62f35.vercel.app/curved-window-curtains?_vercel_share=nahiHboQHz4YoCKFHePPx27t2BGWQ7mH) · [Library](https://apexcurtains-43nc-e2kpncs3k-hamzas-projects-4ef62f35.vercel.app/window-types?_vercel_share=nahiHboQHz4YoCKFHePPx27t2BGWQ7mH) · [PR #58](https://github.com/Nylon1/Apexcurtains/pull/58)
+[Current preview links and final checks in PR #58](https://github.com/Nylon1/Apexcurtains/pull/58)
 
-Verified application commit: `ca102e18662e0c47ef8dde309f06581c670c168d`. Subsequent commits add measurement and review evidence only. The protected preview share link expires **30 November 2026, 11:14:53 UTC**. Repository screenshots remain available after expiry.
+Performance checkpoint: `ca102e18662e0c47ef8dde309f06581c670c168d`. A final regression correction restores the existing advice reading-room typography by reducing two legacy CSS selectors' specificity; it does not change the homepage or architectural guides. The PR body links the final protected preview and its access expiry. Repository screenshots remain available after preview access expires.
 
 ## Focused changes retained
 
@@ -62,6 +62,8 @@ All six candidate applied runs were below 2.5s, with CLS 0, accessibility 100 an
 
 The applied Curved trace makes the distinction concrete: its hero completed at approximately 1.829s and painted at 1.977s, while the two largest framework scripts finished around 3.171s and 3.187s. The actual hero paint did **not** wait for those scripts. Further work should validate the hosted release on a fixed mobile device/network and investigate the model's dependency attribution, rather than assuming that all framework startup time blocks the photograph or compressing it again. This sprint does not remove the original gate or redefine the target to select the better result.
 
+This discrepancy is consistent with Lighthouse's [open investigation into non-blocking requests entering the simulated LCP graph](https://github.com/GoogleChrome/lighthouse/issues/17436). That is an inference, not proof that every above-target result is a tooling error. The [official throttling documentation](https://github.com/GoogleChrome/lighthouse/blob/main/docs/throttling.md) distinguishes modeled and directly applied runs. Lighthouse 13.6.0 was verified as the latest stable release during the review; the benchmark was not changed to an unreleased version.
+
 ## What the traces establish
 
 1. **CSS and initial layout:** route-specific styles were unnecessarily shared. Scoping them reduces transfer and improves first paint. The page still contains substantial shared utility/editorial CSS. Diagnostic off-screen containment and hiding below-fold content reduced layout work but did not meet the LCP budget; these experiments are not shipped.
@@ -85,6 +87,7 @@ The retained changes are based on the installed Next.js 16.4.6 documentation and
 - [Hosted checks](hosted-checks.json): candidate preview, all eleven routes, images, diagrams, canonicals, sitemap entries, consultation prefill, homepage scenes, print behaviour, gallery and original quotation entry passed.
 - [Visual parity](visual-parity.json): comparison of computed typography, positions, sizes, image crops and colours on eight key routes at desktop/mobile widths recorded zero differences from the approved baseline. Opening screenshots below were visually inspected.
 - [Deferred component checks](deferred-checks.json): opening the design resources, fabric quiz and room visualiser, changing the voile, following its enquiry handoff, operating curtain/voile demonstrations and playing the homepage film passed at 390 and 1440px. Computed quiz and visualiser styles match the approved version.
+- [Legacy CSS-owner checks](css-owner-parity.json): advice and curtain-design guide compared against the approved hosted baseline at 390 and 1440px. This caught a reading-room font/line-height regression from stylesheet ordering. Reducing the legacy heading selectors' specificity restored the shared public typography; all four comparisons then matched. The final production build passed again.
 
 **Existing accessibility finding:** the older, expanded fabric-personality quiz has colour-contrast failures on both the approved baseline and candidate. Exact axe node counts vary across runs; computed text styles and dimensions match. These are recorded in the deferred-component evidence and were not concealed by the architectural checks. The quiz is not redesigned in this performance-only sprint. With that disclosure closed, the tested homepage and deferred visualiser show no axe A/AA violations.
 
