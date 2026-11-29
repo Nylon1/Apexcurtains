@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
+import ArchitecturalHero from "@/components/architectural-windows/ArchitecturalHero";
+import FinishedArrangement from "@/components/architectural-windows/FinishedArrangement";
 import {
   ArchitecturalBreadcrumb,
   ArchitecturalConsultation,
   Chapter,
   PortfolioDetail,
 } from "@/components/architectural-windows/Editorial";
+import TrackDetail from "@/components/architectural-windows/TrackDetail";
 import CurvePlan from "@/components/architectural-windows/CurvePlan";
 import SupportSection from "@/components/architectural-windows/SupportSection";
 import {
@@ -68,45 +70,15 @@ export default function CurvedWindowPage() {
       <div className="aw-wrap">
         <ArchitecturalBreadcrumb current="Curved window curtains" />
       </div>
-      <section className="aw-hero aw-wrap">
-        <div className="aw-hero-copy">
-          <p className="aw-kicker">Curved window curtains / 01</p>
-          <h1>
-            Curtains that follow
-            <br />
-            <em>the architecture.</em>
-          </h1>
-          <p className="aw-lead">
-            Specialist curtain systems for curved glazing. The track, the
-            movement and the finished folds, considered together.
-          </p>
-          <Link
-            className="aw-button"
-            href="/architectural-curtain-project-planner?window=curved"
-          >
-            Discuss your curved window ↗
-          </Link>
-          <p className="aw-hero-note">
-            An initial guide price, followed by a complimentary home
-            consultation for measurements and fabric selection.
-          </p>
-        </div>
-        <figure className="aw-hero-image">
-          <Image
-            src="/architectural-windows/curved-concept.webp"
-            width={1536}
-            height={1024}
-            alt="AI-generated architectural concept: ivory curtains and a separate voile at a curved glazed wall; not an Apex installation"
-            sizes="(max-width: 900px) 90vw, 52vw"
-            loading="eager"
-            fetchPriority="high"
-          />
-          <figcaption>
-            Architectural concept · AI-generated illustration, not an Apex
-            installation.
-          </figcaption>
-        </figure>
-      </section>
+      <ArchitecturalHero
+        id="curved"
+        eyebrow="Curved window curtains / 01"
+        title="Curtains that follow"
+        accent="the architecture."
+        introduction="Specialist curtain systems for curved glazing. The track, the movement and the finished folds, considered together."
+        alt="Ivory curtains and a separate voile at a curved glazed wall"
+        layout="split"
+      />
       <nav className="aw-jump aw-wrap" aria-label="In this guide">
         <a href="#understanding">The window</a>
         <a href="#movement">Movement</a>
@@ -177,7 +149,17 @@ export default function CurvedWindowPage() {
               travel or stacking capacity.
             </p>
           </div>
-          <CurvePlan />
+          <div className="aw-diagram-pair">
+            <CurvePlan />
+            <FinishedArrangement
+              kind="curve"
+              notes={[
+                "Paired curtains frame the view. The finished folds occupy space in front of the glazing unless the track extends beyond it.",
+                "The closed cloth follows the room-side route. This simplified perspective does not establish overlaps, light seals or a motor specification.",
+                "A one-way draw concentrates the fabric at one end. Confirm that this larger stack is compatible with the route and nearby doors.",
+              ]}
+            />
+          </div>
         </div>
       </section>
 
@@ -207,6 +189,14 @@ export default function CurvedWindowPage() {
             tailored top; pencil pleats offer a gathered appearance. None
             removes the need to assess fold depth and stack size on the actual
             curve.
+          </p>
+          <h3>Colour in changing light</h3>
+          <p>
+            Warm ivory can soften dark frames; olive, clay or deeper tones can
+            make the curved wall a deliberate feature. Compare samples against
+            the glazing in daylight and under evening lighting. A pale voile
+            changes the perceived colour of an outer curtain, while a coloured
+            lining also changes the view from outside.
           </p>
           <h3>Balance fullness and weight</h3>
           <p>
@@ -274,6 +264,26 @@ export default function CurvedWindowPage() {
               Apex supplies Forest curtain systems. These published capabilities
               guide selection; the suitability of an individual installation
               still depends on its complete specification.
+            </p>
+          </div>
+          <TrackDetail />
+          <div className="aw-radius-note">
+            <h3>A bend radius is not the width of the window</h3>
+            <p>
+              Radius describes how tightly a track turns. A short corner bend
+              and a continuously curved rail are different manufacturing
+              conditions. Forest’s KS and CS continuous-curve drawings label a
+              minimum diameter; the Shuttle series drawing labels a minimum
+              radius. Those dimensions are not interchangeable. Each layer
+              follows its own offset curve, so a voile and outer curtain cannot
+              simply share one surveyed radius.
+            </p>
+            <p>
+              Use the linked profile drawings when preparing a design brief. The
+              supplier must confirm the selected rail, bending method and
+              complete route before fabrication; a published bend figure does
+              not establish clearance for moving folds or a recessed
+              installation.
             </p>
           </div>
           <div className="aw-track-table">

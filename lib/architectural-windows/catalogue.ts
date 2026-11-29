@@ -9,6 +9,7 @@ export type WindowGeometry =
   | "triple"
   | "atrium"
   | "stair"
+  | "oversized"
   | "wide"
   | "facade"
   | "curve"
@@ -25,8 +26,7 @@ export type WindowEntry = {
   linkLabel?: string;
 };
 
-// Published routes only. The nine future guides use clearly named existing guidance
-// until the Curved reference is approved; they are not placeholder landing pages.
+// Existing categories retain their URLs; the architectural collection adds distinct guides.
 export const windowCatalogue: WindowEntry[] = [
   {
     id: "apex",
@@ -66,9 +66,7 @@ export const windowCatalogue: WindowEntry[] = [
     family: ["Shaped"],
     geometry: "arch",
     description: "Preserve the arch or cover the whole opening.",
-    href: "/curtain-tracks",
-    forthcoming: true,
-    linkLabel: "Read the track guide",
+    href: "/arched-window-curtains",
   },
   {
     id: "heritage-gothic",
@@ -76,9 +74,7 @@ export const windowCatalogue: WindowEntry[] = [
     family: ["Shaped"],
     geometry: "gothic",
     description: "Pointed arches, historic fabric and sensitive fixing.",
-    href: "/curtain-tracks",
-    forthcoming: true,
-    linkLabel: "Read the track guide",
+    href: "/heritage-gothic-window-curtains",
   },
   {
     id: "double-height",
@@ -94,9 +90,7 @@ export const windowCatalogue: WindowEntry[] = [
     family: ["Tall"],
     geometry: "triple",
     description: "Coordinate multiple levels, access and fabric weight.",
-    href: "/tall-window-curtains",
-    forthcoming: true,
-    linkLabel: "Explore tall curtains",
+    href: "/triple-height-window-curtains",
   },
   {
     id: "atrium",
@@ -104,9 +98,7 @@ export const windowCatalogue: WindowEntry[] = [
     family: ["Tall", "Wide"],
     geometry: "atrium",
     description: "Glazed internal volumes with several users and levels.",
-    href: "/high-level-curtain-installation",
-    forthcoming: true,
-    linkLabel: "Explore high-level installation",
+    href: "/atrium-window-curtains",
   },
   {
     id: "stairwell",
@@ -114,9 +106,7 @@ export const windowCatalogue: WindowEntry[] = [
     family: ["Tall"],
     geometry: "stair",
     description: "Keep movement, stairs and future access clear.",
-    href: "/tall-window-curtains",
-    forthcoming: true,
-    linkLabel: "Explore tall curtains",
+    href: "/stairwell-window-curtains",
   },
   {
     id: "panoramic",
@@ -124,9 +114,7 @@ export const windowCatalogue: WindowEntry[] = [
     family: ["Wide"],
     geometry: "wide",
     description: "Balance broad views with practical stacking space.",
-    href: "/large-window-curtains",
-    forthcoming: true,
-    linkLabel: "Explore large windows",
+    href: "/panoramic-window-curtains",
   },
   {
     id: "glass-facade",
@@ -134,15 +122,13 @@ export const windowCatalogue: WindowEntry[] = [
     family: ["Tall", "Wide"],
     geometry: "facade",
     description: "Coordinate curtains with the building envelope.",
-    href: "/oversized-architectural-curtains",
-    forthcoming: true,
-    linkLabel: "Explore oversized curtains",
+    href: "/glass-facade-curtains",
   },
   {
     id: "oversized",
     title: "Oversized",
     family: ["Tall", "Wide"],
-    geometry: "wide",
+    geometry: "oversized",
     description: "Consider scale, construction and operation together.",
     href: "/oversized-architectural-curtains",
   },
@@ -160,9 +146,7 @@ export const windowCatalogue: WindowEntry[] = [
     family: ["Wide", "Curved"],
     geometry: "corner",
     description: "One continuous route or two independent curtains.",
-    href: "/curtain-tracks",
-    forthcoming: true,
-    linkLabel: "Read the track guide",
+    href: "/corner-window-curtains",
   },
   {
     id: "wraparound",
@@ -170,9 +154,7 @@ export const windowCatalogue: WindowEntry[] = [
     family: ["Wide", "Curved"],
     geometry: "wrap",
     description: "Several elevations, opening zones and return bends.",
-    href: "/oversized-architectural-curtains",
-    forthcoming: true,
-    linkLabel: "Explore oversized curtains",
+    href: "/wraparound-window-curtains",
   },
   {
     id: "barn",

@@ -1,6 +1,8 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
+import { directoryPhotography } from "@/lib/architectural-windows/photography";
 import {
   windowCatalogue,
   type WindowFamily,
@@ -60,13 +62,33 @@ export default function WindowDirectory() {
             key={item.id}
             hidden={filter !== "All" && !item.family.includes(filter)}
           >
-            <WindowGeometry kind={item.geometry} />
-            <h3>{item.title}</h3>
-            <p>{item.description}</p>
-            {item.forthcoming && <small>Dedicated guide in preparation</small>}
-            <Link className="aw-text-link" href={item.href}>
-              {item.linkLabel || `Explore ${item.title.toLowerCase()} curtains`}{" "}
-              <span aria-hidden="true">↗</span>
+            <Link className="aw-window-card" href={item.href} prefetch={false}>
+              <div className="aw-card-photo">
+                <Image
+                  src={directoryPhotography[item.id].src}
+                  alt={directoryPhotography[item.id].alt}
+                  width={768}
+                  height={512}
+                  sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw"
+                />
+                <span>{directoryPhotography[item.id].label}</span>
+              </div>
+              <div className="aw-card-body">
+                <div className="aw-card-sketch">
+                  <WindowGeometry kind={item.geometry} />
+                </div>
+                <p className="aw-kicker">{item.family.join(" / ")}</p>
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+                {item.forthcoming && (
+                  <small>Dedicated guide in preparation</small>
+                )}
+                <span className="aw-text-link">
+                  {item.linkLabel ||
+                    `Explore ${item.title.toLowerCase()} curtains`}{" "}
+                  <span aria-hidden="true">↗</span>
+                </span>
+              </div>
             </Link>
           </article>
         ))}

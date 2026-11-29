@@ -2,6 +2,16 @@
 
 29 November 2026
 
+## Complete collection refinement
+
+The nine additional architectural concepts are recorded with original generation prompts and source paths in [concept-assets.json](concept-assets.json). Each is an original AI-generated illustration, visibly labelled as a concept, never inserted into the 31-project portfolio or presented as a completed Apex installation. The ten hero concepts have 768, 1280 and 1536px AVIF sources plus a WebP fallback. The Curved mobile AVIF is 38,042 bytes; the original WebP remains available for fallback and social previews.
+
+Existing Forest CS product imagery (`public/atelier-products/forest-cs-white.webp`) is reused for the track detail, with a link to the official CS brochure and a caption stating that it is not an approved project assembly. No generated technical product photograph is used.
+
+Each new guide resolves genuine project photographs through the existing portfolio records. Its caption states the specific transferable evidence and does not claim a completed installation of the new window category. Film on the triple-height, atrium and stairwell guides is explicitly described as existing tall-window/voile work, not evidence of those newly illustrated architectures. Existing project records and the 31-project portfolio are unchanged.
+
+The additional SVG studies cover panoramic door/stack planning, continuous versus separate corner tracks, wraparound opening zones, façade support interfaces, three-level access, arch treatment alternatives, atrium circulation, stair routes and heritage stand-off space. A separate room-side illustration offers open/closed and, where appropriate, single-stack positions. These illustrations do not predict actual stack size or certify any fixing, bend, motor or recess arrangement.
+
 ## Concept hero
 
 `public/architectural-windows/curved-concept.webp` — 1536 × 1024, 251,490 bytes. Original AI-generated architectural illustration; not an Apex installation. Labelled in visible caption, image alt and Open Graph alt. It is not added to the project portfolio or used as proof of a completed curved installation.

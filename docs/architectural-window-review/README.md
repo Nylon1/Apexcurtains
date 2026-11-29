@@ -1,75 +1,62 @@
-# Architectural Window Library & Curved reference
+# Architectural Window Library — complete collection review
 
-**Review edition · 29 November 2026 · Production unchanged**
+**29 November 2026 · Draft PR #58 · Production unchanged**
 
-This is the first approval stage of the ten-page expansion. Review the library, the complete Curved page and its shared components before authorising the other nine guides. The main homepage feature is deliberately deferred until all ten pages are approved and ready.
+The approved pine/ivory editorial direction has been refined, and the latest instruction to develop the remaining nine guides has been implemented. This review covers the existing `/window-types` library and all ten architectural window guides. The major homepage feature remains deferred until the complete collection is approved.
 
-## Hosted preview and pull request
+[Draft pull request #58](https://github.com/Nylon1/Apexcurtains/pull/58)
 
-[Draft PR #58](https://github.com/Nylon1/Apexcurtains/pull/58) · application commit `c64a45a9f53cf55ed3496789102ebff330315be5`.
+## Visual review
 
-- [Open the Architectural Window Library preview](https://apexcurtains-43nc-3uvft0a95-hamzas-projects-4ef62f35.vercel.app/window-types?_vercel_share=dj7LJirb3C0yKUkGxb9dhzWh9qsjr04d)
-- [Open the Curved Window Curtains preview](https://apexcurtains-43nc-3uvft0a95-hamzas-projects-4ef62f35.vercel.app/curved-window-curtains?_vercel_share=dj7LJirb3C0yKUkGxb9dhzWh9qsjr04d)
+Photography now starts 234–254px from the top of a 390px screen, before the introductory paragraph. Consultation remains prominent. The directory combines architectural photographs and individual glazing/curtain illustrations; each whole card is a single keyboard-accessible link. Shaped, Tall, Wide and Curved filters retain the full directory in initial server HTML.
 
-The temporary review link was verified in a fresh browser without a Vercel login and expires **30 November 2026 at 08:47 UTC**. Existing deployment protection remains enabled. Screenshots below remain available after the share link expires.
+The guides use three editorial hero arrangements and different section priorities. Each has an individual architectural concept, original window-specific guidance, alternative arrangements, cloth/lining/heading discussion, existing Forest product detail, a dedicated technical study, room-side open/closed/stacked illustrations and relevant genuine portfolio evidence. Concepts and real installations are explicitly separated. No project records were duplicated.
 
-All GitHub CI steps passed for the application commit, including repository lint, production build, healthcare, Atelier, enquiry, SEO and regression suites: [CI run](https://github.com/Nylon1/Apexcurtains/actions/runs/46248959651). Vercel preview status is Ready. No merge or production deployment was performed. The production baseline remains `9e226c24e0a093b61aa8abd6d9b89d82b496d048`.
-
-## Review material
-
-- [Existing-resource audit, individual category research and technical boundaries](audit-and-research.md)
-- [Manufacturer source verification and hashes](source-verification.json)
-- [Photography, concept imagery and drawing provenance](asset-provenance.md)
-- [Live-site audit evidence](live-audit.json)
-- [Responsive, accessibility, metadata and no-JavaScript checks](browser-checks.json)
-- [Planner, film and internal-link checks](functional-checks.json)
-- [Hosted preview, canonical and enquiry-context verification](preview-verification.json)
-- [Hosted mobile accessibility and interaction checks](hosted-browser-checks.json)
-- [Mobile Lighthouse lab results](performance-checks.json)
-
-| View | Desktop | Mobile |
+| Page | Desktop | Mobile |
 | --- | --- | --- |
-| Architectural Window Library | [Opening](library-desktop-opening.jpg) · [Full page](library-desktop.jpg) | [Opening](library-mobile-opening.jpg) · [Full page](library-mobile.jpg) |
-| Curved Window Curtains | [Opening](curved-desktop-opening.jpg) · [Full page](curved-desktop.jpg) | [Opening](curved-mobile-opening.jpg) · [Full page](curved-mobile.jpg) |
-| Interactive curved plan | [Diagram](curved-desktop-diagram.jpg) | [Diagram with readable numbered key](curved-mobile-diagram.jpg) |
-| Existing live directory | [Before](live-library-desktop.jpg) | [Before](live-library-mobile.jpg) |
+| Architectural Window Library | [Opening](refinement/window-types-desktop-opening.jpg) · [Full page](refinement/window-types-desktop.jpg) | [Opening](refinement/window-types-mobile-opening.jpg) · [Full page](refinement/window-types-mobile.jpg) |
+| Curved | [Opening](refinement/curved-window-curtains-desktop-opening.jpg) · [Full page](refinement/curved-window-curtains-desktop.jpg) | [Opening](refinement/curved-window-curtains-mobile-opening.jpg) · [Full page](refinement/curved-window-curtains-mobile.jpg) |
+| Panoramic | [Opening](refinement/panoramic-window-curtains-desktop-opening.jpg) · [Full page](refinement/panoramic-window-curtains-desktop.jpg) | [Opening](refinement/panoramic-window-curtains-mobile-opening.jpg) · [Full page](refinement/panoramic-window-curtains-mobile.jpg) |
+| Corner | [Opening](refinement/corner-window-curtains-desktop-opening.jpg) · [Full page](refinement/corner-window-curtains-desktop.jpg) | [Opening](refinement/corner-window-curtains-mobile-opening.jpg) · [Full page](refinement/corner-window-curtains-mobile.jpg) |
+| Wraparound | [Opening](refinement/wraparound-window-curtains-desktop-opening.jpg) · [Full page](refinement/wraparound-window-curtains-desktop.jpg) | [Opening](refinement/wraparound-window-curtains-mobile-opening.jpg) · [Full page](refinement/wraparound-window-curtains-mobile.jpg) |
+| Glass façade | [Opening](refinement/glass-facade-curtains-desktop-opening.jpg) · [Full page](refinement/glass-facade-curtains-desktop.jpg) | [Opening](refinement/glass-facade-curtains-mobile-opening.jpg) · [Full page](refinement/glass-facade-curtains-mobile.jpg) |
+| Triple-height | [Opening](refinement/triple-height-window-curtains-desktop-opening.jpg) · [Full page](refinement/triple-height-window-curtains-desktop.jpg) | [Opening](refinement/triple-height-window-curtains-mobile-opening.jpg) · [Full page](refinement/triple-height-window-curtains-mobile.jpg) |
+| Arched | [Opening](refinement/arched-window-curtains-desktop-opening.jpg) · [Full page](refinement/arched-window-curtains-desktop.jpg) | [Opening](refinement/arched-window-curtains-mobile-opening.jpg) · [Full page](refinement/arched-window-curtains-mobile.jpg) |
+| Atrium | [Opening](refinement/atrium-window-curtains-desktop-opening.jpg) · [Full page](refinement/atrium-window-curtains-desktop.jpg) | [Opening](refinement/atrium-window-curtains-mobile-opening.jpg) · [Full page](refinement/atrium-window-curtains-mobile.jpg) |
+| Stairwell | [Opening](refinement/stairwell-window-curtains-desktop-opening.jpg) · [Full page](refinement/stairwell-window-curtains-desktop.jpg) | [Opening](refinement/stairwell-window-curtains-mobile-opening.jpg) · [Full page](refinement/stairwell-window-curtains-mobile.jpg) |
+| Heritage & Gothic | [Opening](refinement/heritage-gothic-window-curtains-desktop-opening.jpg) · [Full page](refinement/heritage-gothic-window-curtains-desktop.jpg) | [Opening](refinement/heritage-gothic-window-curtains-mobile-opening.jpg) · [Full page](refinement/heritage-gothic-window-curtains-mobile.jpg) |
 
-## What changed
+- [Desktop collection overview](refinement/desktop-overview.jpg)
+- [Mobile collection overview](refinement/mobile-overview.jpg)
+- [Directory photographs and illustrations](refinement/directory-desktop.jpg) · [Mobile](refinement/directory-mobile.jpg)
+- [Technical and room-side diagram overview](refinement/diagram-overview.jpg)
+- [Curved diagrams on mobile](refinement/curved-diagrams-mobile.jpg)
 
-The established `/window-types` URL now presents a visual architectural directory with Shaped, Tall, Wide and Curved filters. All 18 entries and their links are present in server-rendered HTML. Nine dedicated future guides are explicitly marked in preparation and lead to named existing guidance, not empty new routes.
+## Technical and photographic integrity
 
-`/curved-window-curtains` is the complete reference: a labelled concept interior, substantial original guidance, interactive open/closed/one-way plan, structural/layer section, official Forest references, genuine Norwich material detail, existing motorised-voile film, FAQs and consultation. The concept is not presented as Apex project evidence. Existing portfolio records are reused.
+[Initial audit and category research](audit-and-research.md) · [Manufacturer verification register](source-verification.json) · [Asset provenance](asset-provenance.md) · [Nine new concept generation records](concept-assets.json).
 
-The consultation CTA carries `window=curved` into the existing editable planner shape field. Unknown or repeated query values are ignored. Existing upload validation, privacy, consent, enquiry delivery and idempotency are retained. No new mandatory questions, data store or analytics events were introduced.
+The nine official Forest documents were re-fetched on 29 November and matched their recorded hashes. Published capability statements link to the existing central source register. Bend radius and continuous-curve diameter are distinguished; no single bend figure is represented as universal. The FMS profile annotation discrepancy and unresolved exact assembly dimensions remain withheld. Whole-system weight, geometry, substrate, motor, electrical supply, access and third-party controls require individual assessment.
 
-## Validation
+The diagrams are illustrative education, not construction drawings. No fixing capacity, universal recess, motor clearance or maximum installed curtain height is invented. Heritage consent and high-level access are qualified. No new blinds offering, customer quotation, rating or completed architectural installation is claimed.
 
-- Production build and TypeScript passed after removing stale cross-branch generated types from the build path; those files were preserved outside the repository.
-- Focused ESLint passed on changed application/components/data/tests.
-- Architectural-window tests: 4 passed, including safe query handling, existing enquiry validation and source provenance.
-- Existing architectural enquiry/delivery tests: 8 passed.
-- Existing sitemap tests: 4 passed; SEO foundation: 18 passed; specifier integrity: passed.
-- Existing legacy redirects: 7 passed; visualiser: 11 passed.
-- Existing specialist regression: all 9 passed against a fresh local production server, including rendered authority pages, homepage links, FAQ/schema parity and image references.
-- Browser checks at 1440, 390 and 320 pixels: no horizontal overflow, broken main-content images or JavaScript errors; no detected WCAG A/AA axe violations in either page's main content. Automated checks do not replace assistive-technology review.
-- JavaScript disabled: all 18 directory links and all six Curved FAQs remain available.
-- Mocked planner submission verified prefill, step navigation, customer editing and the final request body. No live enquiry was sent.
-- Existing film playback confirmed, with 720-pixel source width and advancing playback time. Curved-page internal links returned HTTP 200.
+## Validation evidence
 
-The shared React components were reviewed using the Vercel React best-practices checklist: static editorial content stays on the server; only the filter and plan interaction use local client state; stable keys, native buttons, named SVGs, visible focus and reduced-motion handling are retained. The hero is an optimised 251 KB WebP; other imagery is lazy loaded and film preload is disabled.
+- Production build and TypeScript passed: 216 generated routes.
+- Focused ESLint passed for every changed architectural route, component, data module and test. Repository-wide lint still reports existing unrelated admin/legacy-script findings; it is not claimed clean.
+- Architectural-window tests: 5 passed, including all ten enquiry categories, real routes/assets and manufacturer provenance. Existing architectural enquiry/delivery tests: 8 passed. SEO foundation: 18 passed.
+- [Browser checks](refinement/browser-checks.json): all eleven pages at 1440, 390 and 320px; no horizontal overflow, broken main-content images, page JavaScript errors or detected WCAG A/AA axe violations. All 62 distinct internal main-content links returned HTTP 200. Automated checks do not replace human assistive-technology review.
+- No-JavaScript checks: each guide retains its main content and links; all 18 directory destinations remain available. The nine new guides contain approximately 1,300–1,500 visible words each, with individual content rather than substituted headings.
+- [Functional checks](refinement/functional-checks.json): all ten planner prefills; editable category; back/forward persistence; blank/invalid query behaviour; mocked successful enquiry and request-body verification. No live customer enquiry was sent. Existing privacy, uploads, validation and delivery paths are preserved.
+- All four embedded film placements played successfully with advancing playback time, 720px source width and no media errors. Films use native controls, posters and `preload="none"`.
+- Existing sitemap, redirect, specialist, visualiser, workspace and Atelier regression checks are retained in CI. Current CI and hosted-preview verification are recorded below when complete.
 
-Mobile Lighthouse: library **99 performance / 100 accessibility / 100 SEO** on the local production build, LCP 1.1 seconds and CLS 0. The final Curved preview scored **90 performance / 100 accessibility**, LCP 3.2 seconds, TBT 170 ms and CLS 0. The 3.2-second LCP is above the 2.5-second good threshold and remains a loading consideration for release; these are single lab runs, not field Core Web Vitals. The preview SEO score is 69 solely because Vercel deliberately blocks preview indexing; the local public-build SEO score was 100. Hero fetch priority and responsive sizing were improved after the initial run. No preview indexing protection was removed.
+## Performance
 
-## Approval boundary
+The Curved hero has responsive AVIF sources (38 KB mobile, compared with the previous 251 KB WebP), an early high-priority preload and explicit intrinsic dimensions. Deep images remain lazy and directory links do not prefetch all eighteen destinations. No decorative animation or new dependency was added.
 
-Approve the Curved reference's visual quality, content depth, technical qualifications and mobile presentation before developing the other nine pages. This draft does not authorise a merge or production release. The shared navigation gains the library wording and Curved link; the homepage feature and homepage content are unchanged.
+The first final local Lighthouse run scored 91 performance / 100 accessibility / 100 SEO, with LCP 3.34s and CLS 0. This does **not** meet the requested sub-2.5s LCP target. A trial of off-screen content containment did not improve LCP and was removed. The remaining delay is largely rendering/shared-page work rather than the hero download. Final hosted measurements are still required; the target must not be represented as passed on the strength of image-size savings alone. These are lab measurements, not field Core Web Vitals.
 
-GitHub currently reports no main-branch protection configuration or active repository rulesets. This work still follows the requested review workflow: isolated `codex/` branch, draft pull request, CI and explicit approval before merge. No repository protection settings were changed.
+## Release boundary
 
-## Desktop opening
-
-![Curved reference desktop opening with a large labelled concept image, editorial headline and consultation button](curved-desktop-opening.jpg)
-
-## Mobile diagram
-
-![Mobile curved-track plan with three operating-position buttons and a readable numbered legend](curved-mobile-diagram.jpg)
+This is a review candidate, not a production release. No merge, production deployment, homepage feature, dashboard work or unrelated development programme is included. The recoverable production baseline is `9e226c24e0a093b61aa8abd6d9b89d82b496d048`. The user must approve the complete collection before publication.

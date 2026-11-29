@@ -4,7 +4,7 @@
 
 ## Scope and release sequence
 
-This branch contains the library and Curved reference only. Nine substantial guides follow approval of this reference. No production deployment is authorised. The main homepage feature follows approval and readiness of all ten guides, as instructed. The separate dashboard/customer-register work is not included.
+The initial audit below informed the library and Curved reference. The subsequent Visual Refinement instruction authorises the improved reference and remaining nine guides on this review branch. All ten guides are now included. No production deployment is authorised. The main homepage feature follows approval and readiness of the complete collection. The separate dashboard/customer-register work is not included.
 
 ## Existing resource audit
 
@@ -15,7 +15,7 @@ This branch contains the library and Curved reference only. Nine substantial gui
 | Portfolio | 31 records, resolved through the existing portfolio module; photographed shaped, tall, layered and motorised work. No verified continuously curved Apex installation identified. | Reuse records by slug. Label transferred evidence precisely. Do not present the airport's curved seating as curved-track evidence. |
 | Professional library | Five P01 preliminary documents, shared manufacturer register, project checklist, workspace and exports. | Reuse links and source IDs. Do not rebuild the workspace or republish D01 claims. |
 | Planner | Three stages; optional measurements/files; existing delivery, consent, upload validation and idempotency. | Allowlisted window query prefills the existing editable shape field. No new required fields or delivery endpoint. |
-| Navigation and sitemap | `/window-types` already linked from Specialisms; static sitemap inventory; established canonical helpers. | Keep directory URL, add Curved route only. No placeholder routes or sitemap entries for unbuilt guides. |
+| Navigation and sitemap | `/window-types` already linked from Specialisms; static sitemap inventory; established canonical helpers. | Keep directory URL and existing destinations; add the ten completed guide routes. No placeholder routes or sitemap entries for unbuilt guides. |
 | Design system | Warm paper/pine palette, editorial serif, existing global public styling and portfolio media conventions. | Reuse tokens; small client islands for directory filtering and plan illustration. Keep prose and links server-rendered. |
 | Supplied design references | Mobile screenshots communicate direction; first contains a StreetEasy photograph. | Use layout direction only. Do not reuse third-party imagery or imply it is Apex work. |
 
@@ -65,4 +65,4 @@ Business-confirmed: Forest curtain-system supply; specialist curtain manufacture
 4. What are the confirmed motor/pulley envelope, replacement access, electrical supply and control interface for the ordered assembly?
 5. Who approves the substrate, structural support, anchors and installation access? How will curtains and motors be maintained later?
 
-These are individual specification questions, not extra customer form requirements. The first-page review is the user-requested gate before developing the other nine pages.
+These are individual specification questions, not extra customer form requirements. The latest instruction authorises the complete review collection; publication still requires the user's final approval.

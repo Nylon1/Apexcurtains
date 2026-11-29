@@ -11,6 +11,45 @@ import {
   forestSource,
 } from "../lib/architectural-windows/technical";
 import { parseArchitecturalEnquiry } from "../lib/architectural-enquiry";
+import { architecturalPages } from "../lib/architectural-windows/pages";
+
+test("each expanded guide has a real route, enquiry category, image and registered technical sources", () => {
+  assert.equal(architecturalPages.length, 9);
+  assert.equal(new Set(architecturalPages.map((page) => page.route)).size, 9);
+  const verification = JSON.parse(
+    readFileSync(
+      "docs/architectural-window-review/source-verification.json",
+      "utf8",
+    ),
+  );
+  for (const page of architecturalPages) {
+    assert.ok(
+      windowCatalogue.some(
+        (item) => item.id === page.id && item.href === page.route,
+      ),
+      page.id,
+    );
+    assert.ok(resolveArchitecturalWindow(page.id), page.id);
+    for (const variant of [
+      "concept.webp",
+      "concept.avif",
+      "768.avif",
+      "1280.avif",
+    ])
+      assert.ok(
+        existsSync(`public/architectural-windows/${page.id}-${variant}`),
+      );
+    for (const id of page.engineering.sources) {
+      const source = forestSource(id);
+      assert.ok(
+        verification.some(
+          (item: { id: string; sha256: string }) =>
+            item.id === id && item.sha256 === source.sha256,
+        ),
+      );
+    }
+  }
+});
 
 test("directory preserves existing destinations and contains no unpublished destination", () => {
   for (const item of windowCatalogue)
@@ -24,7 +63,7 @@ test("directory preserves existing destinations and contains no unpublished dest
     "/large-window-curtains",
   ])
     assert.ok(windowCatalogue.some((item) => item.href === path));
-  assert.equal(windowCatalogue.filter((item) => item.forthcoming).length, 9);
+  assert.equal(windowCatalogue.filter((item) => item.forthcoming).length, 0);
   assert.equal(
     new Set(windowCatalogue.map((item) => item.id)).size,
     windowCatalogue.length,

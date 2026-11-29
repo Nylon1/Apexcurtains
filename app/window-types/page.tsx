@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ConceptImage } from "@/components/architectural-windows/ArchitecturalHero";
 import WindowDirectory from "@/components/architectural-windows/WindowDirectory";
 import {
   ArchitecturalBreadcrumb,
@@ -48,13 +49,15 @@ export default function WindowTypesPage() {
       <section className="aw-library-hero aw-wrap">
         <ArchitecturalBreadcrumb />
         <div className="aw-library-intro">
-          <div>
+          <div className="aw-library-heading">
             <p className="aw-kicker">Apex / Architectural window library</p>
             <h1>
               Extraordinary windows.
               <br />
               <em>Considered curtains.</em>
             </h1>
+          </div>
+          <div className="aw-library-description">
             <p className="aw-lead">
               From a familiar gable to a sweeping curve, start with the
               architecture. Explore the curtain arrangements, track decisions
@@ -64,12 +67,17 @@ export default function WindowTypesPage() {
               Find your window <span aria-hidden="true">↓</span>
             </a>
           </div>
-          <div className="aw-library-sketch" aria-hidden="true">
-            <WindowGeometry kind="apex" />
-            <WindowGeometry kind="curve" />
-            <WindowGeometry kind="tall" />
-            <span>SHAPE / SCALE / MOVEMENT</span>
-          </div>
+          <figure className="aw-library-photo">
+            <ConceptImage
+              id="curved"
+              alt="Soft curtains following a curved glazed wall"
+              eager
+            />
+            <figcaption>
+              Architectural concept · AI-generated illustration, not an Apex
+              installation.
+            </figcaption>
+          </figure>
         </div>
       </section>
       <WindowDirectory />
