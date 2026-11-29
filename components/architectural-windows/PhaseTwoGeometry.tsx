@@ -11,6 +11,7 @@ export default function PhaseTwoGeometry({ kind, position = "open" }: { kind: st
     <g clipPath={`url(#${id}-glass)`} stroke="#6a8480" strokeWidth="1.2" fill="none">
       {kind === "circular" || kind === "half-moon" ? <path d="M150 10V155M45 85H255"/> : kind === "palladian" ? <path d="M95 55V155M205 55V155M30 100H270M150 15V150"/> : kind === "industrial-conversion" ? <path d="M62 20V155M150 20V155M238 20V155M25 65H275M25 110H275"/> : kind === "georgian-sash" ? <path d="M65 83H235M120 20V150M180 20V150M65 50H235M65 115H235"/> : kind === "bow" ? <path d="M75 25V155M120 10V155M180 10V155M225 25V155M35 105Q150 75 265 105"/> : kind === "glass-box-extension" ? <path d="M95 20V125L35 150M95 125H250M190 45V150M35 45H190L250 20"/> : kind === "courtyard" || kind === "oversized-bay" ? <path d="M95 55V155M205 55V155M150 50V155"/> : <path d="M90 5V160M150 5V160M210 5V160M20 88H280"/>}
     </g>
+    {kind === "courtyard" && <g fill="none" stroke="#70867b" strokeWidth="1.4"><path d="M110 70H190V120H110ZM150 70V120M110 95H190M85 140V105M78 115Q60 90 85 85Q110 90 92 115"/></g>}
     {kind === "sawtooth" && <path d="M20 65V40L95 15V40L170 15V40L245 15V65M95 15V40M170 15V40" fill="none" stroke="#6b776c" strokeWidth="3"/>}
     {kind === "mezzanine" && <path d="M10 75H85V65H10M15 65V40H80V65M25 40V65M45 40V65M65 40V65" fill="none" stroke="#68766d" strokeWidth="3"/>}
     {kind === "orangery" && <path d="M20 58H280M65 50L110 20H190L235 50ZM110 20V50M190 20V50" fill="none" stroke="#68766d" strokeWidth="3"/>}

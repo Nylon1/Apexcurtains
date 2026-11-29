@@ -10,7 +10,7 @@ export const phaseTwoOutlines: Record<string, string> = {
   "industrial-conversion": "M30 25H95V150H30ZM117 25H182V150H117ZM205 25H270V150H205Z",
   penthouse: "M25 30H275V150H25Z",
   "split-level": "M35 25H265V155H155V120H35Z",
-  courtyard: "M25 35L105 60H195L275 35V135L195 155H105L25 135Z",
+  courtyard: "M25 30H275V150H25Z",
   orangery: "M35 65H265V150H35Z",
   "glass-box-extension": "M35 150V45L95 20H250V125L190 150Z",
   "retractable-glass-wall": "M25 35H275V150H25Z",

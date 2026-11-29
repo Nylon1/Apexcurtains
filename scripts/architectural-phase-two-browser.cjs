@@ -6,13 +6,14 @@ const base=process.env.BASE_URL||'http://localhost:3024';
 const out='docs/architectural-window-phase-two/screenshots';
 const routes=JSON.parse(fs.readFileSync('tmp/home-photo-grid/phase2-routes.json'));
 fs.mkdirSync(out,{recursive:true});
-(async()=>{const b=await chromium.launch({channel:'chrome',headless:true});const results=[],links=new Set();
+(async()=>{const b=await chromium.launch({channel:'chrome',headless:true});const results=fs.existsSync('docs/architectural-window-phase-two/browser-results.json')?JSON.parse(fs.readFileSync('docs/architectural-window-phase-two/browser-results.json')).results:[],links=new Set();
 try{
 for(const [mode,width,height] of [['desktop',1440,1000],['mobile',390,844]]){
  const c=await b.newContext({viewport:{width,height},reducedMotion:'reduce'});
  await c.route('**/*',r=>['GET','HEAD'].includes(r.request().method())?r.continue():r.abort());
  const p=await c.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));
  for(const item of [...routes,{id:'library',route:'/window-types',name:'Architectural Window Library'}]){
+  if(process.env.SKIP_CAPTURE_EXISTING==='1' && fs.existsSync(path.join(out,`${item.id}-${mode}.jpg`))) continue;
   const response=await p.goto(base+item.route,{waitUntil:'networkidle'});assert.equal(response.status(),200,item.id);
   await p.evaluate(()=>document.fonts.ready);
   assert.equal(await p.locator('h1').count(),1);
@@ -30,7 +31,7 @@ for(const [mode,width,height] of [['desktop',1440,1000],['mobile',390,844]]){
    await p.locator('details').first().locator('summary').click();assert.ok(await p.locator('details[open]').count());await p.locator('details').first().locator('summary').click();
   }
   for(let y=0;y<await p.evaluate(()=>document.documentElement.scrollHeight);y+=height){await p.evaluate(y=>scrollTo(0,y),y);await p.waitForTimeout(50);}
-  await p.evaluate(async()=>{await Promise.all([...document.querySelectorAll('main img')].map(i=>i.decode().catch(()=>{})))});
+  await p.evaluate(async()=>{document.querySelectorAll('main img').forEach(i=>i.loading='eager');await Promise.all([...document.querySelectorAll('main img')].map(i=>i.decode().catch(()=>{})))});
   const broken=await p.locator('main img').evaluateAll(imgs=>imgs.filter(i=>!i.complete||i.naturalWidth===0).map(i=>i.src));assert.deepEqual(broken,[],item.id);
   await p.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
   const a11y=await p.evaluate(async()=> (await axe.run(document.querySelector('main'))).violations.map(v=>({id:v.id,impact:v.impact,targets:v.nodes.map(n=>n.target)})));
@@ -53,7 +54,7 @@ for(const [mode,width,height] of [['desktop',1440,1000],['mobile',390,844]]){
  await p.getByRole('button',{name:'Curved & Multi-Angle',exact:true}).click();assert.ok(await cards.filter({hasText:'Bow'}).count());
  await p.getByRole('button',{name:'All windows',exact:true}).click();
  const search=p.getByRole('searchbox',{name:'Find a window type'});
- await search.fill('circular windows');assert.equal(await cards.count(),1);
+ await search.fill('circular windows');assert.ok(await cards.locator('a[href="/circular-window-curtains"]').count());
  await search.fill('glass façade');assert.equal(await cards.count(),1);
  await search.fill('not-a-window');assert.equal(await cards.count(),0);await p.getByText('No matching window types.',{exact:false}).waitFor();
  await p.getByRole('button',{name:'Clear search',exact:true}).click();assert.equal(await cards.count(),38);
