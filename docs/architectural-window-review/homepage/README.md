@@ -2,6 +2,8 @@
 
 29 November 2026 · Draft PR #58 · Production unchanged
 
+**Superseded review checkpoint:** the design below is now approved and frozen. See the [performance sprint candidate](../performance-sprint/README.md) for the current preview, repeated results and final regression evidence. The mobile LCP release requirement remains open.
+
 [Open homepage preview](https://apexcurtains-43nc-dnl6dvz06-hamzas-projects-4ef62f35.vercel.app/?_vercel_share=mqfF4Kqw2ZOuZEWtwIu1sY0DQFfCmmRM#discover-your-window) · [Open the complete library](https://apexcurtains-43nc-dnl6dvz06-hamzas-projects-4ef62f35.vercel.app/window-types?_vercel_share=mqfF4Kqw2ZOuZEWtwIu1sY0DQFfCmmRM) · [Draft PR #58](https://github.com/Nylon1/Apexcurtains/pull/58)
 
 Application commit: `5f9f67ea41e33023f4a93096fee44af5cf9ee6b1`. The protected preview share link expires **30 November 2026 at 10:39 UTC**. The screenshots below remain available after that time.

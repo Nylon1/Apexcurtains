@@ -1,0 +1,843 @@
+{
+  "result": "Visualiser, quiz, motor controls and film work at both widths; computed styles match approved baseline. Existing legacy quiz contrast findings occur in both versions; exact axe node lists vary.",
+  "rows": [
+    {
+      "version": "baseline",
+      "width": 390,
+      "quiz": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".text-white\\/45.mt-2.text-sm"
+              ],
+              [
+                ".mb-2 > span:nth-child(1)"
+              ],
+              [
+                ".mb-2 > span:nth-child(2)"
+              ],
+              [
+                ".text-white\\/38"
+              ],
+              [
+                ".rounded-\\[34px\\].p-6.shadow-\\[0_30px_100px_rgba\\(0\\,0\\,0\\,0\\.35\\)\\]:nth-child(1) > div:nth-child(2) > .text-3xl.sm\\:text-4xl.font-semibold"
+              ],
+              [
+                ".text-white\\/65"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(1) > .items-start.justify-between.flex > div > .font-medium.text-lg.text-white"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(1) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(2) > .items-start.justify-between.flex > div > .font-medium.text-lg.text-white"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(2) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(3) > .items-start.justify-between.flex > div > .font-medium.text-lg.text-white"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(3) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(4) > .items-start.justify-between.flex > div > .font-medium.text-lg.text-white"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(4) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".border-white\\/15.px-5.py-3:nth-child(2)"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(1) > .mt-3.text-lg.text-white"
+              ],
+              [
+                ".rounded-\\[22px\\].bg-black\\/20.p-5:nth-child(1) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[22px\\].bg-black\\/20.p-5:nth-child(2) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".tracking-\\[0\\.18em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".text-white\\/45.mt-8.text-sm"
+              ]
+            ]
+          }
+        ],
+        "styles": [
+          {
+            "text": "Window shapes",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "26.4px",
+            "color": "rgb(36, 53, 46)",
+            "width": 315.875,
+            "height": 27.453125
+          },
+          {
+            "text": "Curtain details",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "26.4px",
+            "color": "rgb(36, 53, 46)",
+            "width": 315.875,
+            "height": 27.453125
+          },
+          {
+            "text": "Plan your project",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "26.4px",
+            "color": "rgb(36, 53, 46)",
+            "width": 315.875,
+            "height": 27.453125
+          },
+          {
+            "text": "Find your curtain personality",
+            "font": "Georgia, \"Times New Roman\", serif",
+            "size": "36px",
+            "color": "rgb(247, 243, 235)",
+            "width": 315.875,
+            "height": 77.75
+          },
+          {
+            "text": "This is not a fabric library. It is a guided style read. Answer a few deeper questions and we’ll reveal the fabric direction, heading style and lining approach that suits your room best.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 315.875,
+            "height": 142.03125
+          },
+          {
+            "text": "How confident are you with pattern?",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "26.4px",
+            "color": "rgb(247, 243, 235)",
+            "width": 265.875,
+            "height": 54.90625
+          },
+          {
+            "text": "This helps reveal whether you lean towards plain fabrics, gentle movement, or something bolder.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 265.875,
+            "height": 85.21875
+          },
+          {
+            "text": "Very calm fabrics onlyYou prefer quiet, understated surfaces.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 265.875,
+            "height": 134
+          },
+          {
+            "text": "Subtle texture over patternDepth matters more than print.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 265.875,
+            "height": 134
+          },
+          {
+            "text": "A little pattern is lovelyYou like interest without too much drama.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 265.875,
+            "height": 134
+          },
+          {
+            "text": "I love strong patternYou want the fabric to speak.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 265.875,
+            "height": 106
+          },
+          {
+            "text": "Back",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "14px",
+            "color": "oklab(0.965039 0.00112578 0.0114158 / 0.8)",
+            "width": 74.8125,
+            "height": 46
+          },
+          {
+            "text": "Reset",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "14px",
+            "color": "oklab(0.965039 0.00112578 0.0114158 / 0.8)",
+            "width": 79.03125,
+            "height": 46
+          },
+          {
+            "text": "Your curtain personality is evolving",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "26.4px",
+            "color": "rgb(247, 243, 235)",
+            "width": 265.875,
+            "height": 54.90625
+          },
+          {
+            "text": "Based on your answers so far, we’re shaping a likely curtain direction. This updates as you move through the quiz.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 265.875,
+            "height": 113.625
+          },
+          {
+            "text": "This direction is especially effective where the window shape is already dramatic and you want the curtains to soften it without stealing focus.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 223.875,
+            "height": 142.03125
+          }
+        ]
+      },
+      "visualiser": {
+        "width": 347.875,
+        "height": 827.546875,
+        "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "film": {
+        "time": 0.8011,
+        "width": 576
+      },
+      "link": "/start-designing?visualiserRoom=tall-living-room&visualiserColour=linen&visualiser-voile=anthracite&visualiser-wall=original&visualiser-floor=original&visualiser-furniture=original&visualiser-lights=on",
+      "overflow": false,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "version": "baseline",
+      "width": 1440,
+      "quiz": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".mb-2 > span:nth-child(1)"
+              ],
+              [
+                ".mb-2 > span:nth-child(2)"
+              ],
+              [
+                ".text-white\\/38"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(1) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(2) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(3) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(4) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(1) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(2) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(3) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(4) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(4) > .mt-3.text-lg.text-white"
+              ],
+              [
+                ".rounded-\\[22px\\].bg-black\\/20.p-5:nth-child(1) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[22px\\].bg-black\\/20.p-5:nth-child(2) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".tracking-\\[0\\.18em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".text-white\\/45.mt-8.text-sm"
+              ]
+            ]
+          }
+        ],
+        "styles": [
+          {
+            "text": "Window shapes",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "43.2px",
+            "color": "rgb(36, 53, 46)",
+            "width": 375.359375,
+            "height": 44.921875
+          },
+          {
+            "text": "Curtain details",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "43.2px",
+            "color": "rgb(36, 53, 46)",
+            "width": 375.359375,
+            "height": 44.921875
+          },
+          {
+            "text": "Plan your project",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "43.2px",
+            "color": "rgb(36, 53, 46)",
+            "width": 375.375,
+            "height": 44.921875
+          },
+          {
+            "text": "Find your curtain personality",
+            "font": "Georgia, \"Times New Roman\", serif",
+            "size": "59.04px",
+            "color": "rgb(247, 243, 235)",
+            "width": 768,
+            "height": 63.765625
+          },
+          {
+            "text": "This is not a fabric library. It is a guided style read. Answer a few deeper questions and we’ll reveal the fabric direction, heading style and lining approach that suits your room best.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 768,
+            "height": 56.8125
+          },
+          {
+            "text": "How confident are you with pattern?",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "43.2px",
+            "color": "rgb(247, 243, 235)",
+            "width": 478.625,
+            "height": 89.84375
+          },
+          {
+            "text": "This helps reveal whether you lean towards plain fabrics, gentle movement, or something bolder.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 478.625,
+            "height": 56.8125
+          },
+          {
+            "text": "Very calm fabrics onlyYou prefer quiet, understated surfaces.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 478.625,
+            "height": 106
+          },
+          {
+            "text": "Subtle texture over patternDepth matters more than print.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 478.625,
+            "height": 106
+          },
+          {
+            "text": "A little pattern is lovelyYou like interest without too much drama.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 478.625,
+            "height": 106
+          },
+          {
+            "text": "I love strong patternYou want the fabric to speak.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 478.625,
+            "height": 106
+          },
+          {
+            "text": "Back",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "14px",
+            "color": "oklab(0.965039 0.00112578 0.0114158 / 0.8)",
+            "width": 74.8125,
+            "height": 46
+          },
+          {
+            "text": "Reset",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "14px",
+            "color": "oklab(0.965039 0.00112578 0.0114158 / 0.8)",
+            "width": 79.03125,
+            "height": 46
+          },
+          {
+            "text": "Your curtain personality is evolving",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "43.2px",
+            "color": "rgb(247, 243, 235)",
+            "width": 573.375,
+            "height": 44.921875
+          },
+          {
+            "text": "Based on your answers so far, we’re shaping a likely curtain direction. This updates as you move through the quiz.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 573.375,
+            "height": 56.8125
+          },
+          {
+            "text": "This direction is especially effective where the window shape is already dramatic and you want the curtains to soften it without stealing focus.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 531.375,
+            "height": 56.8125
+          }
+        ]
+      },
+      "visualiser": {
+        "width": 368,
+        "height": 1078.109375,
+        "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "film": {
+        "time": 0.8138,
+        "width": 576
+      },
+      "link": "/start-designing?visualiserRoom=tall-living-room&visualiserColour=linen&visualiser-voile=anthracite&visualiser-wall=original&visualiser-floor=original&visualiser-furniture=original&visualiser-lights=on",
+      "overflow": false,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "version": "candidate",
+      "width": 390,
+      "quiz": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".text-white\\/45.mt-2.text-sm"
+              ],
+              [
+                ".mb-2 > span:nth-child(1)"
+              ],
+              [
+                ".mb-2 > span:nth-child(2)"
+              ],
+              [
+                ".text-white\\/38"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(1) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(2) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(3) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(4) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(1) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(2) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(3) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(3) > .mt-3.text-lg.text-white"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(4) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(4) > .mt-3.text-lg.text-white"
+              ],
+              [
+                ".rounded-\\[22px\\].bg-black\\/20.p-5:nth-child(1) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[22px\\].bg-black\\/20.p-5:nth-child(2) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".tracking-\\[0\\.18em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".text-white\\/45.mt-8.text-sm"
+              ]
+            ]
+          }
+        ],
+        "styles": [
+          {
+            "text": "Window shapes",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "26.4px",
+            "color": "rgb(36, 53, 46)",
+            "width": 315.875,
+            "height": 27.453125
+          },
+          {
+            "text": "Curtain details",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "26.4px",
+            "color": "rgb(36, 53, 46)",
+            "width": 315.875,
+            "height": 27.453125
+          },
+          {
+            "text": "Plan your project",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "26.4px",
+            "color": "rgb(36, 53, 46)",
+            "width": 315.875,
+            "height": 27.453125
+          },
+          {
+            "text": "Find your curtain personality",
+            "font": "Georgia, \"Times New Roman\", serif",
+            "size": "36px",
+            "color": "rgb(247, 243, 235)",
+            "width": 315.875,
+            "height": 77.75
+          },
+          {
+            "text": "This is not a fabric library. It is a guided style read. Answer a few deeper questions and we’ll reveal the fabric direction, heading style and lining approach that suits your room best.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 315.875,
+            "height": 142.03125
+          },
+          {
+            "text": "How confident are you with pattern?",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "26.4px",
+            "color": "rgb(247, 243, 235)",
+            "width": 265.875,
+            "height": 54.90625
+          },
+          {
+            "text": "This helps reveal whether you lean towards plain fabrics, gentle movement, or something bolder.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 265.875,
+            "height": 85.21875
+          },
+          {
+            "text": "Very calm fabrics onlyYou prefer quiet, understated surfaces.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 265.875,
+            "height": 134
+          },
+          {
+            "text": "Subtle texture over patternDepth matters more than print.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 265.875,
+            "height": 134
+          },
+          {
+            "text": "A little pattern is lovelyYou like interest without too much drama.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 265.875,
+            "height": 134
+          },
+          {
+            "text": "I love strong patternYou want the fabric to speak.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 265.875,
+            "height": 106
+          },
+          {
+            "text": "Back",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "14px",
+            "color": "oklab(0.965039 0.00112578 0.0114158 / 0.8)",
+            "width": 74.8125,
+            "height": 46
+          },
+          {
+            "text": "Reset",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "14px",
+            "color": "oklab(0.965039 0.00112578 0.0114158 / 0.8)",
+            "width": 79.03125,
+            "height": 46
+          },
+          {
+            "text": "Your curtain personality is evolving",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "26.4px",
+            "color": "rgb(247, 243, 235)",
+            "width": 265.875,
+            "height": 54.90625
+          },
+          {
+            "text": "Based on your answers so far, we’re shaping a likely curtain direction. This updates as you move through the quiz.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 265.875,
+            "height": 113.625
+          },
+          {
+            "text": "This direction is especially effective where the window shape is already dramatic and you want the curtains to soften it without stealing focus.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 223.875,
+            "height": 142.03125
+          }
+        ]
+      },
+      "visualiser": {
+        "width": 347.875,
+        "height": 827.546875,
+        "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "film": {
+        "time": 0.8153,
+        "width": 576
+      },
+      "link": "/start-designing?visualiserRoom=tall-living-room&visualiserColour=linen&visualiser-voile=anthracite&visualiser-wall=original&visualiser-floor=original&visualiser-furniture=original&visualiser-lights=on",
+      "overflow": false,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "version": "candidate",
+      "width": 1440,
+      "quiz": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".mb-2 > span:nth-child(1)"
+              ],
+              [
+                ".mb-2 > span:nth-child(2)"
+              ],
+              [
+                ".text-white\\/38"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(1) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(2) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(3) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[26px\\].text-left.hover\\:border-white\\/20:nth-child(4) > .items-start.justify-between.flex > div > .leading-7.text-white\\/58.mt-2"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(1) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(2) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(3) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(4) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[24px\\].bg-black\\/20.p-5:nth-child(4) > .mt-3.text-lg.text-white"
+              ],
+              [
+                ".rounded-\\[22px\\].bg-black\\/20.p-5:nth-child(1) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".rounded-\\[22px\\].bg-black\\/20.p-5:nth-child(2) > .tracking-\\[0\\.16em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".tracking-\\[0\\.18em\\].text-white\\/40.text-\\[11px\\]"
+              ],
+              [
+                ".text-white\\/45.mt-8.text-sm"
+              ]
+            ]
+          }
+        ],
+        "styles": [
+          {
+            "text": "Window shapes",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "43.2px",
+            "color": "rgb(36, 53, 46)",
+            "width": 375.359375,
+            "height": 44.921875
+          },
+          {
+            "text": "Curtain details",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "43.2px",
+            "color": "rgb(36, 53, 46)",
+            "width": 375.359375,
+            "height": 44.921875
+          },
+          {
+            "text": "Plan your project",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "43.2px",
+            "color": "rgb(36, 53, 46)",
+            "width": 375.375,
+            "height": 44.921875
+          },
+          {
+            "text": "Find your curtain personality",
+            "font": "Georgia, \"Times New Roman\", serif",
+            "size": "59.04px",
+            "color": "rgb(247, 243, 235)",
+            "width": 768,
+            "height": 63.765625
+          },
+          {
+            "text": "This is not a fabric library. It is a guided style read. Answer a few deeper questions and we’ll reveal the fabric direction, heading style and lining approach that suits your room best.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 768,
+            "height": 56.8125
+          },
+          {
+            "text": "How confident are you with pattern?",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "43.2px",
+            "color": "rgb(247, 243, 235)",
+            "width": 478.625,
+            "height": 89.84375
+          },
+          {
+            "text": "This helps reveal whether you lean towards plain fabrics, gentle movement, or something bolder.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 478.625,
+            "height": 56.8125
+          },
+          {
+            "text": "Very calm fabrics onlyYou prefer quiet, understated surfaces.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 478.625,
+            "height": 106
+          },
+          {
+            "text": "Subtle texture over patternDepth matters more than print.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 478.625,
+            "height": 106
+          },
+          {
+            "text": "A little pattern is lovelyYou like interest without too much drama.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 478.625,
+            "height": 106
+          },
+          {
+            "text": "I love strong patternYou want the fabric to speak.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "16px",
+            "color": "rgb(36, 53, 46)",
+            "width": 478.625,
+            "height": 106
+          },
+          {
+            "text": "Back",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "14px",
+            "color": "oklab(0.965039 0.00112578 0.0114158 / 0.8)",
+            "width": 74.8125,
+            "height": 46
+          },
+          {
+            "text": "Reset",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "14px",
+            "color": "oklab(0.965039 0.00112578 0.0114158 / 0.8)",
+            "width": 79.03125,
+            "height": 46
+          },
+          {
+            "text": "Your curtain personality is evolving",
+            "font": "\"Libre Caslon Display\", \"Libre Caslon Display Fallback\", Georgia, serif",
+            "size": "43.2px",
+            "color": "rgb(247, 243, 235)",
+            "width": 573.375,
+            "height": 44.921875
+          },
+          {
+            "text": "Based on your answers so far, we’re shaping a likely curtain direction. This updates as you move through the quiz.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 573.375,
+            "height": 56.8125
+          },
+          {
+            "text": "This direction is especially effective where the window shape is already dramatic and you want the curtains to soften it without stealing focus.",
+            "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+            "size": "15.36px",
+            "color": "rgb(220, 226, 216)",
+            "width": 531.375,
+            "height": 56.8125
+          }
+        ]
+      },
+      "visualiser": {
+        "width": 368,
+        "height": 1078.109375,
+        "font": "Geist, \"Geist Fallback\", Arial, sans-serif",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "film": {
+        "time": 0.8061,
+        "width": 576
+      },
+      "link": "/start-designing?visualiserRoom=tall-living-room&visualiserColour=linen&visualiser-voile=anthracite&visualiser-wall=original&visualiser-floor=original&visualiser-furniture=original&visualiser-lights=on",
+      "overflow": false,
+      "axe": [],
+      "errors": []
+    }
+  ]
+}

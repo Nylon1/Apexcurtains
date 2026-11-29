@@ -1,0 +1,275 @@
+{
+  "methodology": "Single-run Windows diagnostics used to reject unsuitable experiments, not a repeated acceptance comparison. software-gpu uses different graphics flags and is not directly comparable. All experiments except the documented retained changes were reverted.",
+  "rows": [
+    {
+      "name": "baseline-curved",
+      "lcp": 3358.8971749999996,
+      "fcp": 1385.9543,
+      "observedLcp": 778,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "baseline-home",
+      "lcp": 3966.062400000001,
+      "fcp": 1521.0311999999997,
+      "observedLcp": 834,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "inline-curved",
+      "lcp": 3495.2714499999997,
+      "fcp": 1497.75715,
+      "observedLcp": 851,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "inline-home",
+      "lcp": 4023.9972000000002,
+      "fcp": 1441.2493,
+      "observedLcp": 788,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "control-fonts",
+      "lcp": 3300.099575,
+      "fcp": 1380.9453,
+      "observedLcp": 881,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "control-below",
+      "lcp": 3349.3126249999996,
+      "fcp": 1369.6945,
+      "observedLcp": 762,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "control-containment",
+      "lcp": 3295.8365750000003,
+      "fcp": 1369.2133,
+      "observedLcp": 587,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "scoped-css-curved",
+      "lcp": 3296.7074250000005,
+      "fcp": 1143.6016499999998,
+      "observedLcp": 805,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "scoped-css-home",
+      "lcp": 3756.4398,
+      "fcp": 1379.5288,
+      "observedLcp": 899,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "boundaries-curved",
+      "lcp": 3262.149575,
+      "fcp": 1136.5726499999998,
+      "observedLcp": 878,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "boundaries-home",
+      "lcp": 3881.521800000001,
+      "fcp": 1370.2609,
+      "observedLcp": 872,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "media-control-curved",
+      "lcp": 3297.615,
+      "fcp": 1163.15375,
+      "observedLcp": 876,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "media-control-home",
+      "lcp": 3733.1866000000005,
+      "fcp": 1374.0933,
+      "observedLcp": 786,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "graph-curved",
+      "lcp": 3265.5393999999997,
+      "fcp": 1106.38485,
+      "observedLcp": 845,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "graph-home",
+      "lcp": 3726.9320000000007,
+      "fcp": 1373.966,
+      "observedLcp": 795,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "font-priority-curved",
+      "lcp": 3311.8066,
+      "fcp": 1317.70165,
+      "observedLcp": 931,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "font-priority-home",
+      "lcp": 3723.754399999999,
+      "fcp": 1373.4464,
+      "observedLcp": 725,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    },
+    {
+      "name": "software-gpu-curved",
+      "lcp": 3114.6821,
+      "fcp": 1071.1214,
+      "observedLcp": 334,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lighthouse": "13.6.0"
+    }
+  ]
+}

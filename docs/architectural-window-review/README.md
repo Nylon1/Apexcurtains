@@ -2,7 +2,7 @@
 
 **29 November 2026 · Draft PR #58 · Production unchanged**
 
-**Latest stage:** the collection's visual direction is approved. The major homepage discovery feature is now implemented in the review branch. See the [homepage review, desktop/mobile screenshots and current preview](homepage/README.md) and [detailed LCP trace investigation](homepage/performance.md). Production remains unchanged and the performance acceptance item remains open.
+**Latest stage:** the homepage feature, library and all ten guides are visually approved and frozen. See the [performance sprint candidate, current preview, repeated measurements and regression evidence](performance-sprint/README.md). Production remains unchanged; the sub-2.5-second mobile LCP acceptance item remains open. The [homepage design review](homepage/README.md) and [earlier trace investigation](homepage/performance.md) are retained as historical checkpoints.
 
 The collection checkpoint below covers `/window-types` and all ten architectural window guides, including the earlier application commit and its preview. The homepage report records the subsequent changes and verification.
 
