@@ -293,6 +293,7 @@ export default function DressingComparison({ story }: { story: JournalStory }) {
                       alt={`AI-generated ${story.windowId} room study: ${state.title}. ${state.note}`}
                       sizes="(max-width: 800px) 270vw, 180vw"
                       loading="lazy"
+                      fetchPriority="low"
                       className="ed-triptych-image"
                       style={{
                         transform: `translateX(-${(index * 100) / 3}%)`,

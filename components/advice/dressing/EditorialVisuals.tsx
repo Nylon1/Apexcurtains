@@ -24,6 +24,7 @@ function Photo({
           alt={media.alt}
           sizes="(max-width: 800px) 90vw, 45vw"
           loading="lazy"
+          fetchPriority="low"
           style={
             detail
               ? {
@@ -92,6 +93,7 @@ export function EditorialMaterial({ story }: { story: JournalStory }) {
             alt={`Prestigious Textiles Oslo ${fabric.name} supplier swatch reference`}
             sizes="150px"
             loading="lazy"
+            fetchPriority="low"
           />
           <figcaption>
             <strong>Oslo / {fabric.name}</strong>
