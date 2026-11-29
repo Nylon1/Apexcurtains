@@ -1,0 +1,408 @@
+{
+  "date": "2026-11-29T14:53:49.441Z",
+  "platform": "win32",
+  "lighthouse": "13.6.0",
+  "candidate": "b07ba0427d039d4f60a8704c8ded53d7df2d67ff",
+  "methodology": "Single-pass local Windows Lighthouse simulated mobile screening of every new guide and library. Not a repeated baseline comparison, physical phone result or substitute for the unchanged Linux release gate. Dedicated QA browsers closed before this sequence; personal desktop processes are outside test control.",
+  "rows": [
+    {
+      "id": "trapezoidal",
+      "route": "/trapezoidal-window-curtains",
+      "lcp": 3454.978000000001,
+      "fcp": 1070.5956,
+      "cls": 0,
+      "tbt": 303,
+      "performance": 85,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "circular",
+      "route": "/circular-window-curtains",
+      "lcp": 3459.0715000000005,
+      "fcp": 1091.6143,
+      "cls": 0,
+      "tbt": 389.9999999999998,
+      "performance": 82,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "half-moon",
+      "route": "/half-moon-window-curtains",
+      "lcp": 3281.8491999999997,
+      "fcp": 1067.4246,
+      "cls": 0,
+      "tbt": 245.99999999999977,
+      "performance": 88,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "polygonal",
+      "route": "/polygonal-window-curtains",
+      "lcp": 3488.356999999999,
+      "fcp": 1117.4714,
+      "cls": 0,
+      "tbt": 369,
+      "performance": 82,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "sawtooth",
+      "route": "/sawtooth-window-curtains",
+      "lcp": 3341.2844000000005,
+      "fcp": 1067.6422,
+      "cls": 0,
+      "tbt": 106,
+      "performance": 91,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "mezzanine",
+      "route": "/mezzanine-window-curtains",
+      "lcp": 3257.7317999999996,
+      "fcp": 1080.93295,
+      "cls": 0,
+      "tbt": 180,
+      "performance": 90,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "clerestory",
+      "route": "/clerestory-window-curtains",
+      "lcp": 3254.5679999999998,
+      "fcp": 1067.284,
+      "cls": 0,
+      "tbt": 170,
+      "performance": 91,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "industrial-conversion",
+      "route": "/industrial-conversion-window-curtains",
+      "lcp": 3352.2237999999998,
+      "fcp": 1080.0559500000002,
+      "cls": 0,
+      "tbt": 199.99999999999977,
+      "performance": 89,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "penthouse",
+      "route": "/penthouse-window-curtains",
+      "lcp": 3450.2689999999993,
+      "fcp": 1069.7076,
+      "cls": 0,
+      "tbt": 354.1461999999999,
+      "performance": 83,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "split-level",
+      "route": "/split-level-window-curtains",
+      "lcp": 3284.1444,
+      "fcp": 1067.5722,
+      "cls": 0,
+      "tbt": 205,
+      "performance": 89,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "courtyard",
+      "route": "/courtyard-glazing-curtains",
+      "lcp": 3356.9118,
+      "fcp": 1079.97795,
+      "cls": 0,
+      "tbt": 129,
+      "performance": 91,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "orangery",
+      "route": "/orangery-window-curtains",
+      "lcp": 3354.4375999999997,
+      "fcp": 1078.3594,
+      "cls": 0,
+      "tbt": 125,
+      "performance": 91,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "glass-box-extension",
+      "route": "/glass-box-extension-curtains",
+      "lcp": 3333.5666,
+      "fcp": 1078.64165,
+      "cls": 0,
+      "tbt": 105,
+      "performance": 92,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "retractable-glass-wall",
+      "route": "/retractable-glass-wall-curtains",
+      "lcp": 3604.6589999999997,
+      "fcp": 1075.9317999999998,
+      "cls": 0,
+      "tbt": 351,
+      "performance": 82,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "pivot-door",
+      "route": "/oversized-pivot-door-curtains",
+      "lcp": 3266.7649999999994,
+      "fcp": 1084.1912499999999,
+      "cls": 0,
+      "tbt": 233,
+      "performance": 88,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "bow",
+      "route": "/bow-window-curtains",
+      "lcp": 3528.072,
+      "fcp": 1065.6288,
+      "cls": 0,
+      "tbt": 281.1856,
+      "performance": 85,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "oversized-bay",
+      "route": "/oversized-bay-window-curtains",
+      "lcp": 3249.6171999999997,
+      "fcp": 1064.3086,
+      "cls": 0,
+      "tbt": 96,
+      "performance": 92,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "palladian",
+      "route": "/palladian-window-curtains",
+      "lcp": 3268.103,
+      "fcp": 1081.77575,
+      "cls": 0,
+      "tbt": 190,
+      "performance": 90,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "georgian-sash",
+      "route": "/oversized-georgian-sash-window-curtains",
+      "lcp": 3268.3662000000004,
+      "fcp": 1066.1831,
+      "cls": 0,
+      "tbt": 228.90845000000013,
+      "performance": 88,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "dormer",
+      "route": "/dormer-window-curtains",
+      "lcp": 3108.8415999999997,
+      "fcp": 1065.9208,
+      "cls": 0,
+      "tbt": 177,
+      "performance": 91,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "id": "library",
+      "route": "/window-types",
+      "lcp": 4160.0175,
+      "fcp": 1067.607,
+      "cls": 0,
+      "tbt": 285.1965,
+      "performance": 80,
+      "accessibility": 100,
+      "seo": 100,
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    }
+  ]
+}

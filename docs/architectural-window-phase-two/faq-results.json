@@ -1,0 +1,202 @@
+[
+  {
+    "id": "trapezoidal",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "circular",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "half-moon",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "polygonal",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "sawtooth",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "mezzanine",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "clerestory",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "industrial-conversion",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "penthouse",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "split-level",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "courtyard",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "orangery",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "glass-box-extension",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "retractable-glass-wall",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "pivot-door",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "bow",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "oversized-bay",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "palladian",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "georgian-sash",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "dormer",
+    "mode": "desktop",
+    "faqPassed": true
+  },
+  {
+    "id": "trapezoidal",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "circular",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "half-moon",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "polygonal",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "sawtooth",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "mezzanine",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "clerestory",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "industrial-conversion",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "penthouse",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "split-level",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "courtyard",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "orangery",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "glass-box-extension",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "retractable-glass-wall",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "pivot-door",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "bow",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "oversized-bay",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "palladian",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "georgian-sash",
+    "mode": "mobile",
+    "faqPassed": true
+  },
+  {
+    "id": "dormer",
+    "mode": "mobile",
+    "faqPassed": true
+  }
+]

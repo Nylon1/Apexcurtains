@@ -50,3 +50,13 @@ After each batch: build/type checking, route/source/enquiry tests and responsive
 The original performance workflow and PR #58 release exception are preserved as historical facts. That exception does not authorise any Phase 2 regression or publication. Physical-phone testing remains subject to available equipment; emulation must not be labelled a real-device test. The last environment check found no accessible phone debugging session or real-device testing service.
 
 No merge or production deployment until the entire Phase 2 collection is approved.
+
+## Review implementation
+
+The complete twenty-guide collection is implemented in draft PR [#59](https://github.com/Nylon1/Apexcurtains/pull/59). See the [release review](release-review.md) for validation, limitations and release status, and the [accessible screenshot index](review.html) for desktop/mobile views of every guide and the six-family library. The audit above is retained as the rationale for the distinct routes.
+
+Source integrity was reconfirmed against all nine official Forest PDFs, with matching governed hashes. The [per-category research register](research-register.json) records the specific planning interpretation, source pages and project assessment inputs. Photography provenance is recorded separately; generated architectural concepts are labelled throughout the site.
+
+Performance evidence includes the first complete comparison before illustration-code isolation and the final repeated comparison. Neither a diagnostic score nor the historic PR #58 exception replaces the simulated mobile gate. The collection remains unpublished until the whole review is approved.
+
+Final comparison: no observed median regression, but the original simulated LCP gate remains unmet. See [performance evidence and release hold](performance-review.md). No Phase 2 exception or production publication has been authorised.
