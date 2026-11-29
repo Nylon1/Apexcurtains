@@ -9,6 +9,7 @@ import {
   PortfolioDetail,
 } from "@/components/architectural-windows/Editorial";
 import TrackDetail from "@/components/architectural-windows/TrackDetail";
+import { DressingReadLink } from "@/components/advice/dressing/DressingConnections";
 import CurvePlan from "@/components/architectural-windows/CurvePlan";
 import SupportSection from "@/components/architectural-windows/SupportSection";
 import {
@@ -485,6 +486,7 @@ export default function CurvedWindowPage() {
           ))}
         </div>
       </section>
+      <DressingReadLink windowId="curved" />
       <ArchitecturalConsultation
         window="curved"
         title="Let’s follow the curve of your room."

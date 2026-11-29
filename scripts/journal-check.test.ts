@@ -262,6 +262,22 @@ test("private SQL store enforces atomic versions, audit records, queue dedupe an
       actor,
       ["editor", "technical", "publisher"],
     ]);
+    await assert.rejects(
+      () =>
+        db.query(
+          "insert into apex_journal_knowledge(id,dimension,label,status,data,reviewed_by,reviewed_at) values($1,'track','Missing source','verified','{}',$2,now())",
+          [crypto.randomUUID(), actor],
+        ),
+      /check constraint/,
+    );
+    await assert.rejects(
+      () =>
+        db.query(
+          "insert into apex_journal_assets(id,src,kind,source_ref,rights_status,data,approved_by) values($1,'/test.jpg','genuine','test','approved','{}',$2)",
+          [crypto.randomUUID(), actor],
+        ),
+      /check constraint/,
+    );
     const mutate = (value: unknown, expected: number) =>
       db.query("select apex_journal_mutate($1::jsonb,$2,$3,'test')", [
         JSON.stringify(value),

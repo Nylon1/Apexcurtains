@@ -60,7 +60,7 @@ create table public.apex_journal_knowledge (
   revision integer not null default 1,
   reviewed_by uuid references public.apex_journal_members(user_id),
   reviewed_at timestamptz,
-  check(status <> 'verified' or (reviewed_by is not null and reviewed_at is not null and source_url like 'https://%'))
+  check(status <> 'verified' or (reviewed_by is not null and reviewed_at is not null and source_url is not null and source_url like 'https://%'))
 );
 create index apex_journal_knowledge_lookup on public.apex_journal_knowledge(dimension,status,label);
 create table public.apex_journal_relationships (
@@ -79,7 +79,7 @@ create table public.apex_journal_assets (
   rights_evidence text,
   data jsonb not null,
   approved_by uuid references public.apex_journal_members(user_id),
-  check(rights_status <> 'approved' or (approved_by is not null and length(rights_evidence)>10))
+  check(rights_status <> 'approved' or (approved_by is not null and rights_evidence is not null and length(rights_evidence)>10))
 );
 
 -- No anonymous access. Writes use the staff- and role-checked application API.
