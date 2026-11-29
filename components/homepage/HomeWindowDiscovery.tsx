@@ -4,6 +4,7 @@ import WindowFamilyTabs from "./WindowFamilyTabs";
 import WindowGeometry from "@/components/architectural-windows/WindowGeometry";
 import { architecturalFamilies } from "@/lib/architectural-windows/discovery";
 import { windowCatalogue } from "@/lib/architectural-windows/catalogue";
+import { phaseTwoIds } from "@/lib/architectural-windows/phase-two-catalogue";
 import "./architectural-discovery.css";
 
 export default function HomeWindowDiscovery() {
@@ -85,7 +86,8 @@ export default function HomeWindowDiscovery() {
                 <p>{family.text}</p>
                 <nav aria-label={`${family.name} window guides`}>
                   {windowCatalogue
-                    .filter((window) => window.family.includes(family.name))
+                    .filter((window) => window.family.includes(family.name) &&
+                      (!phaseTwoIds.has(window.id) || ["trapezoidal", "mezzanine", "glass-box-extension", "bow"].includes(window.id)))
                     .map((window) => (
                       <Link key={window.id} href={window.href} prefetch={false}>
                         <span>{window.title}</span>

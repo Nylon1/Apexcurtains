@@ -153,7 +153,7 @@
   min-height: 650px;
 }
 .home-library-shaped .home-library-photo img {
-  object-position: center bottom;
+  object-position: center 60%;
 }
 .home-library-photo figcaption {
   position: absolute;
@@ -376,6 +376,13 @@
   }
   .home-library-photo img {
     height: 330px;
+  }
+}
+@media (min-width: 421px) and (max-width: 800px) {
+  .home-library-shaped .home-library-photo img,
+  .home-library-tall .home-library-photo img {
+    height: auto;
+    aspect-ratio: 1;
   }
 }
 @media print {

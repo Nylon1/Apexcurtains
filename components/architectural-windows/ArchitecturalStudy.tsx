@@ -1,4 +1,6 @@
 import { useId } from "react";
+import { isPhaseTwoGeometry } from "@/lib/architectural-windows/phase-two-geometry";
+import PhaseTwoStudy from "./PhaseTwoStudy";
 export default function ArchitecturalStudy({
   kind,
   title,
@@ -9,6 +11,7 @@ export default function ArchitecturalStudy({
   keys: string[];
 }) {
   const id = useId();
+  if (isPhaseTwoGeometry(kind)) return <PhaseTwoStudy kind={kind} title={title} keys={keys} />;
   const glass = "#a9c4c8",
     track = "#264b40",
     cloth = "#b09a78";

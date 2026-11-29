@@ -4,6 +4,8 @@ import type { ArchitecturalPage as PageContent } from "@/lib/architectural-windo
 import ArchitecturalHero from "./ArchitecturalHero";
 import ArchitecturalStudy from "./ArchitecturalStudy";
 import FinishedArrangement from "./FinishedArrangement";
+import PhaseTwoFinishedArrangement from "./PhaseTwoFinishedArrangement";
+import { phaseTwoIds } from "@/lib/architectural-windows/phase-two-catalogue";
 import TrackDetail from "./TrackDetail";
 import {
   ArchitecturalBreadcrumb,
@@ -137,6 +139,7 @@ export default function ArchitecturalPage({ page }: { page: PageContent }) {
           ? "motorised-architectural-voiles"
           : null;
   const film = filmSlug ? specialistProject(filmSlug).film : null;
+  const Arrangement = phaseTwoIds.has(page.id) ? PhaseTwoFinishedArrangement : FinishedArrangement;
   const schemas = [
     articleSchema({
       headline: page.name,
@@ -209,10 +212,10 @@ export default function ArchitecturalPage({ page }: { page: PageContent }) {
             title={page.diagram.title}
             keys={page.diagram.keys}
           />
-          <FinishedArrangement
+          <Arrangement
             kind={page.geometry}
             notes={page.movement}
-            single={!["atrium", "wraparound"].includes(page.id)}
+            single={!["atrium", "wraparound", "split-level"].includes(page.id)}
           />
         </div>
       </section>

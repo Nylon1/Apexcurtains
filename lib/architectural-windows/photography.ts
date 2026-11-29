@@ -1,7 +1,9 @@
+import { phaseTwoCatalogue } from "./phase-two-catalogue";
 export const directoryPhotography: Record<
   string,
   { src: string; alt: string; label: string; position?: string }
 > = Object.fromEntries([
+  ...phaseTwoCatalogue.map(item => [item.id, { src: `/architectural-windows/${item.id}-concept.webp`, alt: `Illustrative ${item.title.toLowerCase()} curtain concept, not an Apex installation`, label: "Illustrative concept" }]),
   ...[
     "curved",
     "panoramic",
@@ -13,6 +15,8 @@ export const directoryPhotography: Record<
     "atrium",
     "stairwell",
     "heritage-gothic",
+    "large",
+    "oversized",
   ].map((id) => [
     id,
     {
@@ -26,7 +30,6 @@ export const directoryPhotography: Record<
     ["angled", "hemel-hempstead-6", "Hemel Hempstead"],
     ["gable", "hemel-hempstead-3", "Hemel Hempstead"],
     ["barn", "windermere-2", "Windermere"],
-    ["large", "cotswold-1", "Cotswold"],
   ].map(([id, file, place]) => [
     id,
     {
@@ -53,14 +56,6 @@ export const directoryPhotography: Record<
       alt: "Genuine Apex double-height dining room curtains",
       label: "Apex / Double-height dining room",
       position: "50% 20%",
-    },
-  ],
-  [
-    "oversized",
-    {
-      src: "/projects/tall-window-finished-room.webp",
-      alt: "Genuine Apex curtains at tall black-framed glazing",
-      label: "Apex / Tall black-framed window",
     },
   ],
 ]);

@@ -1,0 +1,12 @@
+[
+  {
+    "page": "home",
+    "baseline": 2126.94,
+    "candidate": 2119.064
+  },
+  {
+    "page": "curved",
+    "baseline": 2015.326,
+    "candidate": 1982.849
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "target": "https://apexcurtains-43nc-4ksh2ozua-hamzas-projects-4ef62f35.vercel.app",
+  "maps": [
+    {
+      "sitemap": "/sitemap-pages.xml",
+      "urls": 130
+    },
+    {
+      "sitemap": "/sitemap-gallery.xml",
+      "urls": 31
+    },
+    {
+      "sitemap": "/sitemap-areas.xml",
+      "urls": 71
+    },
+    {
+      "sitemap": "/sitemap-advice.xml",
+      "urls": 10
+    }
+  ],
+  "checked": 242,
+  "issues": []
+}

@@ -9,7 +9,7 @@ export function ArchitecturalBreadcrumb({ current }: { current?: string }) {
       <Link href="/">Home</Link>
       {current ? (
         <>
-          <Link href="/window-types">Architectural window library</Link>
+          <Link href="/window-types" prefetch={false}>Architectural window library</Link>
           <span aria-current="page">{current}</span>
         </>
       ) : (

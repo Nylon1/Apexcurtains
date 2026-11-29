@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ks",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+    "expectedSha256": "af923c0c3712c08ca78b3ae48d26f590a0d9a7c8339a682df3bed0b6d947d357",
+    "checked": "2026-11-29T14:08:59.077046+00:00",
+    "status": 200,
+    "sha256": "af923c0c3712c08ca78b3ae48d26f590a0d9a7c8339a682df3bed0b6d947d357",
+    "pdf": true,
+    "matchesGovernedSource": true
+  },
+  {
+    "id": "cs",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+    "expectedSha256": "f3c864774529c2f2a3603cdfdf09e5558eee5165ebd179dd366b571b206c968f",
+    "checked": "2026-11-29T14:08:59.079153+00:00",
+    "status": 200,
+    "sha256": "f3c864774529c2f2a3603cdfdf09e5558eee5165ebd179dd366b571b206c968f",
+    "pdf": true,
+    "matchesGovernedSource": true
+  },
+  {
+    "id": "shuttle",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+    "expectedSha256": "27291a5e22393968c09b25d230d19af5a799ca7faa1b1c6d2808669ca868c753",
+    "checked": "2026-11-29T14:08:59.081549+00:00",
+    "status": 200,
+    "sha256": "27291a5e22393968c09b25d230d19af5a799ca7faa1b1c6d2808669ca868c753",
+    "pdf": true,
+    "matchesGovernedSource": true
+  },
+  {
+    "id": "motor-manual",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+    "expectedSha256": "31bce30cf18efb9e1e21adff87605724320bfbb17d74777c9e96ed33af71a1ba",
+    "checked": "2026-11-29T14:08:59.083051+00:00",
+    "status": 200,
+    "sha256": "31bce30cf18efb9e1e21adff87605724320bfbb17d74777c9e96ed33af71a1ba",
+    "pdf": true,
+    "matchesGovernedSource": true
+  },
+  {
+    "id": "recess-gen2",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_1969_FMS%20PLUS%20Recess_GEN2_Pleat%20curtain_Straight_A4.pdf",
+    "expectedSha256": "3c00f8e8d88802056c2e5c2353303dbf7da5d7c5dbaff108b3615ef3016ce03a",
+    "checked": "2026-11-29T14:08:59.773415+00:00",
+    "status": 200,
+    "sha256": "3c00f8e8d88802056c2e5c2353303dbf7da5d7c5dbaff108b3615ef3016ce03a",
+    "pdf": true,
+    "matchesGovernedSource": true
+  },
+  {
+    "id": "pelmet",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2469_technische%20leaflet_EN_Koofprotocol_190826.pdf",
+    "expectedSha256": "b999aaee307653b144e82d360a3f23c8d76ad5a5c6e4b4fff7659e8d05435fb8",
+    "checked": "2026-11-29T14:08:59.818148+00:00",
+    "status": 200,
+    "sha256": "b999aaee307653b144e82d360a3f23c8d76ad5a5c6e4b4fff7659e8d05435fb8",
+    "pdf": true,
+    "matchesGovernedSource": true
+  },
+  {
+    "id": "assembly",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_634_FMS_Manual_V1_1.pdf",
+    "expectedSha256": "d7b22e123357fea506d29b940f7ab38a6dc52fcc17bea154414965886acccfeb",
+    "checked": "2026-11-29T14:08:59.865769+00:00",
+    "status": 200,
+    "sha256": "d7b22e123357fea506d29b940f7ab38a6dc52fcc17bea154414965886acccfeb",
+    "pdf": true,
+    "matchesGovernedSource": true
+  },
+  {
+    "id": "fabric-height",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2532_FOREST_Curtainheight%20Chart_ENG_161026_WEB.pdf",
+    "expectedSha256": "22d15ff9fca28568dbd6ab5c4ac58e7a39f5913c1c81b638116f7092174148f4",
+    "checked": "2026-11-29T14:08:59.914437+00:00",
+    "status": 200,
+    "sha256": "22d15ff9fca28568dbd6ab5c4ac58e7a39f5913c1c81b638116f7092174148f4",
+    "pdf": true,
+    "matchesGovernedSource": true
+  },
+  {
+    "id": "overview",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2252_FOREST_ALGEMEEN_Overview_GB_241225_WEB.pdf",
+    "expectedSha256": "6048f5490226931607123b846ac0341fc083818a79d4e0a2316e0385ee2676ce",
+    "checked": "2026-11-29T14:08:59.993341+00:00",
+    "status": 200,
+    "sha256": "6048f5490226931607123b846ac0341fc083818a79d4e0a2316e0385ee2676ce",
+    "pdf": true,
+    "matchesGovernedSource": true
+  }
+]

@@ -1,3 +1,4 @@
+import { phaseTwoPages } from "@/lib/architectural-windows/phase-two";
 import { architecturalPages } from "@/lib/architectural-windows/pages";
 import { NextResponse } from "next/server";
 import { buildXml, baseUrl } from "@/lib/sitemap-utils";
@@ -11,7 +12,7 @@ export const dynamic = "force-static";
 
 export async function GET() {
   const urls = [
-    ...architecturalPages.map(page => ({ loc: `${baseUrl}${page.route}`, changefreq: "monthly", priority: "0.80" })),
+    ...[...architecturalPages, ...phaseTwoPages].map(page => ({ loc: `${baseUrl}${page.route}`, changefreq: "monthly", priority: "0.80" })),
     { loc: `${baseUrl}/curved-window-curtains`, changefreq: "monthly", priority: "0.80" },
     { loc: `${baseUrl}/curtain-care-and-styling`, changefreq: "monthly", priority: "0.80" },
     ...[...Object.values(architecturalGuides).map((guide) => guide.path), architecturalPlannerPath].map((path) => ({ loc: `${baseUrl}${path}` })),

@@ -1,0 +1,392 @@
+{
+  "date": "2026-11-29",
+  "scope": "All 38 directory photographs, 30 architectural guide hero concepts and four homepage categories. Supporting project/material photographs remain explicitly labelled evidence of the stated technique, not invented installations of each geometry.",
+  "categories": [
+    {
+      "id": "apex",
+      "route": "/apex-curtains",
+      "source": "/projects/portfolio/jesmond-2.webp",
+      "sourceLabel": "Apex / Jesmond",
+      "visualCue": "A peaked gable and two sloping curtain headings. Genuine Jesmond installation.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "triangular",
+      "route": "/triangular-window-curtains",
+      "source": "/projects/peterborough-bedroom-blackout-curtains-peterborough.jpeg",
+      "sourceLabel": "Apex / Peterborough",
+      "visualCue": "Triangular upper glazing and matching sloped curtains. Genuine Peterborough installation.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "angled",
+      "route": "/angled-window-curtains",
+      "source": "/projects/portfolio/hemel-hempstead-6.webp",
+      "sourceLabel": "Apex / Hemel Hempstead",
+      "visualCue": "A single sloping side and asymmetric curtain drop. Genuine Hemel Hempstead detail.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "gable",
+      "route": "/gable-end-curtains",
+      "source": "/projects/portfolio/hemel-hempstead-3.webp",
+      "sourceLabel": "Apex / Hemel Hempstead",
+      "visualCue": "Complete two-slope gable end. Genuine Hemel Hempstead installation.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "arched",
+      "route": "/arched-window-curtains",
+      "source": "/architectural-windows/arched-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A rounded window crown beneath a level curtain line.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "heritage-gothic",
+      "route": "/heritage-gothic-window-curtains",
+      "source": "/architectural-windows/heritage-gothic-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A pointed Gothic arch and historic stone detail.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "double-height",
+      "route": "/tall-window-curtains",
+      "source": "/projects/tall-dining-room-curtains.jpg",
+      "sourceLabel": "Apex / Double-height dining room",
+      "visualCue": "A tall continuous curtain drop with an adjacent upper gallery. Genuine dining-room record.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "triple-height",
+      "route": "/triple-height-window-curtains",
+      "source": "/architectural-windows/triple-height-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Two upper galleries beside glazing through three levels.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "atrium",
+      "route": "/atrium-window-curtains",
+      "source": "/architectural-windows/atrium-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "An internal glazed-roof volume, gallery and vertical perimeter curtains.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "stairwell",
+      "route": "/stairwell-window-curtains",
+      "source": "/architectural-windows/stairwell-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A window at the stair flight/landing, with curtains outside the stair route.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "panoramic",
+      "route": "/panoramic-window-curtains",
+      "source": "/architectural-windows/panoramic-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Broad horizontal glazing and an extended outlook.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "glass-facade",
+      "route": "/glass-facade-curtains",
+      "source": "/architectural-windows/glass-facade-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A broad full-height mullioned glazed elevation.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "oversized",
+      "route": "/oversized-architectural-curtains",
+      "source": "/architectural-windows/oversized-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A complete broad and tall rectangular window wall, long curtain drops and small furniture establishing scale.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "curved",
+      "route": "/curved-window-curtains",
+      "source": "/architectural-windows/curved-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A visibly curved glazed wall and matching level track route.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "corner",
+      "route": "/corner-window-curtains",
+      "source": "/architectural-windows/corner-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Two glazed elevations meeting at a corner.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "wraparound",
+      "route": "/wraparound-window-curtains",
+      "source": "/architectural-windows/wraparound-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Glazing across several sides of one room.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "barn",
+      "route": "/barn-conversion-curtains",
+      "source": "/projects/portfolio/windermere-2.webp",
+      "sourceLabel": "Apex / Windermere",
+      "visualCue": "Exposed timber and a gable. Genuine Windermere shaped-glazing evidence; not a new claim that its building history is a verified barn conversion.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "large",
+      "route": "/large-window-curtains",
+      "source": "/architectural-windows/large-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Large rectangular patio glazing with a level head and end stacks.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "trapezoidal",
+      "route": "/trapezoidal-window-curtains",
+      "source": "/architectural-windows/trapezoidal-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Four straight sides with an unequal-height sloping head.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "circular",
+      "route": "/circular-window-curtains",
+      "source": "/architectural-windows/circular-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A complete circular porthole framed from a separate straight track.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "half-moon",
+      "route": "/half-moon-window-curtains",
+      "source": "/architectural-windows/half-moon-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A semicircular fanlight with a horizontal base.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "polygonal",
+      "route": "/polygonal-window-curtains",
+      "source": "/architectural-windows/polygonal-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A straight-sided opening with multiple clipped corner edges.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "sawtooth",
+      "route": "/sawtooth-window-curtains",
+      "source": "/architectural-windows/sawtooth-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Repeating roof northlights; curtains remain on the vertical wall windows.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "mezzanine",
+      "route": "/mezzanine-window-curtains",
+      "source": "/architectural-windows/mezzanine-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Full-height glazing beside an upper gallery.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "clerestory",
+      "route": "/clerestory-window-curtains",
+      "source": "/architectural-windows/clerestory-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A high horizontal window band and short curtains.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "industrial-conversion",
+      "route": "/industrial-conversion-window-curtains",
+      "source": "/architectural-windows/industrial-conversion-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Tall factory-style multi-pane windows, brick piers and retained beams.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "penthouse",
+      "route": "/penthouse-window-curtains",
+      "source": "/architectural-windows/penthouse-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Elevated skyline and terrace-facing glazing.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "split-level",
+      "route": "/split-level-window-curtains",
+      "source": "/architectural-windows/split-level-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Visible floor steps and curtains at distinct floor levels.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "courtyard",
+      "route": "/courtyard-glazing-curtains",
+      "source": "/architectural-windows/courtyard-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Facing glazed rooms around a central garden court.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "orangery",
+      "route": "/orangery-window-curtains",
+      "source": "/architectural-windows/orangery-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Vertical garden windows beneath a visibly uncovered roof lantern.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "glass-box-extension",
+      "route": "/glass-box-extension-curtains",
+      "source": "/architectural-windows/glass-box-extension-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A visible glass roof and side walls, with a separate room-side support portal.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "retractable-glass-wall",
+      "route": "/retractable-glass-wall-curtains",
+      "source": "/architectural-windows/retractable-glass-wall-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "An open glazed wall with the folded glass leaves visibly parked to one side.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "pivot-door",
+      "route": "/oversized-pivot-door-curtains",
+      "source": "/architectural-windows/pivot-door-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A large open glass leaf with an inset pivot pin and a short tail beyond its axis.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "bow",
+      "route": "/bow-window-curtains",
+      "source": "/architectural-windows/bow-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Several shallow facets following a gently projecting bow.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "oversized-bay",
+      "route": "/oversized-bay-window-curtains",
+      "source": "/architectural-windows/oversized-bay-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A broad central window and angled projecting returns.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "palladian",
+      "route": "/palladian-window-curtains",
+      "source": "/architectural-windows/palladian-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A taller round-arched centre with lower rectangular sidelights.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "georgian-sash",
+      "route": "/oversized-georgian-sash-window-curtains",
+      "source": "/architectural-windows/georgian-sash-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "Tall multi-pane sash windows with meeting rails.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    },
+    {
+      "id": "dormer",
+      "route": "/dormer-window-curtains",
+      "source": "/architectural-windows/dormer-concept.webp",
+      "sourceLabel": "Illustrative concept",
+      "visualCue": "A vertical window within roof-room cheeks, rather than an inclined rooflight.",
+      "desktopReviewed": true,
+      "mobileReviewed": true
+    }
+  ],
+  "homepage": [
+    {
+      "family": "Shaped",
+      "source": "/projects/portfolio/jesmond-2.webp",
+      "evidence": "Genuine Jesmond peaked-gable installation. Desktop focal point changed to 60% to retain the apex; existing mobile bottom alignment retained."
+    },
+    {
+      "family": "Tall",
+      "source": "/projects/tall-dining-room-curtains.jpg",
+      "evidence": "Genuine double-height dining-room drop and adjacent upper gallery. Shaped and tall categories can overlap."
+    },
+    {
+      "family": "Wide",
+      "source": "/architectural-windows/panoramic-concept.webp",
+      "evidence": "Broad horizontal glazing and long outlook. Labelled AI-generated architectural concept."
+    },
+    {
+      "family": "Curved",
+      "source": "/architectural-windows/curved-concept.webp",
+      "evidence": "Curved glazing and corresponding curtain route. Labelled AI-generated architectural concept."
+    }
+  ],
+  "homepageHero": "Original genuine Oxford residential gable remains the lead image. Apex, triangular and gable-end positioning is retained.",
+  "responsiveWidthsChecked": [
+    320,
+    390,
+    420,
+    421,
+    450,
+    600,
+    768,
+    800,
+    801,
+    1024,
+    1440,
+    1920
+  ],
+  "sourceChanges": [
+    "Large windows: replaced a Cotswold gable card with rectangular patio-glazing concept.",
+    "Oversized: replaced a narrow cropped curtain detail with a full broad/tall window-wall concept.",
+    "Homepage Shaped: corrected desktop focal point so the peak is visible.",
+    "Homepage Shaped/Tall at 421\u2013800px: square photo areas retain the complete window form instead of shallow tablet crops. Narrow-phone, desktop and four-category layouts retained."
+  ],
+  "physicalPhoneTested": false
+}

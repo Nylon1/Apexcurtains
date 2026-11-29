@@ -10,7 +10,7 @@ export default function WindowGeometry({
   position?: "open" | "closed" | "single";
 }) {
   const id = useId().replace(/:/g, "");
-  const shapes: Record<Geometry, string> = {
+  const shapes: Record<string, string> = {
     apex: "M45 150V72L150 15L255 72V150Z",
     triangle: "M45 150L255 20V150Z",
     slope: "M40 150V70L260 25V150Z",

@@ -7,12 +7,18 @@ import {
   windowCatalogue,
   type WindowFamily,
 } from "@/lib/architectural-windows/catalogue";
-import WindowGeometry from "./WindowGeometry";
+import WindowGeometry from "./DirectoryGeometry";
 
 export default function WindowDirectory() {
   const [filter, setFilter] = useState<WindowFamily | "All">("All");
+  const [query, setQuery] = useState("");
+  const normalise = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const terms = normalise(query).trim().split(/\s+/).filter(Boolean);
+  const matches = (item: typeof windowCatalogue[number]) =>
+    (filter === "All" || item.family.includes(filter)) &&
+    terms.every(term => normalise(`${item.title} ${item.id.replaceAll("-", " ")} ${item.description} ${item.family.join(" ")} window windows curtain curtains`).includes(term));
   const visible = windowCatalogue.filter(
-    (item) => filter === "All" || item.family.includes(filter),
+    matches,
   );
   return (
     <section
@@ -34,12 +40,17 @@ export default function WindowDirectory() {
           more than one family.
         </p>
       </div>
+      <div className="aw-directory-search">
+        <label htmlFor="window-type-search">Find a window type</label>
+        <input id="window-type-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Try circular, mezzanine or bay…" aria-controls="architectural-window-results" />
+        {query && <button type="button" onClick={() => setQuery("")}>Clear search</button>}
+      </div>
       <div
         className="aw-filters"
         role="group"
         aria-label="Filter window families"
       >
-        {(["All", "Shaped", "Tall", "Wide", "Curved"] as const).map(
+        {(["All", "Shaped", "Tall", "Wide", "Curved", "Heritage", "Spaces"] as const).map(
           (family) => (
             <button
               type="button"
@@ -47,7 +58,7 @@ export default function WindowDirectory() {
               aria-pressed={filter === family}
               onClick={() => setFilter(family)}
             >
-              {family}
+              {{ All: "All windows", Shaped: "Shaped & Geometric", Tall: "Tall & Multi-Level", Wide: "Wide & Expansive", Curved: "Curved & Multi-Angle", Heritage: "Heritage & Period", Spaces: "Architectural Spaces" }[family]}
             </button>
           ),
         )}
@@ -56,11 +67,12 @@ export default function WindowDirectory() {
         {visible.length} window types · Illustrative geometry, not installation
         drawings
       </p>
-      <div className="aw-directory-grid">
+      {visible.length === 0 && <p className="aw-search-empty">No matching window types. Try a broader term or choose All windows.</p>}
+      <div className="aw-directory-grid" id="architectural-window-results">
         {windowCatalogue.map((item) => (
           <article
             key={item.id}
-            hidden={filter !== "All" && !item.family.includes(filter)}
+            hidden={!matches(item)}
           >
             <Link className="aw-window-card" href={item.href} prefetch={false}>
               <div className="aw-card-photo">

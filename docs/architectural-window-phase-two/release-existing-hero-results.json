@@ -1,0 +1,102 @@
+[
+  {
+    "id": "arched",
+    "mode": "desktop",
+    "overflow": false
+  },
+  {
+    "id": "heritage-gothic",
+    "mode": "desktop",
+    "overflow": false
+  },
+  {
+    "id": "triple-height",
+    "mode": "desktop",
+    "overflow": false
+  },
+  {
+    "id": "atrium",
+    "mode": "desktop",
+    "overflow": false
+  },
+  {
+    "id": "stairwell",
+    "mode": "desktop",
+    "overflow": false
+  },
+  {
+    "id": "panoramic",
+    "mode": "desktop",
+    "overflow": false
+  },
+  {
+    "id": "glass-facade",
+    "mode": "desktop",
+    "overflow": false
+  },
+  {
+    "id": "curved",
+    "mode": "desktop",
+    "overflow": false
+  },
+  {
+    "id": "corner",
+    "mode": "desktop",
+    "overflow": false
+  },
+  {
+    "id": "wraparound",
+    "mode": "desktop",
+    "overflow": false
+  },
+  {
+    "id": "arched",
+    "mode": "mobile",
+    "overflow": false
+  },
+  {
+    "id": "heritage-gothic",
+    "mode": "mobile",
+    "overflow": false
+  },
+  {
+    "id": "triple-height",
+    "mode": "mobile",
+    "overflow": false
+  },
+  {
+    "id": "atrium",
+    "mode": "mobile",
+    "overflow": false
+  },
+  {
+    "id": "stairwell",
+    "mode": "mobile",
+    "overflow": false
+  },
+  {
+    "id": "panoramic",
+    "mode": "mobile",
+    "overflow": false
+  },
+  {
+    "id": "glass-facade",
+    "mode": "mobile",
+    "overflow": false
+  },
+  {
+    "id": "curved",
+    "mode": "mobile",
+    "overflow": false
+  },
+  {
+    "id": "corner",
+    "mode": "mobile",
+    "overflow": false
+  },
+  {
+    "id": "wraparound",
+    "mode": "mobile",
+    "overflow": false
+  }
+]
