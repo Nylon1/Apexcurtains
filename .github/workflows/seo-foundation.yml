@@ -20,6 +20,7 @@ on:
       - "supabase/migrations/**"
       - "scripts/web-app-check.mjs"
       - "scripts/atelier-check.test.ts"
+      - "scripts/customer-register.test.ts"
       - "scripts/architectural-curtains.test.ts"
       - "scripts/*specifier*"
       - "docs/specifier-review/source-verification.json"
@@ -66,6 +67,9 @@ jobs:
 
       - name: Atelier material calculations and release validation
         run: npm run test:atelier
+
+      - name: Customer intake, booking, linked drafts and access boundaries
+        run: npm run test:customers
 
       - name: Architectural brief, weight and lead delivery checks
         run: npm run test:architecture

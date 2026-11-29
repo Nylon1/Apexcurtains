@@ -1,0 +1,33 @@
+[
+  {
+    "mode": "desktop",
+    "posts": 2,
+    "links": 1,
+    "violations": [],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "mode": "mobile",
+    "posts": 2,
+    "links": 1,
+    "violations": [],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "path": "/api/customers",
+    "status": 401,
+    "privateHeaders": "private, no-store",
+    "login": false
+  },
+  {
+    "path": "/admin/customers",
+    "status": 200,
+    "privateHeaders": "no-store",
+    "login": true
+  },
+  {
+    "crossOriginPost": 403
+  }
+]
