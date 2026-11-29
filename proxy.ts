@@ -2,6 +2,11 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
 export async function proxy(request: NextRequest) {
+  // The review sandbox contains no business data and never calls a publisher.
+  // It is deliberately unavailable on production, including when a local flag is set.
+  if(request.nextUrl.pathname === "/admin/journal/demo" &&
+    (process.env.VERCEL_ENV === "preview" || process.env.JOURNAL_REVIEW_DEMO === "1" && process.env.VERCEL_ENV !== "production"))
+    return NextResponse.next({request});
   let response = NextResponse.next({ request });
 
   const supabase = createServerClient(

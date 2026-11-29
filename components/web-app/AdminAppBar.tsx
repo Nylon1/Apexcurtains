@@ -8,6 +8,7 @@ const sections = [
   { href: "/admin/healthcare", label: "Healthcare enquiries" },
   { href: "/admin/projects", label: "Gallery" },
   { href: "/admin/posts", label: "Advice posts" },
+  { href: "/admin/journal", label: "Media Studio" },
 ];
 export default function AdminAppBar() {
   const path = usePathname();

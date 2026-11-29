@@ -6,6 +6,8 @@ import ArchitectureDrawing from "@/components/architecture/ArchitectureDrawing";
 import { architecturalPlannerPath } from "@/lib/architectural-curtains";
 import { resolveProjectType } from "@/lib/architectural-enquiry";
 import "@/components/architecture/architecture.css";
+import { DressingGateway } from "@/components/advice/dressing/DressingConnections";
+import { journalContext } from "@/lib/journal/attribution";
 
 export const metadata: Metadata = {
   title: "Architectural curtain project planner",
@@ -18,7 +20,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default async function Page({ searchParams }: { searchParams: Promise<{ type?: string | string[]; window?: string | string[] }> }) {
+export default async function Page({ searchParams }: { searchParams: Promise<{ type?: string | string[]; window?: string | string[]; journal?:string|string[]; source?:string|string[] }> }) {
   const params = await searchParams;
   const type = resolveProjectType(params.type);
   const shape = resolveArchitecturalWindow(params.window);
@@ -44,7 +46,8 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ t
           </div>
         </div>
       </header>
-      <ProjectPlanner key={`${type}:${shape}`} initialType={type} initialShape={shape} />
+      <ProjectPlanner key={`${type}:${shape}`} initialType={type} initialShape={shape} journal={journalContext(params.journal,params.source)} />
+      <DressingGateway />
     </main>
   );
 }

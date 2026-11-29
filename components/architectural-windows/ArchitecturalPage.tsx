@@ -20,6 +20,7 @@ import {
   technicalReviewDate,
 } from "@/lib/architectural-windows/technical";
 import "./architectural-windows.css";
+import { DressingReadLink } from "@/components/advice/dressing/DressingConnections";
 
 export function architecturalMetadata(page: PageContent): Metadata {
   return {
@@ -345,6 +346,7 @@ export default function ArchitecturalPage({ page }: { page: PageContent }) {
         ))}
         <Link href="/gallery">Genuine Apex projects ↗</Link>
       </nav>
+      <DressingReadLink windowId={page.id} />
     </main>
   );
 }

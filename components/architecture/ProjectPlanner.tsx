@@ -38,7 +38,7 @@ const steps = [
   { title: "Contact and files", detail: "Let us know how to reach you. Photos and drawings are welcome." },
 ];
 
-export default function ProjectPlanner({ initialType, initialShape = "" }: { initialType: ProjectType; initialShape?: string }) {
+export default function ProjectPlanner({ initialType, initialShape = "", journal }: { initialType: ProjectType; initialShape?: string; journal?:{articleRef:string;source:string} }) {
   const counts = useEnquiryCounts("planner");
   const [stage, setStage] = useState(0);
   const [type, setType] = useState(initialType);
@@ -158,6 +158,7 @@ export default function ProjectPlanner({ initialType, initialShape = "" }: { ini
           </div>
           <noscript><p>JavaScript is needed for this guided form. You can also <Link href="/contact">contact Apex directly</Link>.</p></noscript>
           <form ref={formRef} onSubmit={submit} onChange={() => { submissionKey.current = undefined; formRef.current?.querySelectorAll('[aria-invalid="true"]').forEach(field => { field.removeAttribute("aria-invalid"); field.removeAttribute("aria-describedby"); }); }} method="post" action="/api/send-lead" encType="multipart/form-data" aria-busy={sending} noValidate>
+            {journal&&<><input type="hidden" name="journalArticleId" value={journal.articleRef}/><input type="hidden" name="journalSource" value={journal.source}/></>}
             <input type="hidden" name="journey" value="architectural" />
             <label className="arch-trap" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" /></label>
             <fieldset data-stage={0} hidden={stage !== 0} disabled={sending} aria-label="Property and window">

@@ -22,6 +22,8 @@ on:
       - "scripts/atelier-check.test.ts"
       - "scripts/architectural-curtains.test.ts"
       - "scripts/architectural-windows.test.ts"
+      - "scripts/journal-check.test.ts"
+      - "docs/apex-journal-review/schema.sql"
       - "docs/architectural-window-review/source-verification.json"
       - "scripts/*specifier*"
       - "docs/specifier-review/source-verification.json"
@@ -71,6 +73,9 @@ jobs:
 
       - name: Architectural brief, weight and lead delivery checks
         run: npm run test:architecture
+
+      - name: Journal governance, provenance, planning and private SQL access checks
+        run: npm run test:journal
 
       - name: Architectural window routes, enquiry context and source provenance
         run: npm run test:architectural-windows && npx tsx --test scripts/architectural-phase-two.test.ts

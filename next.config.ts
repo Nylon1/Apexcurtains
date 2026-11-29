@@ -30,6 +30,7 @@ const nextConfig: NextConfig = {
     ];
   },
   outputFileTracingIncludes: {
+    "/api/journal/package/[id]": ["./docs/apex-journal-review/packages/*.zip"],
     "/api/atelier/**/*": [
       "./public/visualiser/double-pinch-gable-desktop.webp",
       "./public/atelier-products/forest-ks-white.webp",
