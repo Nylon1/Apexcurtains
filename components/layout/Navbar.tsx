@@ -170,6 +170,7 @@ function Navigation({ pathname }: { pathname: string }) {
             </a>
             <TrackedLink
               href="/architectural-curtain-project-planner"
+              prefetch={false}
               eventName="architectural_project_planner_click"
               eventData={{ source: "main_navigation" }}
               className="site-project-button"
@@ -292,6 +293,7 @@ function Navigation({ pathname }: { pathname: string }) {
         <div className="site-mobile-contact">
           <TrackedLink
             href="/architectural-curtain-project-planner"
+            prefetch={false}
             eventName="architectural_project_planner_click"
             eventData={{ source: "mobile_navigation" }}
             className="site-project-button"

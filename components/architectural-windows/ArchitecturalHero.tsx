@@ -73,6 +73,7 @@ export default function ArchitecturalHero({
       <div className="aw-hero-introduction">
         <p className="aw-lead">{introduction}</p>
         <Link
+          prefetch={false}
           className="aw-button"
           href={`/architectural-curtain-project-planner?window=${id}`}
         >
