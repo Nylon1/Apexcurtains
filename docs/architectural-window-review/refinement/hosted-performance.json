@@ -1,0 +1,56 @@
+{
+  "commit": "b60b5c7661a20a7da1076f7aed0b36cbe9c25e54",
+  "url": "https://apexcurtains-43nc-8az2uebzd-hamzas-projects-4ef62f35.vercel.app/curved-window-curtains",
+  "method": "Three sequential mobile Lighthouse runs, default simulated mobile throttling; preview authorised with session cookie to exclude the share-link redirect. No production change. Lab results, not field Core Web Vitals.",
+  "runs": [
+    {
+      "run": 1,
+      "fetchTime": "2026-11-29T10:46:52.773Z",
+      "lighthouseVersion": "13.6.0",
+      "performance": 88.0,
+      "accessibility": 100,
+      "seo": 61.0,
+      "LCPms": 3276.9494999999997,
+      "CLS": 0,
+      "TBTms": 249.6315000000002,
+      "seoFindings": [
+        "Page is blocked from indexing",
+        "robots.txt is not valid"
+      ]
+    },
+    {
+      "run": 2,
+      "fetchTime": "2026-11-29T10:47:31.534Z",
+      "lighthouseVersion": "13.6.0",
+      "performance": 91.0,
+      "accessibility": 100,
+      "seo": 61.0,
+      "LCPms": 3371.794,
+      "CLS": 0,
+      "TBTms": 89.00000000000023,
+      "seoFindings": [
+        "Page is blocked from indexing",
+        "robots.txt is not valid"
+      ]
+    },
+    {
+      "run": 3,
+      "fetchTime": "2026-11-29T10:48:30.459Z",
+      "lighthouseVersion": "13.6.0",
+      "performance": 89.0,
+      "accessibility": 100,
+      "seo": 61.0,
+      "LCPms": 3285.29,
+      "CLS": 0,
+      "TBTms": 196.86900000000014,
+      "seoFindings": [
+        "Page is blocked from indexing",
+        "robots.txt is not valid"
+      ]
+    }
+  ],
+  "medianLCPms": 3285.29,
+  "targetLCPms": 2500,
+  "targetPassed": false,
+  "previewSEO": "Vercel noindex and the separately fetched protected robots route lower the preview score. The local production-build SEO score is 100; no indexing protection was removed."
+}

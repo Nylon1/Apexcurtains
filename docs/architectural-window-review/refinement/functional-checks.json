@@ -14,7 +14,7 @@
   "planner": "Prefill, back/forward persistence, customer edit and mocked successful delivery passed; no live submission.",
   "defaultPlanner": "No query and invalid query keep original blank shape.",
   "film": {
-    "currentTime": 1.2076,
+    "currentTime": 1.2128,
     "duration": 12.666667,
     "videoWidth": 720,
     "error": null
@@ -85,19 +85,19 @@
   "additionalFilms": [
     {
       "route": "triple-height-window-curtains",
-      "time": 1.0153,
+      "time": 1.0087,
       "width": 720,
       "error": null
     },
     {
       "route": "stairwell-window-curtains",
-      "time": 1.0118,
+      "time": 1.0064,
       "width": 720,
       "error": null
     },
     {
       "route": "atrium-window-curtains",
-      "time": 1.0139,
+      "time": 1.0098,
       "width": 720,
       "error": null
     }
