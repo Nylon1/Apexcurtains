@@ -23,7 +23,7 @@ on:
       - "scripts/architectural-curtains.test.ts"
       - "scripts/architectural-windows.test.ts"
       - "scripts/journal-check.test.ts"
-      - "docs/apex-journal-review/schema.sql"
+      - "docs/apex-journal-review/**"
       - "docs/architectural-window-review/source-verification.json"
       - "scripts/*specifier*"
       - "docs/specifier-review/source-verification.json"

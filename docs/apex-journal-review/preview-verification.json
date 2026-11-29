@@ -1,0 +1,79 @@
+{
+  "deployment": "dpl_CYrrmhkZzdKT8TnoxDEtSiwhqYbC",
+  "sha": "cf6af6f226f0be107dea0ff97be697f43dfe4551",
+  "environment": "preview",
+  "results": [
+    {
+      "id": "AJ-0001",
+      "status": 200,
+      "h1": "The art of dressing an apex window\nLet the gable lead.",
+      "canonical": "https://www.apexcurtains.com/advice/best-curtains-for-apex-windows-styles-that-actually-work"
+    },
+    {
+      "id": "AJ-0002",
+      "status": 200,
+      "h1": "How to style curtains around curved glazing\nFollow the room, softly.",
+      "canonical": "https://www.apexcurtains.com/advice/styling-curtains-for-curved-windows"
+    },
+    {
+      "id": "AJ-0003",
+      "status": 200,
+      "h1": "Dressing double-height windows without overwhelming the room\nMake height feel at home.",
+      "canonical": "https://www.apexcurtains.com/advice/dressing-double-height-windows"
+    },
+    {
+      "id": "AJ-0004",
+      "status": 200,
+      "h1": "Styling curtains for panoramic windows\nKeep the view in the conversation.",
+      "canonical": "https://www.apexcurtains.com/advice/styling-curtains-for-panoramic-windows"
+    },
+    {
+      "id": "AJ-0005",
+      "status": 200,
+      "h1": "Dressing arched windows with curtains\nGive the arch room to breathe.",
+      "canonical": "https://www.apexcurtains.com/advice/dressing-arched-windows-with-curtains"
+    }
+  ],
+  "curvedLinks": [
+    "/advice/styling-curtains-for-curved-windows",
+    "/advice/the-art-of-dressing-architectural-windows"
+  ],
+  "downloads": [
+    {
+      "id": "AJ-0001",
+      "status": 200,
+      "bytes": 673414,
+      "isZIP": true
+    },
+    {
+      "id": "AJ-0002",
+      "status": 200,
+      "bytes": 1019833,
+      "isZIP": true
+    },
+    {
+      "id": "AJ-0003",
+      "status": 200,
+      "bytes": 908024,
+      "isZIP": true
+    },
+    {
+      "id": "AJ-0004",
+      "status": 200,
+      "bytes": 1007609,
+      "isZIP": true
+    },
+    {
+      "id": "AJ-0005",
+      "status": 200,
+      "bytes": 1032570,
+      "isZIP": true
+    }
+  ],
+  "privateStatus": 401,
+  "sitemap": {
+    "status": 200,
+    "hasCollection": true,
+    "hasCurved": true
+  }
+}

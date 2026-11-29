@@ -1,0 +1,115 @@
+{
+  "checks": [
+    {
+      "page": "AJ-0001",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "page": "AJ-0002",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "page": "AJ-0003",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "page": "AJ-0004",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "page": "AJ-0005",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "page": "studio",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "page": "AJ-0001",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "page": "AJ-0002",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "page": "AJ-0003",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "page": "AJ-0004",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "page": "AJ-0005",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "page": "studio",
+      "width": 768,
+      "overflow": false
+    }
+  ],
+  "backlink": [
+    {
+      "href": "/apex-curtains",
+      "links": 2
+    },
+    {
+      "href": "/curved-window-curtains",
+      "links": 2
+    },
+    {
+      "href": "/tall-window-curtains",
+      "links": 2
+    },
+    {
+      "href": "/panoramic-window-curtains",
+      "links": 2
+    },
+    {
+      "href": "/arched-window-curtains",
+      "links": 2
+    },
+    {
+      "href": "/curtain-fabrics",
+      "links": 5
+    },
+    {
+      "href": "/curtain-linings",
+      "links": 5
+    },
+    {
+      "href": "/curtain-tiebacks",
+      "links": 5
+    },
+    {
+      "href": "/room-visualiser",
+      "links": 5
+    },
+    {
+      "href": "/architectural-curtain-project-planner",
+      "links": 5
+    }
+  ],
+  "curvedBacklinkVerification": {
+    "environment": "Vercel preview",
+    "deployment": "dpl_CYrrmhkZzdKT8TnoxDEtSiwhqYbC",
+    "sha": "cf6af6f226f0be107dea0ff97be697f43dfe4551",
+    "observedLinks": [
+      "/advice/styling-curtains-for-curved-windows",
+      "/advice/the-art-of-dressing-architectural-windows"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Apex Journal and Media Studio: reference release
 
-Review edition R01, 29 November 2026. Production and external accounts remain unchanged.
+Review edition R01, 29 November 2026. [Draft PR #62](https://github.com/Nylon1/Apexcurtains/pull/62). Production and external accounts remain unchanged.
 
 This candidate establishes five complete editorial stories, 25 launch briefs, a 2,500-topic proposed inventory and a reviewable Media Studio within the existing admin platform. It is not a claim that 2,500 distinct articles have been researched or commissioned. The next 20 articles remain briefs until the first five receive review.
 
@@ -109,6 +109,16 @@ Channel-specific article URLs use UTM fields. Following a story's consultation b
 
 [Visual checks](visual-checks.json) cover six editorial destinations and eight studio views at desktop 1440 px and mobile 390 px. All 28 checked views have no horizontal overflow, scoped WCAG A/AA axe violations or JavaScript page errors. [Journey checks](journey-checks.json) exercise 14 studio and reader behaviours, including revision invalidation, blocked plans, duplicate rejection, access controls, planner context and no-JavaScript comparisons. Physical-device testing has not been performed.
 
-The unit suite tests the 2,500/25/38 inventory, source/provenance records, CMS precedence and suppression, no-em-dash copy, weighted short-link X length, role approvals, approval invalidation, media allowlisting, queue dedupe, repromotion, retry reconciliation, aggregate metrics, attribution validation and the private SQL transaction/access controls. Existing SEO foundation, architectural window, enquiry, specialist guidance, sitemap and redirect tests are also run. Provider email rejection messages in the enquiry tests are expected mock cases; no real enquiry is sent.
+All ten Journal tests pass. The unit suite tests the 2,500/25/38 inventory, source/provenance records, CMS precedence and suppression, no-em-dash copy, weighted short-link X length, role approvals, approval invalidation, media allowlisting, queue dedupe, repromotion, retry reconciliation, aggregate metrics, attribution validation and the private SQL transaction/access controls. Existing SEO foundation, architectural window, enquiry, specialist guidance, sitemap and redirect tests are also run. Provider email rejection messages in the enquiry tests are expected mock cases; no real enquiry is sent.
 
 Before any production release, review the five stories and visual comparisons, confirm creative rights and actual reviewers, activate and verify the private persistence layer in an isolated environment, approve the existing-CMS issue path, and explicitly authorise website publication. Social account connection and external publication remain separate approvals. Do not commission the remaining 20 complete articles until the five-story standard has been reviewed.
+
+## Hosted preview verification
+
+[The hosted preview evidence](preview-verification.json) records code commit `cf6af6f226f0be107dea0ff97be697f43dfe4551` on deployment `dpl_CYrrmhkZzdKT8TnoxDEtSiwhqYbC`. All five reference articles return 200 with their correct canonicals. All five campaign ZIPs return 200 as ZIP files. The Advice sitemap includes the collection and new curved article. The private Journal API rejects an unauthenticated session with 401. The curved technical page now contains its return links to the styling story and collection.
+
+[Additional responsive and backlink checks](responsive-backlinks.json) cover 320 px and 768 px, with no overflow, and the ten existing specialist, material, visualiser and planner destinations. The production-mode sandbox guard was separately checked locally: the demo requires normal admin sign-in and the private ZIP endpoint returns 401, even if the local review flag is set.
+
+All six manufacturer reference endpoints returned 200 on the review date; [resolved URLs, content types and SHA-256 fingerprints](source-verification.json) are recorded. The hosted review is protected and its share link is temporary. The draft PR and this report remain the durable review record.
+
+The unchanged recoverable production baseline is main commit `b37b28ef4b697f6baed9bcb8f8dc2000244443c5`, Vercel deployment `dpl_H5aNdfUgQhaS16cMDuByUPRXNC3X`. No merge, production promotion, database migration, account connection or external publication was performed.

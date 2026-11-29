@@ -1,6 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import sharp from "sharp";
 import { PGlite } from "@electric-sql/pglite";
 import {
   approvalProblems,
@@ -23,6 +25,33 @@ import {
 } from "../lib/journal/content";
 import { socialPackage } from "../lib/journal/social";
 import { journalContext } from "../lib/journal/attribution";
+
+test("reference campaign files match their recorded dimensions, fingerprints and article sources", async () => {
+  const root = "docs/apex-journal-review";
+  const validation = JSON.parse(
+    await readFile(`${root}/creative-validation.json`, "utf8"),
+  );
+  assert.equal(validation.items.length, 25);
+  for (const item of validation.items) {
+    const bytes = await readFile(
+        `${root}/packages/${item.id}/${item.id}-${item.format}-REVIEW.jpg`,
+      ),
+      m = await sharp(bytes).metadata();
+    assert.equal(createHash("sha256").update(bytes).digest("hex"), item.sha256);
+    assert.equal(m.width, item.width);
+    assert.equal(m.height, item.height);
+  }
+  for (const story of journalStories) {
+    const text = await readFile(
+      `${root}/packages/${story.id}/article.md`,
+      "utf8",
+    );
+    assert.ok(text.includes(storyMarkdown(story)));
+    const zip = await readFile(`${root}/packages/${story.id}-REVIEW.zip`);
+    assert.equal(zip.subarray(0, 2).toString(), "PK");
+    assert.ok(zip.length < 4500000);
+  }
+});
 
 function reviewed() {
   let d = referenceDrafts()[0];
