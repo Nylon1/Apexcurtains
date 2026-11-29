@@ -1,0 +1,118 @@
+{
+  "base": "http://localhost:3014",
+  "results": [
+    {
+      "name": "library",
+      "width": 1440,
+      "h1": [
+        "Extraordinary windows.Considered curtains."
+      ],
+      "canonical": "https://www.apexcurtains.com/window-types",
+      "overflow": false,
+      "brokenImages": [],
+      "schemas": [
+        null,
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "background": "rgb(247, 243, 235)",
+      "axe": []
+    },
+    {
+      "name": "curved",
+      "width": 1440,
+      "h1": [
+        "Curtains that followthe architecture."
+      ],
+      "canonical": "https://www.apexcurtains.com/curved-window-curtains",
+      "overflow": false,
+      "brokenImages": [],
+      "schemas": [
+        null,
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "background": "rgb(247, 243, 235)",
+      "axe": []
+    },
+    {
+      "name": "library",
+      "width": 390,
+      "h1": [
+        "Extraordinary windows.Considered curtains."
+      ],
+      "canonical": "https://www.apexcurtains.com/window-types",
+      "overflow": false,
+      "brokenImages": [],
+      "schemas": [
+        null,
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "background": "rgb(247, 243, 235)",
+      "axe": []
+    },
+    {
+      "name": "curved",
+      "width": 390,
+      "h1": [
+        "Curtains that followthe architecture."
+      ],
+      "canonical": "https://www.apexcurtains.com/curved-window-curtains",
+      "overflow": false,
+      "brokenImages": [],
+      "schemas": [
+        null,
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "background": "rgb(247, 243, 235)",
+      "axe": []
+    },
+    {
+      "name": "library",
+      "width": 320,
+      "h1": [
+        "Extraordinary windows.Considered curtains."
+      ],
+      "canonical": "https://www.apexcurtains.com/window-types",
+      "overflow": false,
+      "brokenImages": [],
+      "schemas": [
+        null,
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "background": "rgb(247, 243, 235)",
+      "axe": []
+    },
+    {
+      "name": "curved",
+      "width": 320,
+      "h1": [
+        "Curtains that followthe architecture."
+      ],
+      "canonical": "https://www.apexcurtains.com/curved-window-curtains",
+      "overflow": false,
+      "brokenImages": [],
+      "schemas": [
+        null,
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "background": "rgb(247, 243, 235)",
+      "axe": []
+    },
+    {
+      "noJSDirectoryLinks": 18
+    },
+    {
+      "noJSFaq": 6,
+      "noJSH1": "Curtains that followthe architecture."
+    }
+  ],
+  "errors": []
+}

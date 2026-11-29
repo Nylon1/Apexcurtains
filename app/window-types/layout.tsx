@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Curtains by Window Shape | Apex, Gable & Angled Glazing",
-  description: "Find curtain guidance for apex, gable-end, triangular, angled and large windows. Explore real installations, track options and specialist advice.",
+  title: "Architectural Window Library | Shaped, Tall, Wide & Curved",
+  description: "Explore curtain guidance by window geometry: apex, gable, triangular, tall, wide and curved glazing. Find track advice, genuine projects and specialist consultation.",
   alternates: { canonical: "https://www.apexcurtains.com/window-types" },
 };
 

@@ -1,0 +1,718 @@
+@layer base {
+  .public-presentation main.aw-page {
+    background-color: var(--studio-paper, #f7f3eb) !important;
+  }
+}
+.aw-page {
+  padding-top: 4.25rem;
+  --aw-paper: #f7f3eb;
+  --aw-ink: #24352e;
+  --aw-muted: #536057;
+  --aw-pine: #203b33;
+  --aw-rule: #c4bbae;
+  color: var(--aw-ink);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+.aw-page * {
+  box-sizing: border-box;
+}
+.aw-wrap {
+  width: min(100% - clamp(2.3rem, 10.8vw, 12rem), 88rem);
+  margin-inline: auto;
+}
+.aw-page h1,
+.aw-page h2 {
+  font-family: var(--font-apex-display), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.aw-page h1 {
+  font-size: clamp(3.2rem, 5.5vw, 6rem);
+  line-height: 1.02;
+}
+.aw-page h2 {
+  font-size: clamp(2.4rem, 4.1vw, 4.3rem);
+  line-height: 1.08;
+}
+.aw-page h3 {
+  font-size: 1.15rem;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.aw-page em {
+  font-weight: 400;
+  color: #695a44;
+}
+.aw-page p {
+  line-height: 1.8;
+  margin-block: 1.1rem;
+  max-width: 69ch;
+}
+.aw-page .aw-kicker {
+  margin: 0 0 1.2rem;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.aw-page .aw-lead {
+  font-size: clamp(1.1rem, 1.5vw, 1.32rem);
+  line-height: 1.65;
+}
+.aw-page a {
+  text-underline-offset: 5px;
+}
+.aw-page a:focus-visible,
+.aw-page button:focus-visible,
+.aw-page summary:focus-visible {
+  outline: 3px solid #8a632f;
+  outline-offset: 5px;
+}
+.aw-crumbs {
+  display: flex;
+  gap: 0.6rem 1.1rem;
+  flex-wrap: wrap;
+  padding-block: 1.5rem;
+  font-size: 0.72rem;
+  color: var(--aw-muted);
+}
+.aw-crumbs a {
+  text-decoration: underline;
+}
+.aw-crumbs a:after {
+  content: "/";
+  display: inline-block;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+.aw-button {
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 52px;
+  padding: 1rem 1.35rem;
+  background: var(--aw-pine);
+  color: #fffaf1;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--aw-pine);
+}
+.aw-button:hover {
+  background: #314d41;
+}
+.aw-text-link {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: underline;
+  line-height: 1.6;
+  padding-block: 0.5rem;
+}
+.aw-hero {
+  display: grid;
+  grid-template-columns: 0.85fr 1.2fr;
+  gap: 3vw;
+  align-items: center;
+  padding-block: 2rem 3rem;
+}
+.aw-hero-copy {
+  position: relative;
+  z-index: 1;
+}
+.aw-hero-copy h1 {
+  font-size: clamp(3.1rem, 4.8vw, 5.7rem);
+}
+.aw-hero-copy .aw-button {
+  margin-top: 1rem;
+}
+.aw-page .aw-hero-note {
+  font-size: 0.8rem;
+  color: var(--aw-muted);
+  max-width: 36ch;
+}
+.aw-hero-image {
+  margin: 0;
+}
+.aw-hero-image img {
+  width: 100%;
+  height: clamp(32rem, 48vw, 46rem);
+  object-fit: cover;
+  object-position: 52% center;
+}
+.aw-page figcaption,
+.aw-page .aw-caption {
+  font-size: 0.75rem;
+  line-height: 1.65;
+  color: var(--aw-muted);
+  margin-top: 0.8rem;
+  max-width: none;
+}
+.aw-page figcaption a {
+  text-decoration: underline;
+}
+.aw-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  padding-block: 1.3rem;
+  border-block: 1px solid var(--aw-rule);
+  font-size: 0.8rem;
+}
+.aw-jump a {
+  padding-block: 0.35rem;
+}
+.aw-chapter {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 8%;
+  padding-block: 6rem;
+}
+.aw-chapter-body > p:first-child {
+  margin-top: 0;
+}
+.aw-chapter-body h3 {
+  margin-top: 2rem;
+}
+.aw-chapter-body h3:first-child {
+  margin-top: 0;
+}
+.aw-intro {
+  font-size: 1.24rem;
+}
+.aw-movement {
+  background: #e9e4da;
+  padding-block: 5rem;
+}
+.aw-diagram-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 6%;
+  align-items: center;
+}
+.aw-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.aw-filters button {
+  font-size: 0.8rem;
+  min-height: 44px;
+  border: 1px solid #a7aaa0;
+  border-radius: 30px;
+  padding: 0.6rem 1rem;
+  background: transparent;
+  cursor: pointer;
+  color: var(--aw-ink);
+}
+.aw-filters button[aria-pressed="true"] {
+  background: var(--aw-ink);
+  border-color: var(--aw-ink);
+  color: var(--aw-paper);
+}
+.aw-plan {
+  padding: 1.75rem;
+  background: #f8f5ee;
+  border: 1px solid #cec6b8;
+}
+.aw-plan svg {
+  width: 100%;
+  height: auto;
+  margin-top: 1.25rem;
+}
+.aw-page .aw-plan-description {
+  font-size: 0.9rem;
+  min-height: 5rem;
+}
+.aw-cloth {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  padding-block: 6rem 1rem;
+  align-items: center;
+}
+.aw-project-photo {
+  margin: 0;
+}
+.aw-project-photo img {
+  width: 100%;
+  height: 42rem;
+  object-fit: cover;
+  object-position: center 32%;
+}
+.aw-cloth h3 {
+  margin-top: 1.8rem;
+}
+.aw-inline-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  padding-top: 1rem;
+}
+.aw-track-section {
+  background: var(--aw-pine);
+  color: #f7f3eb;
+  padding-block: 5.5rem;
+}
+.aw-track-section em,
+.aw-consultation em {
+  color: #d9c9af;
+}
+.aw-section-heading {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 8%;
+  align-items: end;
+  margin-bottom: 3rem;
+}
+.aw-track-table article {
+  display: grid;
+  grid-template-columns: 0.65fr 1.35fr;
+  gap: 5%;
+  border-top: 1px solid #6d8073;
+  padding-block: 1.6rem;
+}
+.aw-track-table p {
+  margin: 0 0 1rem;
+}
+.aw-track-table a {
+  font-size: 0.8rem;
+  text-decoration: underline;
+}
+.aw-assessment {
+  color: #e2e3d8;
+}
+.aw-track-section .aw-caption {
+  color: #d4dbd1;
+}
+.aw-two-columns,
+.aw-audience {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-block: 2rem;
+}
+.aw-audience {
+  grid-template-columns: 1fr;
+  gap: 0;
+  margin-block: 0;
+}
+.aw-film {
+  display: grid;
+  grid-template-columns: 1.1fr 0.7fr;
+  gap: 12%;
+  align-items: center;
+  padding-block: 6rem;
+}
+.aw-film figure {
+  margin: 0;
+}
+.aw-film video {
+  width: 100%;
+  max-height: 38rem;
+  aspect-ratio: 9/16;
+  object-fit: contain;
+  background: #172c25;
+}
+.aw-coordination {
+  padding-block: 5rem;
+  background: #ece5d9;
+}
+.aw-section-drawing {
+  margin: 0;
+  background: #f8f5ee;
+  padding: 1.7rem;
+}
+.aw-section-drawing svg {
+  width: 100%;
+  height: auto;
+}
+.aw-faq {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 8%;
+  padding-block: 1rem 6rem;
+}
+.aw-faq details {
+  border-top: 1px solid var(--aw-rule);
+  padding-block: 1.2rem;
+}
+.aw-faq details:last-child {
+  border-bottom: 1px solid var(--aw-rule);
+}
+.aw-faq summary {
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  line-height: 1.6;
+  padding-right: 0.5rem;
+}
+.aw-faq p {
+  font-size: 0.95rem;
+}
+.aw-consultation {
+  background: #203b33;
+  color: #f7f3eb;
+  padding-block: 5.5rem;
+}
+.aw-consultation h2 {
+  max-width: 18ch;
+  font-size: clamp(2.6rem, 5.2vw, 5.5rem);
+}
+.aw-consultation p {
+  max-width: 59ch;
+  font-size: 1.1rem;
+}
+.aw-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin-block: 2rem;
+}
+.aw-consultation .aw-button {
+  background: #ddceb8;
+  color: #203b33;
+  border-color: #ddceb8;
+}
+.aw-consultation small {
+  display: block;
+  max-width: 70ch;
+  color: #d4dbd1;
+  font-size: 0.75rem;
+  line-height: 1.7;
+}
+.aw-related {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  padding-block: 2rem;
+  font-size: 0.8rem;
+  text-decoration: underline;
+}
+.aw-library-hero {
+  padding-bottom: 3rem;
+}
+.aw-library-intro {
+  display: grid;
+  grid-template-columns: 1.7fr 0.7fr;
+  align-items: center;
+  gap: 5%;
+  padding-block: 3rem;
+}
+.aw-library-sketch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 0.5rem;
+  transform: rotate(-5deg);
+  padding: 1.5rem;
+  background: #ede7dc;
+}
+.aw-library-sketch svg:first-child {
+  grid-column: 1/-1;
+}
+.aw-library-sketch span {
+  grid-column: 1/-1;
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  text-align: center;
+  margin-top: 0.8rem;
+}
+.aw-window-icon {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.aw-window-icon path:not(:first-child) {
+  stroke: #4e6669;
+  stroke-width: 1.5;
+  fill: none;
+}
+.aw-directory {
+  padding-bottom: 5rem;
+}
+.aw-directory .aw-section-heading {
+  padding-top: 3rem;
+  border-top: 1px solid var(--aw-rule);
+}
+.aw-page .aw-result {
+  font-size: 0.75rem;
+  color: var(--aw-muted);
+  margin-block: 1rem 1.7rem;
+}
+.aw-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--aw-rule);
+  border-left: 1px solid var(--aw-rule);
+}
+.aw-directory-grid article {
+  padding: 1.8rem 1.3rem 1.3rem;
+  border-right: 1px solid var(--aw-rule);
+  border-bottom: 1px solid var(--aw-rule);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.aw-directory-grid article[hidden] {
+  display: none;
+}
+.aw-directory-grid svg {
+  height: 130px;
+  margin-bottom: 1.5rem;
+}
+.aw-directory-grid p {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  margin-block: 0.5rem 1rem;
+}
+.aw-directory-grid small {
+  font-size: 0.65rem;
+  color: var(--aw-muted);
+  margin-top: auto;
+}
+.aw-directory-grid .aw-text-link {
+  font-size: 0.75rem;
+  margin-top: auto;
+  padding-top: 0.8rem;
+}
+.aw-directory-grid small + .aw-text-link {
+  margin-top: 0;
+}
+.aw-library-feature {
+  border-block: 1px solid var(--aw-rule);
+  padding-block: 3rem;
+  display: grid;
+  grid-template-columns: 0.3fr 1.5fr 0.8fr;
+  gap: 5%;
+  align-items: center;
+}
+.aw-feature-number {
+  font:
+    italic 5rem var(--font-apex-display),
+    Georgia,
+    serif;
+  color: #8d7959;
+  align-self: start;
+}
+.aw-library-feature svg {
+  max-width: 280px;
+}
+.aw-library-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10%;
+  padding-block: 6rem;
+}
+.aw-library-links a {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.2rem;
+  border-bottom: 1px solid var(--aw-rule);
+  line-height: 1.5;
+}
+@media (min-width: 1600px) {
+  .aw-hero-copy h1 {
+    font-size: 5.4rem;
+  }
+}
+@media (max-width: 1100px) {
+  .aw-directory-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .aw-hero-copy h1 {
+    font-size: 3.8rem;
+  }
+  .aw-diagram-layout {
+    gap: 3%;
+  }
+  .aw-plan,
+  .aw-section-drawing {
+    padding: 1rem;
+  }
+}
+@media (max-width: 900px) {
+  .aw-hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .aw-hero-copy {
+    max-width: 43rem;
+  }
+  .aw-hero-copy h1 {
+    font-size: clamp(3.3rem, 8vw, 5rem);
+  }
+  .aw-hero-image img {
+    height: auto;
+    aspect-ratio: 3/2;
+  }
+  .aw-diagram-layout,
+  .aw-chapter,
+  .aw-faq {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .aw-chapter-title {
+    max-width: 35rem;
+  }
+  .aw-plan {
+    max-width: 44rem;
+  }
+  .aw-section-drawing {
+    max-width: 42rem;
+  }
+  .aw-library-intro {
+    grid-template-columns: 1fr;
+  }
+  .aw-library-sketch {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .aw-page h1 {
+    font-size: 3.2rem;
+  }
+  .aw-page h2 {
+    font-size: 2.55rem;
+  }
+  .aw-page p {
+    font-size: 0.97rem;
+    line-height: 1.8;
+  }
+  .aw-hero {
+    padding-top: 1rem;
+  }
+  .aw-hero-copy h1 {
+    font-size: 3.3rem;
+  }
+  .aw-hero-image img {
+    aspect-ratio: 1.15;
+  }
+  .aw-jump {
+    gap: 0.25rem 1.25rem;
+  }
+  .aw-chapter,
+  .aw-film,
+  .aw-library-links {
+    padding-block: 3.5rem;
+  }
+  .aw-movement,
+  .aw-coordination,
+  .aw-track-section,
+  .aw-consultation {
+    padding-block: 3.5rem;
+  }
+  .aw-cloth,
+  .aw-film,
+  .aw-section-heading,
+  .aw-library-links {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .aw-cloth {
+    padding-block: 3.5rem 0;
+  }
+  .aw-project-photo img {
+    height: 30rem;
+  }
+  .aw-track-table article {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .aw-two-columns {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .aw-film video {
+    max-height: 34rem;
+  }
+  .aw-film figure {
+    width: min(100%, 22rem);
+    margin-inline: auto;
+  }
+  .aw-faq {
+    padding-bottom: 3.5rem;
+  }
+  .aw-plan {
+    padding: 1rem 0.65rem;
+  }
+  .aw-filters button {
+    font-size: 0.75rem;
+    padding: 0.55rem 0.8rem;
+  }
+  .aw-section-drawing {
+    padding: 1rem 0.25rem;
+  }
+  .aw-library-intro {
+    padding-block: 1.5rem;
+  }
+  .aw-directory-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .aw-directory-grid article {
+    padding: 1.2rem 0.75rem 1rem;
+  }
+  .aw-directory-grid h3 {
+    font-size: 1.05rem;
+  }
+  .aw-directory-grid svg {
+    height: 105px;
+    margin-bottom: 1rem;
+  }
+  .aw-directory-grid p {
+    font-size: 0.8rem;
+  }
+  .aw-library-feature {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .aw-feature-number {
+    font-size: 3rem;
+  }
+  .aw-library-feature > svg {
+    display: none;
+  }
+  .aw-consultation .aw-button {
+    width: 100%;
+  }
+  .aw-related {
+    flex-direction: column;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aw-page * {
+    scroll-behavior: auto;
+    transition: none;
+  }
+}
+
+.aw-drawing-numbers,
+.aw-drawing-key {
+  display: none;
+}
+@media (max-width: 760px) {
+  .aw-drawing-labels {
+    display: none;
+  }
+  .aw-drawing-numbers {
+    display: block;
+  }
+  .aw-drawing-key {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 1.5rem;
+    padding-left: 1.5rem;
+    list-style: decimal;
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+}

@@ -21,6 +21,8 @@ on:
       - "scripts/web-app-check.mjs"
       - "scripts/atelier-check.test.ts"
       - "scripts/architectural-curtains.test.ts"
+      - "scripts/architectural-windows.test.ts"
+      - "docs/architectural-window-review/source-verification.json"
       - "scripts/*specifier*"
       - "docs/specifier-review/source-verification.json"
       - "package.json"
@@ -69,6 +71,9 @@ jobs:
 
       - name: Architectural brief, weight and lead delivery checks
         run: npm run test:architecture
+
+      - name: Architectural window routes, enquiry context and source provenance
+        run: npm run test:architectural-windows
 
       - name: Production build
         run: npm run build

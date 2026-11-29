@@ -1,0 +1,74 @@
+{
+  "planner": "Prefill, back/forward persistence, customer edit and mocked successful delivery passed; no live submission.",
+  "defaultPlanner": "No query and invalid query keep original blank shape.",
+  "film": {
+    "currentTime": 1.2075,
+    "duration": 12.666667,
+    "videoWidth": 720,
+    "error": null
+  },
+  "links": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/window-types",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?window=curved",
+      "status": 200
+    },
+    {
+      "path": "/gallery/norwich",
+      "status": 200
+    },
+    {
+      "path": "/curtain-headings",
+      "status": 200
+    },
+    {
+      "path": "/curtain-fabrics",
+      "status": 200
+    },
+    {
+      "path": "/curtain-linings",
+      "status": 200
+    },
+    {
+      "path": "/motorised-curtain-systems",
+      "status": 200
+    },
+    {
+      "path": "/gallery/motorised-architectural-voiles",
+      "status": 200
+    },
+    {
+      "path": "/projects/motorised-voiles-two-storey-room.mp4",
+      "status": 200
+    },
+    {
+      "path": "/professionals/specifier-resources",
+      "status": 200
+    },
+    {
+      "path": "/curtain-care-and-styling",
+      "status": 200
+    },
+    {
+      "path": "/services/measure-consultation",
+      "status": 200
+    },
+    {
+      "path": "/large-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/gallery",
+      "status": 200
+    }
+  ],
+  "keyboardFocus": "<a href=\"/gallery/norwich\"><img alt=\"Norwich: olive cloth and gathered heading beside the glazing\" loading=\"lazy\" width=\"1125\" height=\"2000\" decoding=\"async\" data-nimg=\"1\" style=\"c",
+  "errors": []
+}
