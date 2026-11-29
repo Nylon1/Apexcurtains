@@ -4,6 +4,14 @@ import { architecturalFamilies } from "@/lib/architectural-windows/discovery";
 import { windowCatalogue } from "@/lib/architectural-windows/catalogue";
 import "./architectural-discovery.css";
 
+function LinkArrow() {
+  return (
+    <svg className="home-library-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+      <path d="M7 17 17 7M7 7h10v10" />
+    </svg>
+  );
+}
+
 export default function HomeWindowDiscovery() {
   return (
     <section className="home-library" id="discover-your-window" aria-labelledby="window-discovery-title">
@@ -14,7 +22,7 @@ export default function HomeWindowDiscovery() {
         </div>
         <div>
           <p>Apex, triangular and gable-end expertise, with specialist curtain guidance for every architectural window below.</p>
-          <Link href="/window-types" prefetch={false}>Explore the complete library <span aria-hidden="true">↗</span></Link>
+          <Link href="/window-types" prefetch={false}>Explore the complete library <LinkArrow /></Link>
         </div>
       </header>
       <div className="home-library-grid studio-wrap">
@@ -27,14 +35,14 @@ export default function HomeWindowDiscovery() {
                   <Image src={family.src} alt={family.alt} width={family.width} height={family.height} loading="lazy" fetchPriority="low" unoptimized={!!family.concept} sizes="(max-width: 1100px) 44vw, 28vw" />
                 </picture>
               </div>
-              <h3 id={`home-family-${family.id}`}>{family.title} <span aria-hidden="true">↗</span></h3>
+              <h3 id={`home-family-${family.id}`}>{family.title} <LinkArrow /></h3>
               <p>{family.description}</p>
             </Link>
             <p className="home-library-caption">{family.caption}</p>
             <nav className="home-library-guide-links" aria-label={`${family.title} window guides`}>
               {family.windowIds.map((id) => {
                 const window = windowCatalogue.find((item) => item.id === id)!;
-                return <Link key={id} href={window.href} prefetch={false}>{window.title}<span aria-hidden="true">↗</span></Link>;
+                return <Link key={id} href={window.href} prefetch={false}>{window.title}<span className="home-library-guide-icon"><LinkArrow /></span></Link>;
               })}
             </nav>
           </article>
@@ -42,7 +50,7 @@ export default function HomeWindowDiscovery() {
       </div>
       <footer className="home-library-footer studio-wrap">
         <p>All 38 window guides, grouped to help you find your starting point. Shapes and spaces can overlap.</p>
-        <Link href="/architectural-curtain-project-planner" prefetch={false}>Discuss your window <span aria-hidden="true">↗</span></Link>
+        <Link href="/architectural-curtain-project-planner" prefetch={false}>Discuss your window <LinkArrow /></Link>
       </footer>
     </section>
   );
