@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   articlePath,
+  articleConsultation,
   COLLECTION_TITLE,
   COLLECTION_URL,
   dressingLinks,
@@ -231,7 +232,7 @@ export default function DressingEdition({
           )}
           <Link
             className="ed-button"
-            href={`/architectural-curtain-project-planner?journal=${story.id}&source=${encodeURIComponent(referralSource)}${["curved", "panoramic", "arched"].includes(story.windowId) ? `&window=${story.windowId}` : ""}`}
+            href={articleConsultation(story, referralSource)}
           >
             Discuss your room with Apex
           </Link>

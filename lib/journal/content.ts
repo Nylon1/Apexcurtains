@@ -152,6 +152,9 @@ export function withJournalEditions<
 export function articlePath(s: JournalStory) {
   return `/advice/${s.slug}`;
 }
+export function articleConsultation(s: JournalStory, source = "direct") {
+  return `/architectural-curtain-project-planner?${new URLSearchParams({ journal: s.id, source, window: s.windowId })}`;
+}
 export const dressingLinks = [
   { href: "/curtain-fabrics", label: "Fabric and texture" },
   { href: "/curtain-linings", label: "Lining and light" },

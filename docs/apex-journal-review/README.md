@@ -105,7 +105,7 @@ To activate business use after review: approve the schema and migration, provisi
 
 No analytics account or social account is connected. The studio displays unavailable measurements, not invented zeros. Aggregate evidence extracts require a source, period, report reference and coverage limitations. Business enquiry counts can only be entered as business-register evidence. Optional analytics counts are never relabelled as actual enquiries. No automatically summed, overlapping imports are presented as a performance dashboard.
 
-Channel-specific article URLs use UTM fields. Following a story's consultation button can carry an allowlisted article reference and recognised source into the existing architectural enquiry email. Unknown article IDs are discarded; unrecognised source values become `direct`. No personal data, raw query text, cookies, cross-device identifier or new analytics payload is added. This is journey context, not causal attribution or an enquiry-to-order funnel. The existing validation, uploads, consent choices, delivery and duplicate-submission protection remain in place.
+Channel-specific article URLs use UTM fields. Following a story's consultation button can carry an allowlisted article reference and recognised source into the existing architectural enquiry email. All five story consultation links carry their editable window category, including apex and double-height. Unknown article IDs are discarded; unrecognised source values become `direct`. No personal data, raw query text, cookies, cross-device identifier or new analytics payload is added. This is journey context, not causal attribution or an enquiry-to-order funnel. The existing validation, uploads, consent choices, delivery and duplicate-submission protection remain in place.
 
 ## Validation and remaining decisions
 
@@ -117,7 +117,7 @@ Before any production release, review the five stories and visual comparisons, c
 
 ## Hosted preview verification
 
-[The hosted preview evidence](preview-verification.json) records code commit `cf6af6f226f0be107dea0ff97be697f43dfe4551` on deployment `dpl_CYrrmhkZzdKT8TnoxDEtSiwhqYbC`. All five reference articles return 200 with their correct canonicals. All five campaign ZIPs return 200 as ZIP files. The Advice sitemap includes the collection and new curved article. The private Journal API rejects an unauthenticated session with 401. The curved technical page now contains its return links to the styling story and collection.
+[The hosted preview evidence](preview-verification.json) records code commit `e5938bdf35137f6898f13affd747c111bff9897f` on deployment `dpl_3d9ZvXuSu1ZSH2hy5H6PUu47QZLQ`. All five reference articles return 200 with their correct canonicals. All five campaign ZIPs return 200 as ZIP files. The Advice sitemap includes the collection and new curved article. The private Journal API rejects an unauthenticated session with 401. The curved technical page now contains its return links to the styling story and collection.
 
 [Additional responsive and backlink checks](responsive-backlinks.json) cover 320 px and 768 px, with no overflow, and the ten existing specialist, material, visualiser and planner destinations. The production-mode sandbox guard was separately checked locally: the demo requires normal admin sign-in and the private ZIP endpoint returns 401, even if the local review flag is set.
 

@@ -22,6 +22,7 @@ import {
   storyMarkdown,
   withJournalEditions,
   journalCmsTakesPrecedence,
+  articleConsultation,
 } from "../lib/journal/content";
 import { socialPackage } from "../lib/journal/social";
 import { journalContext } from "../lib/journal/attribution";
@@ -124,6 +125,12 @@ test("a CMS suppression flag removes the reference edition from public inventory
 test("five original reference stories have three plausible studies, sources and accurate labels", () => {
   assert.equal(journalStories.length, 5);
   for (const s of journalStories) {
+    const consultation = new URL(
+      articleConsultation(s, "pinterest"),
+      "https://www.apexcurtains.com",
+    );
+    assert.equal(consultation.searchParams.get("window"), s.windowId);
+    assert.equal(consultation.searchParams.get("journal"), s.id);
     assert.equal(s.states.length, 3);
     assert.ok(s.sections.length >= 8);
     assert.ok(storyMarkdown(s).split(/\s+/).length > 650);
