@@ -1,0 +1,26 @@
+[
+  {
+    "id": "large",
+    "prompt": "Use case: photorealistic architectural illustration for a specialist CURTAIN window guide. Generate a premium editorial interior concept, landscape 3:2. Subject must unmistakably be LARGE RECTANGULAR DOMESTIC WINDOWS: a broad flat wall of three generous rectangular full-height glazed patio-door panels with a LEVEL HORIZONTAL HEAD, no gable, arch, triangle, roof lantern or curved glazing. A normal single-storey British garden room viewed straight on from well back inside the room, the entire window head and sill/threshold visible. Beautiful warm ivory linen curtains on a discreet straight ceiling track, parked to the far left and right with graceful vertical folds and a separate light voile layer drawn to one side. View of an English walled garden, not a lake or skyline. Include a low oak dining table and pine green upholstered chair as scale references; generous stone floor, quiet premium architecture, refined daylight. Physically coherent straight window construction and real textile detail. No people, text, logos, watermarks, blinds or shutters. A clearly illustrative architectural concept, not a claimed Apex installation.",
+    "method": "Built-in image_gen; architectural concept, not an Apex installation",
+    "assets": [
+      "/architectural-windows/large-concept.webp",
+      "/architectural-windows/large-768.avif",
+      "/architectural-windows/large-1280.avif",
+      "/architectural-windows/large-concept.avif"
+    ],
+    "sourceFile": "exec-c4746297-fe7c-4246-9fbb-2fddea9ace32.png"
+  },
+  {
+    "id": "oversized",
+    "prompt": "Use case: photorealistic architectural illustration for OVERSIZED ARCHITECTURAL CURTAINS. Premium architectural editorial interior, landscape 3:2. Show an exceptionally LARGE BOTH TALL AND BROAD RECTANGULAR window wall, with a LEVEL HEAD spanning the complete opening and several full-height glass panels. A spacious double-height contemporary residential living room, camera far back at floor level so the complete window wall, high curtain track, full curtain drops AND finished floor all fit visibly within the frame with margin at top and sides. Two enormous beautifully made ivory linen curtain panels hang from the high straight track, fully stacked at the outer ends; centre glass remains open. A tiny low three-seat sofa and coffee table in the foreground establish the immense scale, a subtle upper gallery along the left side of the room shows two levels without obscuring the window. Flat ceiling, stone and pale oak, pine-green upholstery, daylight garden outlook. The defining visual is one broad and tall window wall, not a narrow window sliver, not three-storey glazing, not a glass roof. Do not crop the window head or hems. No apex, triangles, arches, curves, people, numbers, text, logos, watermarks, blinds or shutters. This is an architectural concept, not a completed installation or dimensional specification.",
+    "method": "Built-in image_gen; architectural concept, not an Apex installation",
+    "assets": [
+      "/architectural-windows/oversized-concept.webp",
+      "/architectural-windows/oversized-768.avif",
+      "/architectural-windows/oversized-1280.avif",
+      "/architectural-windows/oversized-concept.avif"
+    ],
+    "sourceFile": "exec-610d8986-f04d-4b00-8684-ae7aa63e20ff.png"
+  }
+]

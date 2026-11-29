@@ -1,3 +1,9 @@
+> Release image check: [authorisation](release-authorisation.md), [38-category image audit](release-image-audit.json), [desktop photo sheet 1](release-photo-desktop-0.jpg), [desktop sheet 2](release-photo-desktop-20.jpg), [mobile sheet 1](release-photo-mobile-0.jpg), [mobile sheet 2](release-photo-mobile-20.jpg). The earlier screenshots below remain the original review record.
+
+Current homepage: [main desktop hero](screenshots/home-release-hero-desktop.jpg), [main mobile hero](screenshots/home-release-hero-mobile.jpg), [Shaped desktop](screenshots/home-release-shaped-desktop.jpg), [Shaped mobile](screenshots/home-release-shaped-mobile.jpg), [Tall desktop](screenshots/home-release-tall-desktop.jpg), [Tall mobile](screenshots/home-release-tall-mobile.jpg), [Wide desktop](screenshots/home-release-wide-desktop.jpg), [Wide mobile](screenshots/home-release-wide-mobile.jpg), [Curved desktop](screenshots/home-release-curved-desktop.jpg), [Curved mobile](screenshots/home-release-curved-mobile.jpg).
+
+Current library: [desktop](screenshots/library-release-desktop.jpg) · [mobile](screenshots/library-release-mobile.jpg).
+
 # Phase 2 — desktop and mobile screenshots
 
 Unpublished review edition. [Release review](release-review.md) · [Performance evidence and release hold](performance-review.md) · [Local HTML review index](review.html) · [Draft PR #59](https://github.com/Nylon1/Apexcurtains/pull/59)

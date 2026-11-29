@@ -1,3 +1,5 @@
+> Publication update: the user has subsequently instructed go-live after image matching and desktop/mobile verification. See [release authorisation and retained performance exception](release-authorisation.md) and [image audit](release-image-audit.json). The original benchmark results below are preserved; they have not been converted into a pass.
+
 # Phase 2 performance review
 
 29 November 2026. Candidate `b07ba0427d039d4f60a8704c8ded53d7df2d67ff`; launched Phase 1 baseline `36c286d7bbe7dcbd1e36af069fe00c0da46b7275`.

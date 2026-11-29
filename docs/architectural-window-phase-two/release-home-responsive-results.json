@@ -1,0 +1,122 @@
+[
+  {
+    "width": 320,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
+    "width": 1024,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 1024,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 1024,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 1024,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
+    "width": 1920,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 1920,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 1920,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 1920,
+    "category": "Curved",
+    "overflow": false
+  }
+]

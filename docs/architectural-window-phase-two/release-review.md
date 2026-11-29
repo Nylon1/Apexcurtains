@@ -1,3 +1,5 @@
+> Publication update: the user has subsequently instructed go-live after image matching and desktop/mobile verification. See [release authorisation and retained performance exception](release-authorisation.md) and [image audit](release-image-audit.json). The original benchmark results below are preserved; they have not been converted into a pass.
+
 # Architectural Window Expansion — Phase 2 release review
 
 29 November 2026. **Draft PR [#59](https://github.com/Nylon1/Apexcurtains/pull/59). Production unchanged.** Application commit `b07ba0427d039d4f60a8704c8ded53d7df2d67ff`; review-evidence commits do not change the application.

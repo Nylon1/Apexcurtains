@@ -1,0 +1,458 @@
+[
+  {
+    "id": "apex",
+    "mode": "desktop",
+    "source": "/projects/portfolio/jesmond-2.webp",
+    "loaded": true
+  },
+  {
+    "id": "triangular",
+    "mode": "desktop",
+    "source": "/projects/peterborough-bedroom-blackout-curtains-peterborough.jpeg",
+    "loaded": true
+  },
+  {
+    "id": "angled",
+    "mode": "desktop",
+    "source": "/projects/portfolio/hemel-hempstead-6.webp",
+    "loaded": true
+  },
+  {
+    "id": "gable",
+    "mode": "desktop",
+    "source": "/projects/portfolio/hemel-hempstead-3.webp",
+    "loaded": true
+  },
+  {
+    "id": "arched",
+    "mode": "desktop",
+    "source": "/architectural-windows/arched-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "heritage-gothic",
+    "mode": "desktop",
+    "source": "/architectural-windows/heritage-gothic-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "double-height",
+    "mode": "desktop",
+    "source": "/projects/tall-dining-room-curtains.jpg",
+    "loaded": true
+  },
+  {
+    "id": "triple-height",
+    "mode": "desktop",
+    "source": "/architectural-windows/triple-height-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "atrium",
+    "mode": "desktop",
+    "source": "/architectural-windows/atrium-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "stairwell",
+    "mode": "desktop",
+    "source": "/architectural-windows/stairwell-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "panoramic",
+    "mode": "desktop",
+    "source": "/architectural-windows/panoramic-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "glass-facade",
+    "mode": "desktop",
+    "source": "/architectural-windows/glass-facade-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "oversized",
+    "mode": "desktop",
+    "source": "/architectural-windows/oversized-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "curved",
+    "mode": "desktop",
+    "source": "/architectural-windows/curved-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "corner",
+    "mode": "desktop",
+    "source": "/architectural-windows/corner-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "wraparound",
+    "mode": "desktop",
+    "source": "/architectural-windows/wraparound-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "barn",
+    "mode": "desktop",
+    "source": "/projects/portfolio/windermere-2.webp",
+    "loaded": true
+  },
+  {
+    "id": "large",
+    "mode": "desktop",
+    "source": "/architectural-windows/large-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "trapezoidal",
+    "mode": "desktop",
+    "source": "/architectural-windows/trapezoidal-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "circular",
+    "mode": "desktop",
+    "source": "/architectural-windows/circular-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "half-moon",
+    "mode": "desktop",
+    "source": "/architectural-windows/half-moon-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "polygonal",
+    "mode": "desktop",
+    "source": "/architectural-windows/polygonal-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "sawtooth",
+    "mode": "desktop",
+    "source": "/architectural-windows/sawtooth-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "mezzanine",
+    "mode": "desktop",
+    "source": "/architectural-windows/mezzanine-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "clerestory",
+    "mode": "desktop",
+    "source": "/architectural-windows/clerestory-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "industrial-conversion",
+    "mode": "desktop",
+    "source": "/architectural-windows/industrial-conversion-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "penthouse",
+    "mode": "desktop",
+    "source": "/architectural-windows/penthouse-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "split-level",
+    "mode": "desktop",
+    "source": "/architectural-windows/split-level-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "courtyard",
+    "mode": "desktop",
+    "source": "/architectural-windows/courtyard-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "orangery",
+    "mode": "desktop",
+    "source": "/architectural-windows/orangery-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "glass-box-extension",
+    "mode": "desktop",
+    "source": "/architectural-windows/glass-box-extension-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "retractable-glass-wall",
+    "mode": "desktop",
+    "source": "/architectural-windows/retractable-glass-wall-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "pivot-door",
+    "mode": "desktop",
+    "source": "/architectural-windows/pivot-door-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "bow",
+    "mode": "desktop",
+    "source": "/architectural-windows/bow-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "oversized-bay",
+    "mode": "desktop",
+    "source": "/architectural-windows/oversized-bay-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "palladian",
+    "mode": "desktop",
+    "source": "/architectural-windows/palladian-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "georgian-sash",
+    "mode": "desktop",
+    "source": "/architectural-windows/georgian-sash-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "dormer",
+    "mode": "desktop",
+    "source": "/architectural-windows/dormer-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "apex",
+    "mode": "mobile",
+    "source": "/projects/portfolio/jesmond-2.webp",
+    "loaded": true
+  },
+  {
+    "id": "triangular",
+    "mode": "mobile",
+    "source": "/projects/peterborough-bedroom-blackout-curtains-peterborough.jpeg",
+    "loaded": true
+  },
+  {
+    "id": "angled",
+    "mode": "mobile",
+    "source": "/projects/portfolio/hemel-hempstead-6.webp",
+    "loaded": true
+  },
+  {
+    "id": "gable",
+    "mode": "mobile",
+    "source": "/projects/portfolio/hemel-hempstead-3.webp",
+    "loaded": true
+  },
+  {
+    "id": "arched",
+    "mode": "mobile",
+    "source": "/architectural-windows/arched-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "heritage-gothic",
+    "mode": "mobile",
+    "source": "/architectural-windows/heritage-gothic-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "double-height",
+    "mode": "mobile",
+    "source": "/projects/tall-dining-room-curtains.jpg",
+    "loaded": true
+  },
+  {
+    "id": "triple-height",
+    "mode": "mobile",
+    "source": "/architectural-windows/triple-height-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "atrium",
+    "mode": "mobile",
+    "source": "/architectural-windows/atrium-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "stairwell",
+    "mode": "mobile",
+    "source": "/architectural-windows/stairwell-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "panoramic",
+    "mode": "mobile",
+    "source": "/architectural-windows/panoramic-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "glass-facade",
+    "mode": "mobile",
+    "source": "/architectural-windows/glass-facade-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "oversized",
+    "mode": "mobile",
+    "source": "/architectural-windows/oversized-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "curved",
+    "mode": "mobile",
+    "source": "/architectural-windows/curved-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "corner",
+    "mode": "mobile",
+    "source": "/architectural-windows/corner-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "wraparound",
+    "mode": "mobile",
+    "source": "/architectural-windows/wraparound-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "barn",
+    "mode": "mobile",
+    "source": "/projects/portfolio/windermere-2.webp",
+    "loaded": true
+  },
+  {
+    "id": "large",
+    "mode": "mobile",
+    "source": "/architectural-windows/large-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "trapezoidal",
+    "mode": "mobile",
+    "source": "/architectural-windows/trapezoidal-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "circular",
+    "mode": "mobile",
+    "source": "/architectural-windows/circular-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "half-moon",
+    "mode": "mobile",
+    "source": "/architectural-windows/half-moon-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "polygonal",
+    "mode": "mobile",
+    "source": "/architectural-windows/polygonal-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "sawtooth",
+    "mode": "mobile",
+    "source": "/architectural-windows/sawtooth-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "mezzanine",
+    "mode": "mobile",
+    "source": "/architectural-windows/mezzanine-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "clerestory",
+    "mode": "mobile",
+    "source": "/architectural-windows/clerestory-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "industrial-conversion",
+    "mode": "mobile",
+    "source": "/architectural-windows/industrial-conversion-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "penthouse",
+    "mode": "mobile",
+    "source": "/architectural-windows/penthouse-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "split-level",
+    "mode": "mobile",
+    "source": "/architectural-windows/split-level-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "courtyard",
+    "mode": "mobile",
+    "source": "/architectural-windows/courtyard-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "orangery",
+    "mode": "mobile",
+    "source": "/architectural-windows/orangery-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "glass-box-extension",
+    "mode": "mobile",
+    "source": "/architectural-windows/glass-box-extension-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "retractable-glass-wall",
+    "mode": "mobile",
+    "source": "/architectural-windows/retractable-glass-wall-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "pivot-door",
+    "mode": "mobile",
+    "source": "/architectural-windows/pivot-door-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "bow",
+    "mode": "mobile",
+    "source": "/architectural-windows/bow-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "oversized-bay",
+    "mode": "mobile",
+    "source": "/architectural-windows/oversized-bay-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "palladian",
+    "mode": "mobile",
+    "source": "/architectural-windows/palladian-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "georgian-sash",
+    "mode": "mobile",
+    "source": "/architectural-windows/georgian-sash-concept.webp",
+    "loaded": true
+  },
+  {
+    "id": "dormer",
+    "mode": "mobile",
+    "source": "/architectural-windows/dormer-concept.webp",
+    "loaded": true
+  }
+]
