@@ -107,12 +107,6 @@ export async function GET() {
       loc: `${baseUrl}/window-types`,
       changefreq: "weekly",
       priority: "0.95",
-      images: [
-        `${baseUrl}/window-types/apex-hero.jpg`,
-        `${baseUrl}/window-types/triangular.jpeg`,
-        `${baseUrl}/window-types/gable-end.jpeg`,
-        `${baseUrl}/window-types/barn-conversion.jpeg`,
-      ],
     },
     { loc: `${baseUrl}/apex-curtains`, changefreq: "weekly", priority: "0.95" },
     {
