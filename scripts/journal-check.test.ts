@@ -26,6 +26,7 @@ import {
 } from "../lib/journal/content";
 import { socialPackage } from "../lib/journal/social";
 import { journalContext } from "../lib/journal/attribution";
+import { resolveArchitecturalWindow } from "../lib/architectural-windows/catalogue";
 
 test("reference campaign files match their recorded dimensions, fingerprints and article sources", async () => {
   const root = "docs/apex-journal-review";
@@ -130,6 +131,11 @@ test("five original reference stories have three plausible studies, sources and 
       "https://www.apexcurtains.com",
     );
     assert.equal(consultation.searchParams.get("window"), s.windowId);
+    assert.ok(
+      resolveArchitecturalWindow(
+        consultation.searchParams.get("window") || undefined,
+      ),
+    );
     assert.equal(consultation.searchParams.get("journal"), s.id);
     assert.equal(s.states.length, 3);
     assert.ok(s.sections.length >= 8);

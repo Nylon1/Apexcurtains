@@ -169,7 +169,7 @@ export default function ProjectPlanner({ initialType, initialShape = "", journal
                   </select>
                 </label>
                 <SelectField name="property" label="Property type" options={["House", "Apartment or penthouse", "Barn conversion", "Hotel or hospitality", "Commercial or public building", "Other / not yet known"]} required />
-                <SelectField name="shape" label="Window shape" defaultValue={initialShape} options={["Rectangular", "Apex or gable", "Triangular", "Single slope or angled", ...Object.values(architecturalWindowLabels), "Mixed / not yet known"]} required />
+                <SelectField name="shape" label="Window shape" defaultValue={initialShape} options={[...new Set(["Rectangular", "Apex or gable", "Triangular", "Single slope or angled", ...Object.values(architecturalWindowLabels), "Mixed / not yet known"])]} required />
                 <label>Project postcode <input name="postcode" autoComplete="postal-code" minLength={3} maxLength={12} required /></label>
                 <label>Number of windows (optional) <input name="windows" type="number" inputMode="numeric" min="1" max="9999" step="1" /></label>
                 {type !== "residential" && (

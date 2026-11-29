@@ -182,6 +182,8 @@ export const windowCatalogue: WindowEntry[] = [
 
 export const architecturalWindowLabels: Record<string, string> = {
   ...Object.fromEntries(phaseTwoCatalogue.map(item => [item.id, item.title])),
+  apex: "Apex or gable",
+  "double-height": "Double-height",
   curved: "Curved or bay",
   panoramic: "Panoramic",
   corner: "Corner",
