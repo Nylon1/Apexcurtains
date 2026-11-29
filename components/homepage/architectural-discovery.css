@@ -14,14 +14,31 @@
 .home-library-shaped .home-library-photo img { object-position: 50% 40%; }
 .home-library-tall .home-library-photo img { object-position: 60% 50%; }
 .home-library h3 { display: flex; justify-content: space-between; gap: .4rem; font: 500 clamp(1.35rem, 2vw, 1.85rem)/1.16 var(--font-apex-display), Georgia, serif; letter-spacing: -.02em; margin: 1rem 0 .65rem; }
-.home-library h3 > span { font: 400 1rem/1.5 var(--font-geist-sans), sans-serif; }
+.home-library-arrow { display: inline-block; width: 1rem; height: 1rem; flex-shrink: 0; vertical-align: -.15em; }
+.home-library h3 > .home-library-arrow { margin-top: .2em; }
 .home-library-category > p { font-size: .94rem; line-height: 1.6; margin: 0; max-width: 35ch; }
 .home-library-category:hover h3 { text-decoration: underline; text-underline-offset: .18em; }
 .home-library .home-library-caption { color: #536057; font-size: .68rem; line-height: 1.6; margin: .7rem 0 1rem; }
-.home-library-guide-links { border-top: 1px solid #c8c2b5; }
-.home-library-guide-links a { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 44px; padding: .55rem 0; border-bottom: 1px solid #dfd9cc; font-size: .86rem; line-height: 1.45; color: inherit; text-decoration: none; }
-.home-library-guide-links a:hover { text-decoration: underline; text-underline-offset: .2em; }
-.home-library-guide-links a span { flex-shrink: 0; }
+.home-library-guide-links { display: grid; gap: .45rem; }
+.home-library-guide-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .55rem;
+  min-height: 44px;
+  padding: .55rem .7rem .55rem .85rem;
+  border: 1px solid #d4d0c3;
+  border-radius: .65rem;
+  background: #fffdf7;
+  font-size: .86rem;
+  line-height: 1.4;
+  color: #203b33;
+  text-decoration: none;
+}
+.home-library-guide-links a:hover { border-color: #203b33; background: #eceee5; }
+.home-library-guide-icon { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; flex-shrink: 0; border-radius: 50%; background: #e9ede5; color: #203b33; }
+.home-library-guide-icon .home-library-arrow { width: .85rem; height: .85rem; }
+.home-library-guide-links a:hover .home-library-guide-icon { background: #203b33; color: #fffdf7; }
 .home-library-footer { display: flex; justify-content: space-between; gap: 2rem; align-items: baseline; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid #c8c2b5; }
 .home-library-footer p { font-size: .8rem; line-height: 1.7; max-width: 58ch; margin: 0; color: #536057; }
 .home-library :is(a, button):focus-visible { outline: 2px solid #856039; outline-offset: 5px; }
