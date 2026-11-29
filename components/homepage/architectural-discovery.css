@@ -378,6 +378,13 @@
     height: 330px;
   }
 }
+@media (min-width: 421px) and (max-width: 800px) {
+  .home-library-shaped .home-library-photo img,
+  .home-library-tall .home-library-photo img {
+    height: auto;
+    aspect-ratio: 1;
+  }
+}
 @media print {
   .home-library-tabs {
     display: none;

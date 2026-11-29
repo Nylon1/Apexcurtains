@@ -16,7 +16,7 @@ Physical-phone testing has not been completed because no accessible device or re
 
 ## Image condition
 
-All 38 category photographs are checked against their defining window geometry and context. Two weak legacy cards are replaced with clearly labelled concepts: large rectangular patio glazing and a complete oversized window wall. The Shaped homepage desktop crop is adjusted to retain the apex; the approved mobile alignment and four-category layout remain. Genuine project and material photographs retain their actual provenance and qualified relevance.
+All 38 category photographs are checked against their defining window geometry and context. Two weak legacy cards are replaced with clearly labelled concepts: large rectangular patio glazing and a complete oversized window wall. The Shaped homepage desktop crop is adjusted to retain the apex; the narrow-phone alignment and four-category layout remain. Between 421px and 800px the Shaped and Tall images use a square image area to retain the peak and long drops rather than a shallow crop. Genuine project and material photographs retain their actual provenance and qualified relevance.
 
 See [category-by-category audit](release-image-audit.json), [desktop photograph sheet](release-photo-desktop-0.jpg), [mobile photograph sheet](release-photo-mobile-0.jpg) and the second sheets for the remaining categories. Exact source prompts and generated filenames are in [release image provenance](release-image-provenance.json). These concepts are illustrative and never approved construction drawings or new claims of completed Apex work.
 

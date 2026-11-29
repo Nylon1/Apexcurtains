@@ -371,7 +371,13 @@
   "responsiveWidthsChecked": [
     320,
     390,
+    420,
+    421,
+    450,
+    600,
     768,
+    800,
+    801,
     1024,
     1440,
     1920
@@ -379,7 +385,8 @@
   "sourceChanges": [
     "Large windows: replaced a Cotswold gable card with rectangular patio-glazing concept.",
     "Oversized: replaced a narrow cropped curtain detail with a full broad/tall window-wall concept.",
-    "Homepage Shaped: corrected desktop focal point so the peak is visible."
+    "Homepage Shaped: corrected desktop focal point so the peak is visible.",
+    "Homepage Shaped/Tall at 421\u2013800px: square photo areas retain the complete window form instead of shallow tablet crops. Narrow-phone, desktop and four-category layouts retained."
   ],
   "physicalPhoneTested": false
 }

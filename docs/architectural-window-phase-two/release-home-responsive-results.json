@@ -40,6 +40,86 @@
     "overflow": false
   },
   {
+    "width": 420,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 420,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 420,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 420,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
+    "width": 421,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 421,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 421,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 421,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
+    "width": 450,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 450,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 450,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 450,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
+    "width": 600,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 600,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 600,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 600,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
     "width": 768,
     "category": "Shaped",
     "overflow": false
@@ -56,6 +136,46 @@
   },
   {
     "width": 768,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
+    "width": 800,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 800,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 800,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 800,
+    "category": "Curved",
+    "overflow": false
+  },
+  {
+    "width": 801,
+    "category": "Shaped",
+    "overflow": false
+  },
+  {
+    "width": 801,
+    "category": "Tall",
+    "overflow": false
+  },
+  {
+    "width": 801,
+    "category": "Wide",
+    "overflow": false
+  },
+  {
+    "width": 801,
     "category": "Curved",
     "overflow": false
   },
