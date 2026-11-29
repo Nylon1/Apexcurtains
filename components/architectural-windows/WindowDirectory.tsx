@@ -69,6 +69,7 @@ export default function WindowDirectory() {
                   alt={directoryPhotography[item.id].alt}
                   width={768}
                   height={512}
+                  style={{ objectPosition: directoryPhotography[item.id].position }}
                   sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw"
                 />
                 <span>{directoryPhotography[item.id].label}</span>

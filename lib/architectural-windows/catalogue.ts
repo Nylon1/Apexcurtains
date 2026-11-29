@@ -41,7 +41,7 @@ export const windowCatalogue: WindowEntry[] = [
     title: "Triangular",
     family: ["Shaped"],
     geometry: "triangle",
-    description: "Three-sided glazing with an asymmetric fall.",
+    description: "Triangular glazing, shaped heads and changing curtain drops.",
     href: "/triangular-window-curtains",
   },
   {

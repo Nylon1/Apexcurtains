@@ -114,6 +114,7 @@ export default function HomePage() {
   return (
     <main className="studio-home architectural-home">
       <Hero />
+      <HomeWindowDiscovery />
       <section className="studio-wrap front-section" id="architectural-curtains" aria-labelledby="home-specialisms">
         <div className="front-intro">
           <h2 id="home-specialisms">Curtains for challenging windows</h2>
@@ -232,7 +233,6 @@ export default function HomePage() {
         <details className="studio-disclosure">
           <summary>Explore window shapes and design resources</summary>
           <div className="home-experience studio-discovery">
-            <HomeWindowDiscovery />
             <nav aria-label="Curtain guides and planning tools" className="front-guide-index">
               {guideGroups.map(({ title, Icon, links }) => (
                 <div key={title}>
