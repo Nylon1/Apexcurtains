@@ -23,7 +23,7 @@ export default function HomeWindowDiscovery() {
             <Link className="home-library-category" href={`/window-types?family=${family.name}#window-directory`} prefetch={false}>
               <div className="home-library-photo">
                 <picture>
-                  {family.concept && <source type="image/avif" srcSet={`/architectural-windows/${family.concept}-768.avif 768w, /architectural-windows/${family.concept}-1280.avif 1280w, /architectural-windows/${family.concept}-concept.avif 1536w`} sizes="(max-width: 1100px) 44vw, 28vw" />}
+                  {family.concept && <source type="image/avif" srcSet={`/architectural-windows/${family.concept}-480.avif 480w, /architectural-windows/${family.concept}-768.avif 768w, /architectural-windows/${family.concept}-1280.avif 1280w, /architectural-windows/${family.concept}-concept.avif 1536w`} sizes="(max-width: 1100px) 44vw, 28vw" />}
                   <Image src={family.src} alt={family.alt} width={family.width} height={family.height} loading="lazy" fetchPriority="low" unoptimized={!!family.concept} sizes="(max-width: 1100px) 44vw, 28vw" />
                 </picture>
               </div>

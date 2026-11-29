@@ -4,7 +4,7 @@
 
 The homepage now presents six photographic groups: Shaped & Geometric, Tall & Multi-Level, Wide & Expansive, Curved & Multi-Angle, Heritage & Period and Architectural Spaces. All 38 existing window destinations appear once as visible, crawlable direct links beneath the groups. The photographic group links open the relevant existing library filter; invalid filters fall back to All. Existing page URLs, canonicals, enquiry systems and technical guide content are preserved.
 
-The feature is a server component with no tabs or added client dependency. Images load lazily at responsive sizes. Oxford is genuine Apex work; the other five images reuse the existing geometry-specific concepts and are explicitly labelled as AI-generated, not Apex installations. No Google image is republished without rights.
+The feature is a server component with no tabs or added client dependency. Images load lazily at responsive sizes. A mobile network trace showed the small cards choosing the smallest available 768px concepts; 480px derivatives now cover that use at the existing AVIF quality setting, with the full-size variants retained for larger displays. Oxford is genuine Apex work; the other five images reuse the existing geometry-specific concepts and are explicitly labelled as AI-generated, not Apex installations. No Google image is republished without rights.
 
 ## Validation
 
