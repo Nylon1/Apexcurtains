@@ -6,12 +6,15 @@ import {
   ArchitecturalConsultation,
 } from "@/components/architectural-windows/Editorial";
 import WindowGeometry from "@/components/architectural-windows/WindowGeometry";
-import { windowCatalogue } from "@/lib/architectural-windows/catalogue";
+import { windowCatalogue, type WindowFamily } from "@/lib/architectural-windows/catalogue";
 import { breadcrumbSchema } from "@/lib/schema";
 import { SITE_URL } from "@/lib/seo-metadata";
 import "@/components/architectural-windows/architectural-windows.css";
 
-export default function WindowTypesPage() {
+export default async function WindowTypesPage({ searchParams }: { searchParams: Promise<{ family?: string | string[] }> }) {
+  const { family } = await searchParams;
+  const families: WindowFamily[] = ["Shaped", "Tall", "Wide", "Curved", "Heritage", "Spaces"];
+  const initialFamily = typeof family === "string" && families.includes(family as WindowFamily) ? family as WindowFamily : "All";
   const schema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -80,7 +83,7 @@ export default function WindowTypesPage() {
           </figure>
         </div>
       </section>
-      <WindowDirectory />
+      <WindowDirectory key={initialFamily} initialFamily={initialFamily} />
       <section className="aw-library-feature aw-wrap">
         <div className="aw-feature-number" aria-hidden="true">
           01
