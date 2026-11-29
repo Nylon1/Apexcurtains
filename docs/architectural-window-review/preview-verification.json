@@ -1,0 +1,33 @@
+{
+  "base": "https://apexcurtains-43nc-3uvft0a95-hamzas-projects-4ef62f35.vercel.app",
+  "commit": "c64a45a9f53cf55ed3496789102ebff330315be5",
+  "results": [
+    {
+      "path": "/window-types",
+      "status": 200,
+      "title": "Architectural Window Library | Shaped, Tall, Wide & Curved | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/window-types"
+    },
+    {
+      "path": "/curved-window-curtains",
+      "status": 200,
+      "title": "Curved Window Curtains | Tracks, Fabric & Motorisation | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/curved-window-curtains"
+    },
+    {
+      "path": "/architectural-curtain-project-planner?window=curved",
+      "status": 200,
+      "title": "Architectural curtain project planner | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/architectural-curtain-project-planner",
+      "shape": "Curved or bay"
+    },
+    {
+      "hero": {
+        "fetchpriority": "high",
+        "loading": "eager",
+        "sizes": "(max-width: 900px) 90vw, 52vw",
+        "loaded": true
+      }
+    }
+  ]
+}

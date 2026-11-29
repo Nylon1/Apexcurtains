@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-29",
+  "note": "Single Lighthouse mobile lab runs; not real-user Core Web Vitals. Preview authentication adds a redirect and indexing is intentionally disabled.",
+  "runs": [
+    {
+      "name": "Library",
+      "environment": "Local production build",
+      "lighthouseVersion": "13.6.0",
+      "performance": 99,
+      "accessibility": 100,
+      "seo": 100,
+      "LCP": 1066.1146,
+      "CLS": 0,
+      "TBT": 93.97135000000003,
+      "seoFindings": []
+    },
+    {
+      "name": "Curved",
+      "environment": "Authenticated Vercel preview, application c64a45a9",
+      "lighthouseVersion": "13.6.0",
+      "performance": 90,
+      "accessibility": 100,
+      "seo": 69,
+      "LCP": 3232.4440000000004,
+      "CLS": 0,
+      "TBT": 168.00000000000023,
+      "seoFindings": [
+        "Page is blocked from indexing"
+      ]
+    }
+  ]
+}

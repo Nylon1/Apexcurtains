@@ -4,6 +4,17 @@
 
 This is the first approval stage of the ten-page expansion. Review the library, the complete Curved page and its shared components before authorising the other nine guides. The main homepage feature is deliberately deferred until all ten pages are approved and ready.
 
+## Hosted preview and pull request
+
+[Draft PR #58](https://github.com/Nylon1/Apexcurtains/pull/58) · application commit `c64a45a9f53cf55ed3496789102ebff330315be5`.
+
+- [Open the Architectural Window Library preview](https://apexcurtains-43nc-3uvft0a95-hamzas-projects-4ef62f35.vercel.app/window-types?_vercel_share=dj7LJirb3C0yKUkGxb9dhzWh9qsjr04d)
+- [Open the Curved Window Curtains preview](https://apexcurtains-43nc-3uvft0a95-hamzas-projects-4ef62f35.vercel.app/curved-window-curtains?_vercel_share=dj7LJirb3C0yKUkGxb9dhzWh9qsjr04d)
+
+The temporary review link was verified in a fresh browser without a Vercel login and expires **30 November 2026 at 08:47 UTC**. Existing deployment protection remains enabled. Screenshots below remain available after the share link expires.
+
+All GitHub CI steps passed for the application commit, including repository lint, production build, healthcare, Atelier, enquiry, SEO and regression suites: [CI run](https://github.com/Nylon1/Apexcurtains/actions/runs/46248959651). Vercel preview status is Ready. No merge or production deployment was performed. The production baseline remains `9e226c24e0a093b61aa8abd6d9b89d82b496d048`.
+
 ## Review material
 
 - [Existing-resource audit, individual category research and technical boundaries](audit-and-research.md)
@@ -12,6 +23,9 @@ This is the first approval stage of the ten-page expansion. Review the library, 
 - [Live-site audit evidence](live-audit.json)
 - [Responsive, accessibility, metadata and no-JavaScript checks](browser-checks.json)
 - [Planner, film and internal-link checks](functional-checks.json)
+- [Hosted preview, canonical and enquiry-context verification](preview-verification.json)
+- [Hosted mobile accessibility and interaction checks](hosted-browser-checks.json)
+- [Mobile Lighthouse lab results](performance-checks.json)
 
 | View | Desktop | Mobile |
 | --- | --- | --- |
@@ -43,6 +57,8 @@ The consultation CTA carries `window=curved` into the existing editable planner 
 - Existing film playback confirmed, with 720-pixel source width and advancing playback time. Curved-page internal links returned HTTP 200.
 
 The shared React components were reviewed using the Vercel React best-practices checklist: static editorial content stays on the server; only the filter and plan interaction use local client state; stable keys, native buttons, named SVGs, visible focus and reduced-motion handling are retained. The hero is an optimised 251 KB WebP; other imagery is lazy loaded and film preload is disabled.
+
+Mobile Lighthouse: library **99 performance / 100 accessibility / 100 SEO** on the local production build, LCP 1.1 seconds and CLS 0. The final Curved preview scored **90 performance / 100 accessibility**, LCP 3.2 seconds, TBT 170 ms and CLS 0. The 3.2-second LCP is above the 2.5-second good threshold and remains a loading consideration for release; these are single lab runs, not field Core Web Vitals. The preview SEO score is 69 solely because Vercel deliberately blocks preview indexing; the local public-build SEO score was 100. Hero fetch priority and responsive sizing were improved after the initial run. No preview indexing protection was removed.
 
 ## Approval boundary
 
