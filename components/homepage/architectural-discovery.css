@@ -1,4 +1,4 @@
-.home-library { padding: clamp(3rem, 6vw, 6rem) 0; background: #f7f3eb; color: #203b33; }
+.home-library { padding: clamp(3rem, 6vw, 6rem) 0; background: #f7f3eb; color: #203b33; scroll-margin-top: 110px; }
 .home-library-heading { display: grid; grid-template-columns: 1.25fr .75fr; gap: 5%; align-items: end; margin-bottom: clamp(2rem, 4vw, 3rem); }
 .home-library .home-library-eyebrow { font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; line-height: 1.6; margin: 0 0 1.2rem; }
 .home-library h2 { font: 400 clamp(2.6rem, 4.9vw, 5rem)/1.04 var(--font-apex-display), Georgia, serif; letter-spacing: -.045em; margin: 0; }
