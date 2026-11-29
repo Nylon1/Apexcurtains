@@ -31,11 +31,11 @@ export function referenceDrafts(): Draft[] {
     rightsConfirmed: false,
     rightsNote: "",
     intentReviewed: false,
-    revision: 1,
+    revision: 2,
     version: 1,
     reviews: [],
     status: "draft",
-    updatedAt: "2026-11-29T09:00:00.000Z",
+    updatedAt: "2026-11-29T23:00:00.000Z",
   }));
 }
 export function draftInput(d: Draft): DraftFields {
@@ -94,6 +94,7 @@ export function storyForDraft(d: Draft): JournalStory | undefined {
     dek: d.excerpt,
     slug: d.slug,
     posterTitle: d.title,
+    headline:d.title===base.title?base.headline:d.title,
     sections,
     hero: {
       ...base.hero,

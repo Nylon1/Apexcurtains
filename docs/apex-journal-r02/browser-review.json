@@ -1,0 +1,468 @@
+{
+  "base": "http://localhost:3023",
+  "checkedAt": "2026-11-29T23:48:01.685Z",
+  "pages": [
+    {
+      "name": "AJ-0001",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "AJ-0002",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "AJ-0003",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "AJ-0004",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "AJ-0005",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "collection",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-overview",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-topics",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-drafts",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-creative",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-calendar",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-channels",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-insights",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-knowledge",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "AJ-0001",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "AJ-0002",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "AJ-0003",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "AJ-0004",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "AJ-0005",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "collection",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-overview",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-topics",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-drafts",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-creative",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-calendar",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-channels",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-insights",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "name": "studio-knowledge",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    }
+  ],
+  "interactions": [
+    {
+      "article": "AJ-0001",
+      "device": "desktop",
+      "comparisonStates": 3,
+      "schematic": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0001&source=direct&window=apex",
+      "selected": "Apex or gable"
+    },
+    {
+      "article": "AJ-0002",
+      "device": "desktop",
+      "comparisonStates": 3,
+      "schematic": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0002&source=direct&window=curved",
+      "selected": "Curved or bay"
+    },
+    {
+      "article": "AJ-0003",
+      "device": "desktop",
+      "comparisonStates": 3,
+      "schematic": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0003&source=direct&window=double-height",
+      "selected": "Double-height"
+    },
+    {
+      "article": "AJ-0004",
+      "device": "desktop",
+      "comparisonStates": 3,
+      "schematic": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0004&source=direct&window=panoramic",
+      "selected": "Panoramic"
+    },
+    {
+      "article": "AJ-0005",
+      "device": "desktop",
+      "comparisonStates": 3,
+      "schematic": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0005&source=direct&window=arched",
+      "selected": "Arched"
+    },
+    {
+      "device": "desktop",
+      "rapidCreativeSelection": "latest choice rendered"
+    },
+    {
+      "privateApi": 401
+    },
+    {
+      "article": "AJ-0001",
+      "device": "mobile",
+      "comparisonStates": 3,
+      "schematic": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0001&source=direct&window=apex",
+      "selected": "Apex or gable"
+    },
+    {
+      "article": "AJ-0002",
+      "device": "mobile",
+      "comparisonStates": 3,
+      "schematic": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0002&source=direct&window=curved",
+      "selected": "Curved or bay"
+    },
+    {
+      "article": "AJ-0003",
+      "device": "mobile",
+      "comparisonStates": 3,
+      "schematic": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0003&source=direct&window=double-height",
+      "selected": "Double-height"
+    },
+    {
+      "article": "AJ-0004",
+      "device": "mobile",
+      "comparisonStates": 3,
+      "schematic": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0004&source=direct&window=panoramic",
+      "selected": "Panoramic"
+    },
+    {
+      "article": "AJ-0005",
+      "device": "mobile",
+      "comparisonStates": 3,
+      "schematic": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0005&source=direct&window=arched",
+      "selected": "Arched"
+    },
+    {
+      "device": "mobile",
+      "rapidCreativeSelection": "latest choice rendered"
+    },
+    {
+      "article": "AJ-0001",
+      "noJavaScript": "content and comparison usable"
+    },
+    {
+      "article": "AJ-0002",
+      "noJavaScript": "content and comparison usable"
+    },
+    {
+      "article": "AJ-0003",
+      "noJavaScript": "content and comparison usable"
+    },
+    {
+      "article": "AJ-0004",
+      "noJavaScript": "content and comparison usable"
+    },
+    {
+      "article": "AJ-0005",
+      "noJavaScript": "content and comparison usable"
+    }
+  ],
+  "downloads": [
+    {
+      "article": "AJ-0001",
+      "concept": "cover",
+      "status": 200,
+      "bytes": 827946
+    },
+    {
+      "article": "AJ-0001",
+      "concept": "education",
+      "status": 200,
+      "bytes": 1199490
+    },
+    {
+      "article": "AJ-0001",
+      "concept": "comparison",
+      "status": 200,
+      "bytes": 1139740
+    },
+    {
+      "article": "AJ-0001",
+      "concept": "detail",
+      "status": 200,
+      "bytes": 1031978
+    },
+    {
+      "article": "AJ-0001",
+      "concept": "question",
+      "status": 200,
+      "bytes": 1165058
+    },
+    {
+      "article": "AJ-0002",
+      "concept": "cover",
+      "status": 200,
+      "bytes": 1363876
+    },
+    {
+      "article": "AJ-0002",
+      "concept": "education",
+      "status": 200,
+      "bytes": 1084363
+    },
+    {
+      "article": "AJ-0002",
+      "concept": "comparison",
+      "status": 200,
+      "bytes": 1010684
+    },
+    {
+      "article": "AJ-0002",
+      "concept": "detail",
+      "status": 200,
+      "bytes": 1234000
+    },
+    {
+      "article": "AJ-0002",
+      "concept": "question",
+      "status": 200,
+      "bytes": 1438521
+    },
+    {
+      "article": "AJ-0003",
+      "concept": "cover",
+      "status": 200,
+      "bytes": 1223755
+    },
+    {
+      "article": "AJ-0003",
+      "concept": "education",
+      "status": 200,
+      "bytes": 1227736
+    },
+    {
+      "article": "AJ-0003",
+      "concept": "comparison",
+      "status": 200,
+      "bytes": 1143984
+    },
+    {
+      "article": "AJ-0003",
+      "concept": "detail",
+      "status": 200,
+      "bytes": 1026918
+    },
+    {
+      "article": "AJ-0003",
+      "concept": "question",
+      "status": 200,
+      "bytes": 1260413
+    },
+    {
+      "article": "AJ-0004",
+      "concept": "cover",
+      "status": 200,
+      "bytes": 1306303
+    },
+    {
+      "article": "AJ-0004",
+      "concept": "education",
+      "status": 200,
+      "bytes": 1059444
+    },
+    {
+      "article": "AJ-0004",
+      "concept": "comparison",
+      "status": 200,
+      "bytes": 1022460
+    },
+    {
+      "article": "AJ-0004",
+      "concept": "detail",
+      "status": 200,
+      "bytes": 1228722
+    },
+    {
+      "article": "AJ-0004",
+      "concept": "question",
+      "status": 200,
+      "bytes": 1381567
+    },
+    {
+      "article": "AJ-0005",
+      "concept": "cover",
+      "status": 200,
+      "bytes": 1358686
+    },
+    {
+      "article": "AJ-0005",
+      "concept": "education",
+      "status": 200,
+      "bytes": 1118799
+    },
+    {
+      "article": "AJ-0005",
+      "concept": "comparison",
+      "status": 200,
+      "bytes": 1030270
+    },
+    {
+      "article": "AJ-0005",
+      "concept": "detail",
+      "status": 200,
+      "bytes": 1234651
+    },
+    {
+      "article": "AJ-0005",
+      "concept": "question",
+      "status": 200,
+      "bytes": 1420556
+    }
+  ],
+  "errors": []
+}

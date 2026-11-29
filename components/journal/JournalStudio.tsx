@@ -1,7 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import {
   channels,
   formats,
@@ -25,7 +24,6 @@ import {
   buildTopicRegister,
   departments,
   editions,
-  capacityTargets,
   launchOrder,
   similarTopics,
   type Topic,
@@ -33,7 +31,6 @@ import {
 import {
   journalStories,
   journalSources,
-  articlePath,
   COLLECTION_URL,
 } from "@/lib/journal/content";
 import {
@@ -42,13 +39,19 @@ import {
   storyForDraft,
   mediaLibrary,
 } from "@/lib/journal/seed";
-import { channelSpecs, socialPackage } from "@/lib/journal/social";
+import { channelSpecs } from "@/lib/journal/social";
+import {creativeSocialPackage,creativeEvidence} from "@/lib/journal/creative-social";
 import {
   drawPoster,
   posterBlob,
   downloadBlob,
   downloadJSON,
 } from "@/lib/journal/poster";
+import StudioOverview from "./StudioOverview";
+import {
+  creativeConcepts,
+  type CreativeConcept,
+} from "@/lib/journal/creative-concepts";
 import DressingComparison from "@/components/advice/dressing/DressingComparison";
 import "@/components/advice/dressing/dressing.css";
 import "./journal.css";
@@ -71,7 +74,7 @@ const panels = [
   "Insights",
   "Knowledge",
 ] as const;
-const storeKey = "apex-journal-reference-v1";
+const storeKey = "apex-journal-reference-r02";
 function errorText(e: unknown) {
   return e instanceof Error ? e.message : "The action could not be completed.";
 }
@@ -100,6 +103,7 @@ export default function JournalStudio({
   const [panel, setPanel] = useState<(typeof panels)[number]>("Overview"),
     [store, setStore] = useState<Store>(empty),
     [ready, setReady] = useState(false),
+    [available, setAvailable] = useState(false),
     [message, setMessage] = useState(""),
     [busy, setBusy] = useState(false),
     [selected, setSelected] = useState(""),
@@ -119,6 +123,7 @@ export default function JournalStudio({
     const data = await r.json();
     if (!r.ok) throw new Error(data.error);
     persistedIds.current = new Set(data.drafts.map((d: Draft) => d.id));
+    setAvailable(true);
     setStore(data);
     setSelected(data.drafts[0]?.id || "");
   }, []);
@@ -144,6 +149,7 @@ export default function JournalStudio({
           }
           if (!cancelled) {
             setStore(data);
+            setAvailable(true);
             setSelected(data.drafts[0]?.id || "");
           }
         } else await reload(0);
@@ -401,106 +407,14 @@ export default function JournalStudio({
       ) : (
         <>
           {panel === "Overview" && (
-            <section>
-              <div className="js-intro">
-                <p className="js-kicker">A governed editorial programme</p>
-                <h2>Build authority through useful, original work.</h2>
-                <p>
-                  The register contains 2,500 proposed opportunities. Five
-                  complete reference stories establish the standard. The next 20
-                  are briefs, not finished or approved articles. Search demand,
-                  overlap and evidence still need human review.
-                </p>
-              </div>
-              <div className="js-stats">
-                <div>
-                  <strong>2,500</strong>
-                  <span>candidate topics</span>
-                </div>
-                <div>
-                  <strong>25</strong>
-                  <span>launch briefs</span>
-                </div>
-                <div>
-                  <strong>5</strong>
-                  <span>reference stories</span>
-                </div>
-                <div>
-                  <strong>0</strong>
-                  <span>connected social accounts</span>
-                </div>
-              </div>
-              <div className="js-columns">
-                <div>
-                  <h3>The first five</h3>
-                  {journalStories.map((s) => (
-                    <a
-                      className="js-story-link"
-                      key={s.id}
-                      href={articlePath(s)}
-                    >
-                      <Image src={s.hero.src} width={120} height={90} alt="" />
-                      <span>
-                        <small>
-                          {s.id} / {s.windowId}
-                        </small>
-                        <strong>{s.title}</strong>
-                        <small>
-                          {s.hero.kind === "concept"
-                            ? "Illustrative concept"
-                            : "Genuine Apex photography"}
-                        </small>
-                      </span>
-                      <span aria-hidden="true">↗</span>
-                    </a>
-                  ))}
-                </div>
-                <div className="js-process">
-                  <h3>From research to publication</h3>
-                  <ol>
-                    <li>Validate the reader need and search intent.</li>
-                    <li>Research sources and record technical limitations.</li>
-                    <li>Write and edit the article.</li>
-                    <li>Verify media rights and provenance.</li>
-                    <li>
-                      Obtain current-revision technical and editorial approval.
-                    </li>
-                    <li>
-                      Obtain publication approval and account authorisation.
-                    </li>
-                    <li>Publish through the existing Advice infrastructure.</li>
-                    <li>
-                      Reconcile delivery before retries, then measure real
-                      evidence.
-                    </li>
-                  </ol>
-                  <p>
-                    Steps 6 and 7 are blocked in this review build. No
-                    background publisher is running.
-                  </p>
-                  <button onClick={() => setPanel("Drafts")}>
-                    Review the working drafts
-                  </button>
-                </div>
-              </div>
-              <details>
-                <summary>Capacity design and limits</summary>
-                <p>
-                  Capacity targets are{" "}
-                  {capacityTargets.articles.toLocaleString()} articles,{" "}
-                  {capacityTargets.images.toLocaleString()} images,{" "}
-                  {capacityTargets.creatives.toLocaleString()} creatives and{" "}
-                  {capacityTargets.videos.toLocaleString()} videos. They are not
-                  a tested load certification or a publishing quota. Indexed
-                  private records, paginated reads and external media references
-                  avoid embedding a media library in every page.
-                </p>
-                <p>
-                  Six editions share one journal: {editions.join(", ")}. No new
-                  websites are created.
-                </p>
-              </details>
-            </section>
+            <StudioOverview
+              drafts={store.drafts}
+              topics={topics}
+              queue={store.queue}
+              metrics={store.metrics}
+              available={available}
+              navigate={setPanel}
+            />
           )}
           {panel === "Topics" && (
             <section>
@@ -1167,29 +1081,38 @@ function Creative({
 }) {
   const story = useMemo(() => storyForDraft(draft), [draft]),
     [format, setFormat] = useState<Format>("portrait"),
+    [concept, setConcept] = useState<CreativeConcept>("cover"),
     [channel, setChannel] = useState<Channel>("instagram"),
     [captionEdits, setCaptionEdits] = useState<Record<string, string>>({}),
     [renderedKey, setRenderedKey] = useState("");
   const canvas = useRef<HTMLCanvasElement>(null);
-  const pack = story ? socialPackage(story, channel) : undefined;
-  const creativeKey = `${draft.id}:${draft.version}:${format}`,
-    captionKey = `${draft.id}:${draft.version}:${channel}`;
+  const pack = story ? creativeSocialPackage(story, channel, concept) : undefined;
+  const creativeKey = `${draft.id}:${draft.version}:R02:${concept}:${format}`,
+    captionKey = `${draft.id}:${draft.version}:${concept}:${channel}`;
   const caption = captionEdits[captionKey] ?? pack?.caption ?? "",
     rendered = renderedKey === creativeKey;
   useEffect(() => {
     let cancelled = false;
-    if (story && canvas.current)
-      drawPoster(canvas.current, story, format)
+    if (story && canvas.current){
+      const proof=document.createElement("canvas");
+      drawPoster(proof, story, format, concept)
         .then(() => {
-          if (!cancelled) setRenderedKey(creativeKey);
+          if (!cancelled&&canvas.current){
+            const target=canvas.current;
+            target.width=proof.width;target.height=proof.height;
+            target.getContext("2d")!.drawImage(proof,0,0);
+            Object.assign(target.dataset,proof.dataset);
+            setRenderedKey(creativeKey);
+          }
         })
         .catch((e) => {
           if (!cancelled) notify(errorText(e));
         });
+    }
     return () => {
       cancelled = true;
     };
-  }, [story, format, notify, creativeKey]);
+  }, [story, format, concept, notify, creativeKey]);
   if (!story)
     return (
       <p>
@@ -1199,14 +1122,28 @@ function Creative({
     );
   return (
     <div>
-      <h2>A recognisable Journal, in every format.</h2>
+      <h2>Five creative directions. One distinctive Journal.</h2>
       <p>
         Review proofs only. Programmatic text and branding preserve spelling and
-        layout. The complete source frame is retained so the window geometry is
-        visible. Confirm rights and final platform presentation before use.
+        layout. Window studies retain the relevant geometry. Detail studies are
+        explicitly labelled crops. Confirm rights and final platform
+        presentation before use.
       </p>
       <div className="js-creative">
         <div>
+          <Field label="Creative concept">
+            <select
+              value={concept}
+              onChange={(e) => setConcept(e.target.value as CreativeConcept)}
+            >
+              {Object.entries(creativeConcepts).map(([id, c]) => (
+                <option key={id} value={id}>
+                  {c.name}
+                </option>
+              ))}
+            </select>
+          </Field>
+          <p className="js-small">{creativeConcepts[concept].purpose}</p>
           <Field label="Creative format">
             <select
               value={format}
@@ -1221,7 +1158,7 @@ function Creative({
           </Field>
           <canvas
             ref={canvas}
-            aria-label={`${formats[format].name} poster proof for ${story.title}`}
+            aria-label={`${creativeConcepts[concept].name}, ${formats[format].name} proof for ${story.title}`}
             role="img"
           />
           <button
@@ -1230,7 +1167,7 @@ function Creative({
               try {
                 downloadBlob(
                   await posterBlob(canvas.current!),
-                  `${draft.articleRef}-r${draft.revision}-${format}-REVIEW.jpg`,
+                  `${draft.articleRef}-R02-${concept}-${format}-REVIEW.jpg`,
                 );
               } catch (e) {
                 notify(errorText(e));
@@ -1240,7 +1177,7 @@ function Creative({
             Download JPEG proof
           </button>
           <p>
-            {story.hero.caption} This template is not an approved TikTok API
+            {creativeEvidence(story,concept)} This template is not an approved TikTok API
             creative.
           </p>
         </div>
@@ -1282,7 +1219,7 @@ function Creative({
                   status: "review-proof",
                   rightsConfirmed: draft.rightsConfirmed,
                 },
-                `${draft.articleRef}-${channel}-REVIEW.json`,
+                `${draft.articleRef}-R02-${concept}-${channel}-REVIEW.json`,
               )
             }
           >
@@ -1291,8 +1228,8 @@ function Creative({
           <button
             onClick={() =>
               downloadJSON(
-                channels.map((c) => socialPackage(story, c)),
-                `${draft.articleRef}-eight-channel-proofs.json`,
+                channels.map((c) => creativeSocialPackage(story, c, concept)),
+                `${draft.articleRef}-R02-${concept}-eight-channel-proofs.json`,
               )
             }
           >
@@ -1311,14 +1248,14 @@ function Creative({
           )}
           <a
             className="js-download"
-            href={`/api/journal/package/${draft.articleRef}`}
+            href={`/api/journal/package/${draft.articleRef}?edition=R02&concept=${concept}`}
           >
-            Download reference campaign ZIP
+            Download this concept in five formats
           </a>
           <p className="js-small">
             The ZIP is the fixed reference edition, not this draft’s later
-            edits. It contains five exact-size JPEGs, eight channel briefs, the
-            article text and provenance notes.
+            edits. It contains this concept’s five exact-size JPEGs, eight
+            channel briefs, the article text and provenance notes.
           </p>
         </div>
       </div>

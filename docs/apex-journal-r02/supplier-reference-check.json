@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Ivory",
+    "reference": "7154/007",
+    "url": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-ivory/",
+    "status": 200,
+    "titleMatched": true,
+    "referenceMatched": true,
+    "checked": "2026-11-29T23:35:39.208Z"
+  },
+  {
+    "name": "Linen",
+    "reference": "7154/031",
+    "url": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-linen/",
+    "status": 200,
+    "titleMatched": true,
+    "referenceMatched": true,
+    "checked": "2026-11-29T23:35:39.212Z"
+  },
+  {
+    "name": "Sandstone",
+    "reference": "7154/510",
+    "url": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-sandstone/",
+    "status": 200,
+    "titleMatched": true,
+    "referenceMatched": true,
+    "checked": "2026-11-29T23:35:39.213Z"
+  },
+  {
+    "name": "Hemp",
+    "reference": "7154/179",
+    "url": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-hemp/",
+    "status": 200,
+    "titleMatched": true,
+    "referenceMatched": true,
+    "checked": "2026-11-29T23:35:41.567Z"
+  },
+  {
+    "name": "Parchment",
+    "reference": "7154/022",
+    "url": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-parchment/",
+    "status": 200,
+    "titleMatched": true,
+    "referenceMatched": true,
+    "checked": "2026-11-29T23:35:41.574Z"
+  }
+]

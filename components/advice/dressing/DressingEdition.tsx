@@ -13,6 +13,11 @@ import {
 import { specialistProject } from "@/lib/specialist-editions";
 import { ConceptImage } from "@/components/architectural-windows/ArchitecturalHero";
 import DressingComparison from "./DressingComparison";
+import {
+  EditorialDetail,
+  EditorialMaterial,
+  EditorialDressing,
+} from "./EditorialVisuals";
 import "./dressing.css";
 
 export function StoryImage({
@@ -151,7 +156,10 @@ export default function DressingEdition({
               </div>
               <p>{section.text}</p>
             </section>
+            {i === 0 && <EditorialDetail story={story} />}
             {i === 1 && <DressingComparison story={story} />}
+            {i === 2 && <EditorialMaterial story={story} />}
+            {i === 5 && <EditorialDressing story={story} />}
             {i === 3 && (
               <aside className="ed-palette">
                 <div>

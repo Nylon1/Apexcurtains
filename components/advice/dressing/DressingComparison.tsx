@@ -1,4 +1,6 @@
 import type { JournalStory } from "@/lib/journal/content";
+import Image from "next/image";
+import { journalVisuals } from "@/lib/journal/visuals";
 
 function Room({
   kind,
@@ -242,6 +244,7 @@ function Room({
 }
 
 export default function DressingComparison({ story }: { story: JournalStory }) {
+  const study = journalVisuals[story.id]?.study;
   return (
     <section className="ed-comparison" aria-labelledby="comparison-title">
       <div className="ed-section-title">
@@ -249,7 +252,10 @@ export default function DressingComparison({ story }: { story: JournalStory }) {
         <h2 id="comparison-title">
           See the room <em>change.</em>
         </h2>
-        <p>The architecture stays the same. Compare the curtain arrangement.</p>
+        <p>
+          Compare the open, daytime and evening arrangements in one illustrative
+          setting.
+        </p>
       </div>
       <fieldset>
         <legend className="ed-sr">
@@ -270,18 +276,45 @@ export default function DressingComparison({ story }: { story: JournalStory }) {
           ))}
         </div>
         <div className="ed-scenes">
-          {story.states.map((state) => (
+          {story.states.map((state, index) => (
             <figure
               className="ed-scene"
               data-mode={state.id}
               id={`scene-${story.id}-${state.id}`}
               key={state.id}
             >
-              <Room
-                kind={story.windowId}
-                mode={state.id}
-                colour={story.palette[1].hex}
-              />
+              {study ? (
+                <>
+                  <div className="ed-real-study">
+                    <Image
+                      src={study}
+                      width={2160}
+                      height={720}
+                      alt={`AI-generated ${story.windowId} room study: ${state.title}. ${state.note}`}
+                      sizes="(max-width: 800px) 270vw, 180vw"
+                      loading="lazy"
+                      className="ed-triptych-image"
+                      style={{
+                        transform: `translateX(-${(index * 100) / 3}%)`,
+                      }}
+                    />
+                  </div>
+                  <details className="ed-study-schematic">
+                    <summary>View the schematic arrangement</summary>
+                    <Room
+                      kind={story.windowId}
+                      mode={state.id}
+                      colour={story.palette[1].hex}
+                    />
+                  </details>
+                </>
+              ) : (
+                <Room
+                  kind={story.windowId}
+                  mode={state.id}
+                  colour={story.palette[1].hex}
+                />
+              )}
               <figcaption>
                 <strong>{state.title}</strong>
                 <p>{state.note}</p>
@@ -291,9 +324,9 @@ export default function DressingComparison({ story }: { story: JournalStory }) {
         </div>
       </fieldset>
       <p className="ed-caption">
-        Illustrative styling studies, not photographs, measured drawings or
-        approved installation specifications. Light and fabric opacity are
-        schematic.
+        {study
+          ? "AI-generated styling concepts, not Apex installations, measured drawings or approved specifications. Minor generated details may vary. Light and opacity do not predict the performance of a particular fabric."
+          : "Illustrative styling studies, not photographs, measured drawings or approved installation specifications. Light and fabric opacity are schematic."}
       </p>
     </section>
   );
