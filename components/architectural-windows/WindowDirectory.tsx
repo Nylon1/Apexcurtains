@@ -7,7 +7,7 @@ import {
   windowCatalogue,
   type WindowFamily,
 } from "@/lib/architectural-windows/catalogue";
-import WindowGeometry from "./WindowGeometry";
+import WindowGeometry from "./DirectoryGeometry";
 
 export default function WindowDirectory() {
   const [filter, setFilter] = useState<WindowFamily | "All">("All");
