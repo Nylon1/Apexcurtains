@@ -113,11 +113,6 @@
       "source": "local release build"
     },
     {
-      "href": "/advice/best-curtain-heading-for-apex-windows-wave-vs-pinch-pleat",
-      "status": 200,
-      "source": "local release build"
-    },
-    {
       "href": "/advice/should-apex-window-curtains-go-to-the-floor",
       "status": 200,
       "source": "local release build"
@@ -187,5 +182,6 @@
       "status": 200,
       "source": "local release build"
     }
-  ]
+  ],
+  "withheldLegacyLink": "Existing wave comparison needs technical review before endorsement. Its live URL is unchanged."
 }
