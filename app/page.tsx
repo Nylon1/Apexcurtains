@@ -5,13 +5,11 @@ import { ArrowRight, Camera, DraftingCompass, Layers, SwatchBook } from "lucide-
 import Hero from "@/components/homepage/Hero";
 import HomeWindowDiscovery from "@/components/homepage/HomeWindowDiscovery";
 import HomeRoomVisualiser from "@/components/homepage/HomeRoomVisualiser";
-import LazyFabricQuiz from "@/components/performance/LazyFabricQuiz";
 import { studioPhotos } from "@/lib/studio-photography";
 import CurtainMotion from "@/components/architecture/CurtainMotion";
 import "@/components/architecture/architecture.css";
-import "./homepage.css";
+import "./home-resources.css";
 import "./architectural-home.css";
-import "./room-visualiser/visualiser.css";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -46,7 +44,7 @@ function FilmPreview({ src, thumbnail, title, seconds }: FilmPreviewProps) {
   return (
     <a className="front-film-preview" href={src}>
       <span className="front-film-still">
-        <Image src={thumbnail} alt="" width={320} height={256} unoptimized />
+        <Image fetchPriority="low" src={thumbnail} alt="" width={320} height={256} unoptimized />
         <span className="front-film-play" aria-hidden="true" />
       </span>
       <span className="front-film-copy">
@@ -114,6 +112,7 @@ export default function HomePage() {
   return (
     <main className="studio-home architectural-home">
       <Hero />
+      <HomeWindowDiscovery />
       <section className="studio-wrap front-section" id="architectural-curtains" aria-labelledby="home-specialisms">
         <div className="front-intro">
           <h2 id="home-specialisms">Curtains for challenging windows</h2>
@@ -123,7 +122,7 @@ export default function HomePage() {
           {specialisms.map(item => (
             <article key={item.href}>
               <Link className="front-service-photo" href={item.href} prefetch={false}>
-                <Image src={item.src} alt={item.alt} width={item.width} height={item.height} sizes="(max-width: 700px) 92vw, (max-width: 1600px) 52vw, 800px" />
+                <Image fetchPriority="low" src={item.src} alt={item.alt} width={item.width} height={item.height} sizes="(max-width: 700px) 92vw, (max-width: 1600px) 52vw, 800px" />
                 <div className="front-service-title">
                   <span>{item.caption}</span>
                   <h3>{item.title} <span aria-hidden="true">↗</span></h3>
@@ -145,7 +144,7 @@ export default function HomePage() {
           <div className="front-expertise-layout">
             <article className="front-fitting-story">
               <figure>
-                <Image src="/projects/london-apartment-curtain-fitting.jpg" alt="A fitter on an access tower beside tall patterned curtains, with a colleague below" width={960} height={1280} sizes="(max-width: 760px) 90vw, 45vw" />
+                <Image fetchPriority="low" src="/projects/london-apartment-curtain-fitting.jpg" alt="A fitter on an access tower beside tall patterned curtains, with a colleague below" width={960} height={1280} sizes="(max-width: 760px) 90vw, 45vw" />
                 <figcaption>On site in a London apartment</figcaption>
               </figure>
               <h3>Fitting at height</h3>
@@ -154,18 +153,18 @@ export default function HomePage() {
             </article>
             <div className="front-craft-notes">
               <article>
-                <Image className="front-craft-photo" src={studioPhotos.oxford.src} alt={studioPhotos.oxford.alt} width={1600} height={1200} sizes="(max-width: 760px) 90vw, 40vw" />
+                <Image fetchPriority="low" className="front-craft-photo" src={studioPhotos.oxford.src} alt={studioPhotos.oxford.alt} width={1600} height={1200} sizes="(max-width: 760px) 90vw, 40vw" />
                 <h3>Measuring the roofline</h3>
                 <p>Along a gable, we measure the changing height and check the door swing to find where the curtains can gather when open.</p>
               </article>
               <article>
-                <Image className="front-craft-photo front-cloth-detail" src={studioPhotos.cambridge.src} alt={studioPhotos.cambridge.alt} width={900} height={1600} sizes="(max-width: 760px) 90vw, 40vw" />
+                <Image fetchPriority="low" className="front-craft-photo front-cloth-detail" src={studioPhotos.cambridge.src} alt={studioPhotos.cambridge.alt} width={900} height={1600} sizes="(max-width: 760px) 90vw, 40vw" />
                 <h3>Cutting for a long drop</h3>
                 <p>We set out the joins and pattern repeat before cutting. The fullness and lining determine how much weight the track will carry.</p>
                 <details className="front-heading-detail">
                   <summary>See a pleated heading up close</summary>
                   <figure>
-                    <Image src="/projects/pleated-heading-cornice.webp" alt="Pale pleats at either side of a dark pole just below an ornate cornice" width={720} height={408} sizes="(max-width: 760px) 90vw, 40vw" />
+                    <Image fetchPriority="low" src="/projects/pleated-heading-cornice.webp" alt="Pale pleats at either side of a dark pole just below an ornate cornice" width={720} height={408} sizes="(max-width: 760px) 90vw, 40vw" />
                     <figcaption>The pleats set the spacing of the folds below the cornice.</figcaption>
                   </figure>
                 </details>
@@ -187,7 +186,7 @@ export default function HomePage() {
         <div className="front-drawing-pair">
           {technicalDrawings.map(drawing => (
             <figure key={drawing.src}>
-              <Image src={drawing.src} alt={drawing.alt} width={720} height={490} />
+              <Image fetchPriority="low" src={drawing.src} alt={drawing.alt} width={720} height={490} />
               <figcaption>
                 <h3>{drawing.title}</h3>
                 <p>{drawing.detail}</p>
@@ -220,7 +219,7 @@ export default function HomePage() {
           {selectedProjects.map(({ photo, name, href }) => (
             <article key={href}>
               <Link href={href} className="studio-image-link" prefetch={false}>
-                <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} sizes="(max-width: 700px) 90vw, 50vw" />
+                <Image fetchPriority="low" src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} sizes="(max-width: 700px) 90vw, 50vw" />
                 <span className="studio-caption">{photo.caption}</span>
                 <h3>{name} <span aria-hidden="true">↗</span></h3>
               </Link>
@@ -232,7 +231,6 @@ export default function HomePage() {
         <details className="studio-disclosure">
           <summary>Explore window shapes and design resources</summary>
           <div className="home-experience studio-discovery">
-            <HomeWindowDiscovery />
             <nav aria-label="Curtain guides and planning tools" className="front-guide-index">
               {guideGroups.map(({ title, Icon, links }) => (
                 <div key={title}>
@@ -245,10 +243,6 @@ export default function HomePage() {
                 </div>
               ))}
             </nav>
-            <details className="studio-disclosure">
-              <summary>Find your fabric style</summary>
-              <LazyFabricQuiz />
-            </details>
           </div>
         </details>
       </section>
@@ -261,7 +255,7 @@ export default function HomePage() {
             <Link href="/start-designing" className="front-photo-link"><Camera aria-hidden="true" />Start with a window photo</Link>
           </div>
         </div>
-        <Image className="front-consultation-photo" src="/projects/tall-window-finished-room.webp" width={720} height={1280} sizes="(max-width: 760px) 100vw, 50vw" alt="Pale curtains framing tall black-framed glazing in a sunlit living room" />
+        <Image fetchPriority="low" className="front-consultation-photo" src="/projects/tall-window-finished-room.webp" width={720} height={1280} sizes="(max-width: 760px) 100vw, 50vw" alt="Pale curtains framing tall black-framed glazing in a sunlit living room" />
       </section>
     </main>
   );

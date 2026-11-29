@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { resolveArchitecturalWindow } from "@/lib/architectural-windows/catalogue";
 import ProjectPlanner from "@/components/architecture/ProjectPlanner";
 import ArchitectureDrawing from "@/components/architecture/ArchitectureDrawing";
 import { architecturalPlannerPath } from "@/lib/architectural-curtains";
@@ -17,8 +18,10 @@ export const metadata: Metadata = {
   },
 };
 
-export default async function Page({ searchParams }: { searchParams: Promise<{ type?: string | string[] }> }) {
-  const type = resolveProjectType((await searchParams).type);
+export default async function Page({ searchParams }: { searchParams: Promise<{ type?: string | string[]; window?: string | string[] }> }) {
+  const params = await searchParams;
+  const type = resolveProjectType(params.type);
+  const shape = resolveArchitecturalWindow(params.window);
   return (
     <main className="arch-page">
       <header className="arch-hero arch-planner-hero">
@@ -41,7 +44,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ t
           </div>
         </div>
       </header>
-      <ProjectPlanner key={type} initialType={type} />
+      <ProjectPlanner key={`${type}:${shape}`} initialType={type} initialShape={shape} />
     </main>
   );
 }

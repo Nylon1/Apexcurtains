@@ -1,0 +1,1113 @@
+{
+  "base": "http://localhost:3019",
+  "results": [
+    {
+      "route": "window-types",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Extraordinary windows.Considered curtains."
+      ],
+      "canonical": "https://www.apexcurtains.com/window-types",
+      "description": "Explore curtain guidance by window geometry: apex, gable, triangular, tall, wide and curved glazing. Find track advice, genuine projects and specialist consultation.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 181.265625,
+      "heroSource": "http://localhost:3019/architectural-windows/curved-1280.avif",
+      "words": 543,
+      "schemas": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "axe": [],
+      "filterShaped": 7,
+      "filterTall": 8,
+      "filterWide": 7,
+      "filterCurved": 3,
+      "filterAll": 18
+    },
+    {
+      "route": "curved-window-curtains",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Curtains that follow the architecture."
+      ],
+      "canonical": "https://www.apexcurtains.com/curved-window-curtains",
+      "description": "Plan curtains for curved glazing: track routes, stack-back, layered voiles, fabric construction and motorisation. Specialist advice and a complimentary home consultation.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 149.265625,
+      "heroSource": "http://localhost:3019/architectural-windows/curved-1280.avif",
+      "words": 2012,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "panoramic-window-curtains",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Keep the view. Compose the room."
+      ],
+      "canonical": "https://www.apexcurtains.com/panoramic-window-curtains",
+      "description": "Curtains for panoramic glazing: broad views, independent opening zones, stack-back, fabric construction and Forest track coordination.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 305.3125,
+      "heroSource": "http://localhost:3019/architectural-windows/panoramic-1280.avif",
+      "words": 1418,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "corner-window-curtains",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Two views. One considered corner."
+      ],
+      "canonical": "https://www.apexcurtains.com/corner-window-curtains",
+      "description": "Plan corner window curtains with continuous or independent tracks, bend geometry, overlapping layers, practical stacks and specialist surveying.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 149.265625,
+      "heroSource": "http://localhost:3019/architectural-windows/corner-1280.avif",
+      "words": 1342,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "wraparound-window-curtains",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "A room surrounded by light."
+      ],
+      "canonical": "https://www.apexcurtains.com/wraparound-window-curtains",
+      "description": "Curtains for wraparound glazing: multi-wall routes, independent zones, multiple bends, voile layers, support and motorisation planning.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 305.3125,
+      "heroSource": "http://localhost:3019/architectural-windows/wraparound-1280.avif",
+      "words": 1313,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "glass-facade-curtains",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Soften the glass. Respect the building."
+      ],
+      "canonical": "https://www.apexcurtains.com/glass-facade-curtains",
+      "description": "Glass façade curtain planning for homes and commercial buildings: modular bays, independent support, fabric, motor controls and maintenance access.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 399.296875,
+      "heroSource": "http://localhost:3019/architectural-windows/glass-facade-1280.avif",
+      "words": 1375,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "triple-height-window-curtains",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Three levels. One remarkable volume."
+      ],
+      "canonical": "https://www.apexcurtains.com/triple-height-window-curtains",
+      "description": "Triple-height curtain guidance: continuous or zoned treatments, finished drop, complete curtain weight, motorisation and professional high-level access.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 149.265625,
+      "heroSource": "http://localhost:3019/architectural-windows/triple-height-1280.avif",
+      "words": 1487,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "arched-window-curtains",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Frame the arch. Keep its character."
+      ],
+      "canonical": "https://www.apexcurtains.com/arched-window-curtains",
+      "description": "Arched window curtain arrangements: above-crown tracks, springing-line options, fixed shaped treatments, fabric, privacy and surveying.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 149.265625,
+      "heroSource": "http://localhost:3019/architectural-windows/arched-1280.avif",
+      "words": 1376,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "atrium-window-curtains",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Bring softness into the volume."
+      ],
+      "canonical": "https://www.apexcurtains.com/atrium-window-curtains",
+      "description": "Atrium curtains for vertical glazing: shared-space zoning, layered fabrics, track support, control responsibilities and professional maintenance access.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 305.3125,
+      "heroSource": "http://localhost:3019/architectural-windows/atrium-1280.avif",
+      "words": 1403,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "stairwell-window-curtains",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Light on the stairs. Space to move."
+      ],
+      "canonical": "https://www.apexcurtains.com/stairwell-window-curtains",
+      "description": "Stairwell curtain planning: clear stairs and landings, safe stack positions, specialist access, motorised operation and fabric construction.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 149.265625,
+      "heroSource": "http://localhost:3019/architectural-windows/stairwell-1280.avif",
+      "words": 1443,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "heritage-gothic-window-curtains",
+      "width": 1440,
+      "status": 200,
+      "h1": [
+        "Honour the detail. Make the room liveable."
+      ],
+      "canonical": "https://www.apexcurtains.com/heritage-gothic-window-curtains",
+      "description": "Curtains for heritage and Gothic windows: pointed arches, tracery, sensitive support, shaped treatments, fabric selection and specialist surveying.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 149.265625,
+      "heroSource": "http://localhost:3019/architectural-windows/heritage-gothic-1280.avif",
+      "words": 1391,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "window-types",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Extraordinary windows.Considered curtains."
+      ],
+      "canonical": "https://www.apexcurtains.com/window-types",
+      "description": "Explore curtain guidance by window geometry: apex, gable, triangular, tall, wide and curved glazing. Find track advice, genuine projects and specialist consultation.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 251.015625,
+      "heroSource": "http://localhost:3019/architectural-windows/curved-768.avif",
+      "words": 543,
+      "schemas": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "axe": [],
+      "filterShaped": 7,
+      "filterTall": 8,
+      "filterWide": 7,
+      "filterCurved": 3,
+      "filterAll": 18
+    },
+    {
+      "route": "curved-window-curtains",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Curtains that follow the architecture."
+      ],
+      "canonical": "https://www.apexcurtains.com/curved-window-curtains",
+      "description": "Plan curtains for curved glazing: track routes, stack-back, layered voiles, fabric construction and motorisation. Specialist advice and a complimentary home consultation.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 234.328125,
+      "heroSource": "http://localhost:3019/architectural-windows/curved-768.avif",
+      "words": 2027,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "panoramic-window-curtains",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Keep the view. Compose the room."
+      ],
+      "canonical": "https://www.apexcurtains.com/panoramic-window-curtains",
+      "description": "Curtains for panoramic glazing: broad views, independent opening zones, stack-back, fabric construction and Forest track coordination.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/panoramic-768.avif",
+      "words": 1418,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "corner-window-curtains",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Two views. One considered corner."
+      ],
+      "canonical": "https://www.apexcurtains.com/corner-window-curtains",
+      "description": "Plan corner window curtains with continuous or independent tracks, bend geometry, overlapping layers, practical stacks and specialist surveying.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 234.328125,
+      "heroSource": "http://localhost:3019/architectural-windows/corner-768.avif",
+      "words": 1342,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "wraparound-window-curtains",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "A room surrounded by light."
+      ],
+      "canonical": "https://www.apexcurtains.com/wraparound-window-curtains",
+      "description": "Curtains for wraparound glazing: multi-wall routes, independent zones, multiple bends, voile layers, support and motorisation planning.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/wraparound-768.avif",
+      "words": 1313,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "glass-facade-curtains",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Soften the glass. Respect the building."
+      ],
+      "canonical": "https://www.apexcurtains.com/glass-facade-curtains",
+      "description": "Glass façade curtain planning for homes and commercial buildings: modular bays, independent support, fabric, motor controls and maintenance access.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 234.328125,
+      "heroSource": "http://localhost:3019/architectural-windows/glass-facade-768.avif",
+      "words": 1375,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "triple-height-window-curtains",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Three levels. One remarkable volume."
+      ],
+      "canonical": "https://www.apexcurtains.com/triple-height-window-curtains",
+      "description": "Triple-height curtain guidance: continuous or zoned treatments, finished drop, complete curtain weight, motorisation and professional high-level access.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/triple-height-768.avif",
+      "words": 1487,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "arched-window-curtains",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Frame the arch. Keep its character."
+      ],
+      "canonical": "https://www.apexcurtains.com/arched-window-curtains",
+      "description": "Arched window curtain arrangements: above-crown tracks, springing-line options, fixed shaped treatments, fabric, privacy and surveying.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 234.328125,
+      "heroSource": "http://localhost:3019/architectural-windows/arched-768.avif",
+      "words": 1376,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "atrium-window-curtains",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Bring softness into the volume."
+      ],
+      "canonical": "https://www.apexcurtains.com/atrium-window-curtains",
+      "description": "Atrium curtains for vertical glazing: shared-space zoning, layered fabrics, track support, control responsibilities and professional maintenance access.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 234.328125,
+      "heroSource": "http://localhost:3019/architectural-windows/atrium-768.avif",
+      "words": 1403,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "stairwell-window-curtains",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Light on the stairs. Space to move."
+      ],
+      "canonical": "https://www.apexcurtains.com/stairwell-window-curtains",
+      "description": "Stairwell curtain planning: clear stairs and landings, safe stack positions, specialist access, motorised operation and fabric construction.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 234.328125,
+      "heroSource": "http://localhost:3019/architectural-windows/stairwell-768.avif",
+      "words": 1443,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "heritage-gothic-window-curtains",
+      "width": 390,
+      "status": 200,
+      "h1": [
+        "Honour the detail. Make the room liveable."
+      ],
+      "canonical": "https://www.apexcurtains.com/heritage-gothic-window-curtains",
+      "description": "Curtains for heritage and Gothic windows: pointed arches, tracery, sensitive support, shaped treatments, fabric selection and specialist surveying.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/heritage-gothic-768.avif",
+      "words": 1391,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "window-types",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "Extraordinary windows.Considered curtains."
+      ],
+      "canonical": "https://www.apexcurtains.com/window-types",
+      "description": "Explore curtain guidance by window geometry: apex, gable, triangular, tall, wide and curved glazing. Find track advice, genuine projects and specialist consultation.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 310.703125,
+      "heroSource": "http://localhost:3019/architectural-windows/curved-768.avif",
+      "words": 543,
+      "schemas": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "axe": [],
+      "filterShaped": 7,
+      "filterTall": 8,
+      "filterWide": 7,
+      "filterCurved": 3,
+      "filterAll": 18
+    },
+    {
+      "route": "curved-window-curtains",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "Curtains that follow the architecture."
+      ],
+      "canonical": "https://www.apexcurtains.com/curved-window-curtains",
+      "description": "Plan curtains for curved glazing: track routes, stack-back, layered voiles, fabric construction and motorisation. Specialist advice and a complimentary home consultation.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/curved-768.avif",
+      "words": 2027,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "panoramic-window-curtains",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "Keep the view. Compose the room."
+      ],
+      "canonical": "https://www.apexcurtains.com/panoramic-window-curtains",
+      "description": "Curtains for panoramic glazing: broad views, independent opening zones, stack-back, fabric construction and Forest track coordination.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/panoramic-768.avif",
+      "words": 1418,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "corner-window-curtains",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "Two views. One considered corner."
+      ],
+      "canonical": "https://www.apexcurtains.com/corner-window-curtains",
+      "description": "Plan corner window curtains with continuous or independent tracks, bend geometry, overlapping layers, practical stacks and specialist surveying.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/corner-768.avif",
+      "words": 1342,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "wraparound-window-curtains",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "A room surrounded by light."
+      ],
+      "canonical": "https://www.apexcurtains.com/wraparound-window-curtains",
+      "description": "Curtains for wraparound glazing: multi-wall routes, independent zones, multiple bends, voile layers, support and motorisation planning.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/wraparound-768.avif",
+      "words": 1313,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "glass-facade-curtains",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "Soften the glass. Respect the building."
+      ],
+      "canonical": "https://www.apexcurtains.com/glass-facade-curtains",
+      "description": "Glass façade curtain planning for homes and commercial buildings: modular bays, independent support, fabric, motor controls and maintenance access.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/glass-facade-768.avif",
+      "words": 1375,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "triple-height-window-curtains",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "Three levels. One remarkable volume."
+      ],
+      "canonical": "https://www.apexcurtains.com/triple-height-window-curtains",
+      "description": "Triple-height curtain guidance: continuous or zoned treatments, finished drop, complete curtain weight, motorisation and professional high-level access.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/triple-height-768.avif",
+      "words": 1487,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "arched-window-curtains",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "Frame the arch. Keep its character."
+      ],
+      "canonical": "https://www.apexcurtains.com/arched-window-curtains",
+      "description": "Arched window curtain arrangements: above-crown tracks, springing-line options, fixed shaped treatments, fabric, privacy and surveying.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/arched-768.avif",
+      "words": 1376,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "atrium-window-curtains",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "Bring softness into the volume."
+      ],
+      "canonical": "https://www.apexcurtains.com/atrium-window-curtains",
+      "description": "Atrium curtains for vertical glazing: shared-space zoning, layered fabrics, track support, control responsibilities and professional maintenance access.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/atrium-768.avif",
+      "words": 1403,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "stairwell-window-curtains",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "Light on the stairs. Space to move."
+      ],
+      "canonical": "https://www.apexcurtains.com/stairwell-window-curtains",
+      "description": "Stairwell curtain planning: clear stairs and landings, safe stack positions, specialist access, motorised operation and fabric construction.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 254.46875,
+      "heroSource": "http://localhost:3019/architectural-windows/stairwell-768.avif",
+      "words": 1443,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    },
+    {
+      "route": "heritage-gothic-window-curtains",
+      "width": 320,
+      "status": 200,
+      "h1": [
+        "Honour the detail. Make the room liveable."
+      ],
+      "canonical": "https://www.apexcurtains.com/heritage-gothic-window-curtains",
+      "description": "Curtains for heritage and Gothic windows: pointed arches, tracery, sensitive support, shaped treatments, fabric selection and specialist surveying.",
+      "overflow": false,
+      "brokenImages": [],
+      "heroY": 295.625,
+      "heroSource": "http://localhost:3019/architectural-windows/heritage-gothic-768.avif",
+      "words": 1391,
+      "schemas": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "axe": [],
+      "closed": "true",
+      "single": "true",
+      "faqOpen": true
+    }
+  ],
+  "errors": [],
+  "crawl": [
+    {
+      "route": "window-types",
+      "h1": 1,
+      "words": 543,
+      "links": 28
+    },
+    {
+      "route": "curved-window-curtains",
+      "h1": 1,
+      "words": 2012,
+      "links": 29
+    },
+    {
+      "route": "panoramic-window-curtains",
+      "h1": 1,
+      "words": 1418,
+      "links": 29
+    },
+    {
+      "route": "corner-window-curtains",
+      "h1": 1,
+      "words": 1342,
+      "links": 29
+    },
+    {
+      "route": "wraparound-window-curtains",
+      "h1": 1,
+      "words": 1313,
+      "links": 30
+    },
+    {
+      "route": "glass-facade-curtains",
+      "h1": 1,
+      "words": 1375,
+      "links": 30
+    },
+    {
+      "route": "triple-height-window-curtains",
+      "h1": 1,
+      "words": 1487,
+      "links": 32
+    },
+    {
+      "route": "arched-window-curtains",
+      "h1": 1,
+      "words": 1376,
+      "links": 29
+    },
+    {
+      "route": "atrium-window-curtains",
+      "h1": 1,
+      "words": 1403,
+      "links": 32
+    },
+    {
+      "route": "stairwell-window-curtains",
+      "h1": 1,
+      "words": 1443,
+      "links": 33
+    },
+    {
+      "route": "heritage-gothic-window-curtains",
+      "h1": 1,
+      "words": 1391,
+      "links": 30
+    }
+  ],
+  "linkResults": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/apex-curtains",
+      "status": 200
+    },
+    {
+      "href": "/triangular-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/angled-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/gable-end-curtains",
+      "status": 200
+    },
+    {
+      "href": "/arched-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/heritage-gothic-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/tall-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/triple-height-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/atrium-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/stairwell-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/panoramic-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/glass-facade-curtains",
+      "status": 200
+    },
+    {
+      "href": "/oversized-architectural-curtains",
+      "status": 200
+    },
+    {
+      "href": "/curved-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/corner-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/wraparound-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/barn-conversion-curtains",
+      "status": 200
+    },
+    {
+      "href": "/large-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/curtain-tracks",
+      "status": 200
+    },
+    {
+      "href": "/motorised-curtain-systems",
+      "status": 200
+    },
+    {
+      "href": "/professionals/specifier-resources",
+      "status": 200
+    },
+    {
+      "href": "/curtain-solutions",
+      "status": 200
+    },
+    {
+      "href": "/gallery",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner",
+      "status": 200
+    },
+    {
+      "href": "/services/measure-consultation",
+      "status": 200
+    },
+    {
+      "href": "/window-types",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner?window=curved",
+      "status": 200
+    },
+    {
+      "href": "/gallery/norwich",
+      "status": 200
+    },
+    {
+      "href": "/curtain-headings",
+      "status": 200
+    },
+    {
+      "href": "/curtain-fabrics",
+      "status": 200
+    },
+    {
+      "href": "/curtain-linings",
+      "status": 200
+    },
+    {
+      "href": "/gallery/motorised-architectural-voiles",
+      "status": 200
+    },
+    {
+      "href": "/projects/motorised-voiles-two-storey-room.mp4",
+      "status": 200
+    },
+    {
+      "href": "/curtain-care-and-styling",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner?window=panoramic",
+      "status": 200
+    },
+    {
+      "href": "/gallery/coventry-cottage-wave-pleat-curtains",
+      "status": 200
+    },
+    {
+      "href": "/curtain-colours-and-tones",
+      "status": 200
+    },
+    {
+      "href": "/gallery/cotswold",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner?window=corner",
+      "status": 200
+    },
+    {
+      "href": "/gallery/cambridge-apex-curtains-cambridge",
+      "status": 200
+    },
+    {
+      "href": "/gallery/beeston",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner?window=wraparound",
+      "status": 200
+    },
+    {
+      "href": "/gallery/rickmansworth",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner?window=glass-facade",
+      "status": 200
+    },
+    {
+      "href": "/gallery/manchester-airport-lounge",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner?window=triple-height",
+      "status": 200
+    },
+    {
+      "href": "/gallery/double-height-dining-room",
+      "status": 200
+    },
+    {
+      "href": "/gallery/tall-black-framed-window",
+      "status": 200
+    },
+    {
+      "href": "/projects/tall-window-curtains-installation.mp4",
+      "status": 200
+    },
+    {
+      "href": "/high-level-curtain-installation",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner?window=arched",
+      "status": 200
+    },
+    {
+      "href": "/gallery/pinch-pleat-curtains-oxford-oxford",
+      "status": 200
+    },
+    {
+      "href": "/gallery/jesmond",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner?window=atrium",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner?window=stairwell",
+      "status": 200
+    },
+    {
+      "href": "/gallery/two-storey-curtain-installation",
+      "status": 200
+    },
+    {
+      "href": "/gallery/hemel-hempstead",
+      "status": 200
+    },
+    {
+      "href": "/projects/two-storey-curtains-fitting-and-finish.mp4",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner?window=heritage-gothic",
+      "status": 200
+    },
+    {
+      "href": "/gallery/windermere",
+      "status": 200
+    },
+    {
+      "href": "/professionals/architects",
+      "status": 200
+    }
+  ]
+}

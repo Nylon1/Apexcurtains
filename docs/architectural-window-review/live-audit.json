@@ -1,0 +1,56 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "title": "Apex Curtains | Apex, Gable & Architectural Window Curtains",
+    "h1": [
+      "Exceptional Curtains for Exceptional Windows."
+    ],
+    "canonical": "https://www.apexcurtains.com"
+  },
+  {
+    "path": "/window-types",
+    "status": 200,
+    "title": "Curtains by Window Shape | Apex, Gable & Angled Glazing | Apex Curtains",
+    "h1": [
+      "Find the right curtain approach for yourwindow type"
+    ],
+    "canonical": "https://www.apexcurtains.com/window-types"
+  },
+  {
+    "path": "/gallery",
+    "status": 200,
+    "title": "Curtain Projects & Interiors | Apex Curtains Gallery",
+    "h1": [
+      "Considered fromevery angle."
+    ],
+    "canonical": "https://www.apexcurtains.com/gallery"
+  },
+  {
+    "path": "/tall-window-curtains",
+    "status": 200,
+    "title": "Tall and double-height window curtains | Apex Curtains",
+    "h1": [
+      "Tall & double-height curtains / The Apex approachCurtains throughtwo storeys of light."
+    ],
+    "canonical": "https://www.apexcurtains.com/tall-window-curtains"
+  },
+  {
+    "path": "/motorised-curtain-systems",
+    "status": 200,
+    "title": "Motorised curtain systems for large and high windows | Apex Curtains",
+    "h1": [
+      "Motorised curtain systems / The Apex approachMotorised curtains.Operated from here."
+    ],
+    "canonical": "https://www.apexcurtains.com/motorised-curtain-systems"
+  },
+  {
+    "path": "/professionals/specifier-resources",
+    "status": 200,
+    "title": "Curtain Specifier Resources for Architects & Interior Designers | Apex Curtains",
+    "h1": [
+      "Plan the curtaininto the building."
+    ],
+    "canonical": "https://www.apexcurtains.com/professionals/specifier-resources"
+  }
+]

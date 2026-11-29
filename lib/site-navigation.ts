@@ -32,7 +32,7 @@ export const navigationGroups: NavigationGroup[] = [
     title: "Curtains for the architecture",
     description: "Find guidance for the shape, scale and operation of your curtains.",
     href: "/window-types",
-    overview: "Explore window types",
+    overview: "Architectural window library",
     image: "/projects/peterborough-bedroom-blackout-curtains-peterborough.jpeg",
     imageAlt: "Ink-blue curtains following a triangular roofline",
     links: [
@@ -42,6 +42,7 @@ export const navigationGroups: NavigationGroup[] = [
       { label: "Oversized architectural curtains", href: "/oversized-architectural-curtains", note: "Expansive glazing, voiles and heavy linings" },
       { label: "Motorised curtain systems", href: "/motorised-curtain-systems", note: "Electric tracks and independent controls" },
       { label: "Large window curtains", href: "/large-window-curtains", note: "Floor-to-ceiling glazing and wide patio doors" },
+      { label: "Curved window curtains", href: "/curved-window-curtains", note: "Curved routes, curtain stacks and layered glazing" },
       { label: "Other shaped windows", href: "/window-types", note: "Triangular, angled and barn conversion windows" },
     ],
   },

@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-29T12:44:10.369Z",
+  "baseline": "f40e89c63912bd08bc24580bd6af9516b2da13da",
+  "scope": "Final production build after collections.css specificity correction",
+  "comparisons": [
+    {
+      "route": "/curtain-design-guide",
+      "width": 390,
+      "elements": 46,
+      "differences": []
+    },
+    {
+      "route": "/advice",
+      "width": 390,
+      "elements": 120,
+      "differences": []
+    },
+    {
+      "route": "/curtain-design-guide",
+      "width": 1440,
+      "elements": 46,
+      "differences": []
+    },
+    {
+      "route": "/advice",
+      "width": 1440,
+      "elements": 120,
+      "differences": []
+    }
+  ]
+}

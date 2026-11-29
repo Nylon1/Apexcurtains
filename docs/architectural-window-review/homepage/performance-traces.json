@@ -1,0 +1,762 @@
+{
+  "date": "2026-11-29",
+  "note": "Local production-build diagnostics. Simulated Lighthouse scores must not be confused with observed unthrottled trace timings. No credentials or protected-preview network logs are included. Overlapping trace events are listed, not summed as exclusive CPU time.",
+  "runs": [
+    {
+      "name": "baseline",
+      "url": "http://localhost:3021/curved-window-curtains",
+      "lighthouseVersion": "13.6.0",
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "performance": 89.0,
+      "LCP": 3348.3599999999997,
+      "CLS": 0,
+      "TBT": 199.65999999999963,
+      "observedLCP": 905.558,
+      "observedBreakdown": [
+        {
+          "subpart": "timeToFirstByte",
+          "label": "Time to first byte",
+          "duration": 169.724
+        },
+        {
+          "subpart": "resourceLoadDelay",
+          "label": "Resource load delay",
+          "duration": 70.137
+        },
+        {
+          "subpart": "resourceLoadDuration",
+          "label": "Resource load duration",
+          "duration": 31.412
+        },
+        {
+          "subpart": "elementRenderDelay",
+          "label": "Element render delay",
+          "duration": 634.285
+        }
+      ],
+      "mainThreadEventsBeforeLCP": [
+        {
+          "name": "RunTask",
+          "startMs": 173.334,
+          "durationMs": 11.453
+        },
+        {
+          "name": "RunTask",
+          "startMs": 184.805,
+          "durationMs": 43.886
+        },
+        {
+          "name": "RunTask",
+          "startMs": 228.722,
+          "durationMs": 13.921
+        },
+        {
+          "name": "RunTask",
+          "startMs": 296.374,
+          "durationMs": 170.012
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "startMs": 296.595,
+          "durationMs": 50.701
+        },
+        {
+          "name": "Layout",
+          "startMs": 347.306,
+          "durationMs": 104.319
+        },
+        {
+          "name": "RunTask",
+          "startMs": 507.844,
+          "durationMs": 54.019
+        },
+        {
+          "name": "EvaluateScript",
+          "startMs": 507.863,
+          "durationMs": 52.37
+        },
+        {
+          "name": "RunMicrotasks",
+          "startMs": 508.33,
+          "durationMs": 51.843
+        },
+        {
+          "name": "RunTask",
+          "startMs": 610.073,
+          "durationMs": 14.441
+        }
+      ],
+      "trace": "traces/baseline.trace.json.gz"
+    },
+    {
+      "name": "warm-browser",
+      "url": "http://localhost:3021/curved-window-curtains",
+      "lighthouseVersion": "13.6.0",
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "performance": 88.0,
+      "LCP": 3313.5841,
+      "CLS": 0,
+      "TBT": 221.77369999999996,
+      "observedLCP": 811.561,
+      "observedBreakdown": [
+        {
+          "subpart": "timeToFirstByte",
+          "label": "Time to first byte",
+          "duration": 17.051
+        },
+        {
+          "subpart": "resourceLoadDelay",
+          "label": "Resource load delay",
+          "duration": 20.16
+        },
+        {
+          "subpart": "resourceLoadDuration",
+          "label": "Resource load duration",
+          "duration": 17.812
+        },
+        {
+          "subpart": "elementRenderDelay",
+          "label": "Element render delay",
+          "duration": 756.538
+        }
+      ],
+      "mainThreadEventsBeforeLCP": [
+        {
+          "name": "RunTask",
+          "startMs": 25.416,
+          "durationMs": 14.447
+        },
+        {
+          "name": "RunTask",
+          "startMs": 41.295,
+          "durationMs": 10.433
+        },
+        {
+          "name": "RunTask",
+          "startMs": 89.769,
+          "durationMs": 156.326
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "startMs": 89.998,
+          "durationMs": 46.452
+        },
+        {
+          "name": "Layout",
+          "startMs": 136.461,
+          "durationMs": 93.542
+        },
+        {
+          "name": "Paint",
+          "startMs": 232.993,
+          "durationMs": 10.477
+        },
+        {
+          "name": "RunTask",
+          "startMs": 255.764,
+          "durationMs": 11.65
+        },
+        {
+          "name": "RunTask",
+          "startMs": 281.89,
+          "durationMs": 69.311
+        },
+        {
+          "name": "EvaluateScript",
+          "startMs": 281.908,
+          "durationMs": 67.015
+        },
+        {
+          "name": "RunMicrotasks",
+          "startMs": 288.6,
+          "durationMs": 60.265
+        },
+        {
+          "name": "RunTask",
+          "startMs": 406.323,
+          "durationMs": 12.085
+        }
+      ]
+    },
+    {
+      "name": "no-hydration",
+      "url": "http://localhost:3021/curved-window-curtains",
+      "lighthouseVersion": "13.6.0",
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "performance": 96.0,
+      "LCP": 2268.9048000000003,
+      "CLS": 0,
+      "TBT": 175.54760000000033,
+      "observedLCP": 853.672,
+      "observedBreakdown": [
+        {
+          "subpart": "timeToFirstByte",
+          "label": "Time to first byte",
+          "duration": 13.801
+        },
+        {
+          "subpart": "resourceLoadDelay",
+          "label": "Resource load delay",
+          "duration": 87.633
+        },
+        {
+          "subpart": "resourceLoadDuration",
+          "label": "Resource load duration",
+          "duration": 15.636
+        },
+        {
+          "subpart": "elementRenderDelay",
+          "label": "Element render delay",
+          "duration": 736.602
+        }
+      ],
+      "mainThreadEventsBeforeLCP": [
+        {
+          "name": "RunTask",
+          "startMs": 18.082,
+          "durationMs": 15.325
+        },
+        {
+          "name": "RunTask",
+          "startMs": 33.426,
+          "durationMs": 56.035
+        },
+        {
+          "name": "RunTask",
+          "startMs": 89.494,
+          "durationMs": 13.867
+        },
+        {
+          "name": "RunTask",
+          "startMs": 104.597,
+          "durationMs": 10.813
+        },
+        {
+          "name": "RunTask",
+          "startMs": 150.561,
+          "durationMs": 150.386
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "startMs": 150.829,
+          "durationMs": 46.036
+        },
+        {
+          "name": "Layout",
+          "startMs": 197.939,
+          "durationMs": 102.461
+        },
+        {
+          "name": "RunTask",
+          "startMs": 301.275,
+          "durationMs": 17.199
+        },
+        {
+          "name": "Paint",
+          "startMs": 303.963,
+          "durationMs": 10.283
+        }
+      ],
+      "trace": "traces/no-hydration.trace.json.gz"
+    },
+    {
+      "name": "applied-throttling",
+      "url": "http://localhost:3021/curved-window-curtains",
+      "lighthouseVersion": "13.6.0",
+      "method": "devtools",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "performance": 61.0,
+      "LCP": 4192.423,
+      "CLS": 0,
+      "TBT": 646.7829999980922,
+      "observedLCP": 4192.423,
+      "observedBreakdown": [
+        {
+          "subpart": "timeToFirstByte",
+          "label": "Time to first byte",
+          "duration": 566.449
+        },
+        {
+          "subpart": "resourceLoadDelay",
+          "label": "Resource load delay",
+          "duration": 120.439
+        },
+        {
+          "subpart": "resourceLoadDuration",
+          "label": "Resource load duration",
+          "duration": 1206.778
+        },
+        {
+          "subpart": "elementRenderDelay",
+          "label": "Element render delay",
+          "duration": 2298.757
+        }
+      ],
+      "mainThreadEventsBeforeLCP": [
+        {
+          "name": "RunTask",
+          "startMs": 600.011,
+          "durationMs": 21.026
+        },
+        {
+          "name": "RunTask",
+          "startMs": 621.07,
+          "durationMs": 96.074
+        },
+        {
+          "name": "RunTask",
+          "startMs": 728.359,
+          "durationMs": 11.261
+        },
+        {
+          "name": "RunTask",
+          "startMs": 750.576,
+          "durationMs": 11.831
+        },
+        {
+          "name": "RunTask",
+          "startMs": 766.528,
+          "durationMs": 11.048
+        },
+        {
+          "name": "RunTask",
+          "startMs": 777.975,
+          "durationMs": 11.175
+        },
+        {
+          "name": "RunTask",
+          "startMs": 789.338,
+          "durationMs": 10.856
+        },
+        {
+          "name": "RunTask",
+          "startMs": 803.288,
+          "durationMs": 11.097
+        },
+        {
+          "name": "RunTask",
+          "startMs": 1418.6,
+          "durationMs": 10.293
+        },
+        {
+          "name": "RunTask",
+          "startMs": 1651.559,
+          "durationMs": 31.415
+        },
+        {
+          "name": "EvaluateScript",
+          "startMs": 1664.461,
+          "durationMs": 16.444
+        },
+        {
+          "name": "RunTask",
+          "startMs": 1778.633,
+          "durationMs": 24.656
+        },
+        {
+          "name": "RunTask",
+          "startMs": 1804.759,
+          "durationMs": 1759.59
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "startMs": 1805.992,
+          "durationMs": 385.337
+        },
+        {
+          "name": "Layout",
+          "startMs": 2191.34,
+          "durationMs": 1239.502
+        },
+        {
+          "name": "Paint",
+          "startMs": 3457.146,
+          "durationMs": 85.443
+        },
+        {
+          "name": "RunTask",
+          "startMs": 3572.393,
+          "durationMs": 19.322
+        },
+        {
+          "name": "RunTask",
+          "startMs": 3663.369,
+          "durationMs": 474.254
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "startMs": 3665.218,
+          "durationMs": 29.973
+        },
+        {
+          "name": "Layout",
+          "startMs": 3695.203,
+          "durationMs": 354.821
+        },
+        {
+          "name": "Paint",
+          "startMs": 4062.344,
+          "durationMs": 70.971
+        },
+        {
+          "name": "RunTask",
+          "startMs": 4139.697,
+          "durationMs": 12.537
+        },
+        {
+          "name": "RunTask",
+          "startMs": 4156.143,
+          "durationMs": 12.928
+        },
+        {
+          "name": "RunTask",
+          "startMs": 4181.104,
+          "durationMs": 16.031
+        },
+        {
+          "name": "EvaluateScript",
+          "startMs": 4181.29,
+          "durationMs": 15.433
+        }
+      ],
+      "trace": "traces/applied-throttling.trace.json.gz"
+    },
+    {
+      "name": "final-curved",
+      "url": "http://localhost:3023/curved-window-curtains",
+      "lighthouseVersion": "13.6.0",
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "performance": 90.0,
+      "LCP": 3381.634175,
+      "CLS": 0,
+      "TBT": 130.81842500000016,
+      "observedLCP": 831.257,
+      "observedBreakdown": [
+        {
+          "subpart": "timeToFirstByte",
+          "label": "Time to first byte",
+          "duration": 12.972
+        },
+        {
+          "subpart": "resourceLoadDelay",
+          "label": "Resource load delay",
+          "duration": 47.279
+        },
+        {
+          "subpart": "resourceLoadDuration",
+          "label": "Resource load duration",
+          "duration": 16.936
+        },
+        {
+          "subpart": "elementRenderDelay",
+          "label": "Element render delay",
+          "duration": 754.07
+        }
+      ],
+      "mainThreadEventsBeforeLCP": [
+        {
+          "name": "RunTask",
+          "startMs": 22.324,
+          "durationMs": 21.865
+        },
+        {
+          "name": "RunTask",
+          "startMs": 44.219,
+          "durationMs": 20.099
+        },
+        {
+          "name": "RunTask",
+          "startMs": 127.097,
+          "durationMs": 175.431
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "startMs": 127.368,
+          "durationMs": 55.93
+        },
+        {
+          "name": "Layout",
+          "startMs": 183.313,
+          "durationMs": 103.07
+        },
+        {
+          "name": "Paint",
+          "startMs": 289.378,
+          "durationMs": 10.579
+        },
+        {
+          "name": "RunTask",
+          "startMs": 315.046,
+          "durationMs": 10.154
+        },
+        {
+          "name": "RunTask",
+          "startMs": 340.125,
+          "durationMs": 64.885
+        },
+        {
+          "name": "EvaluateScript",
+          "startMs": 340.143,
+          "durationMs": 63.154
+        },
+        {
+          "name": "RunMicrotasks",
+          "startMs": 346.467,
+          "durationMs": 56.771
+        },
+        {
+          "name": "RunTask",
+          "startMs": 462.65,
+          "durationMs": 13.094
+        }
+      ],
+      "trace": "traces/final-curved.trace.json.gz"
+    },
+    {
+      "name": "heading-wrap-control",
+      "url": "http://localhost:3023/curved-window-curtains",
+      "lighthouseVersion": "13.6.0",
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "performance": 92.0,
+      "LCP": 3298.145125,
+      "CLS": 0,
+      "TBT": 98,
+      "observedLCP": 650.809,
+      "observedBreakdown": [
+        {
+          "subpart": "timeToFirstByte",
+          "label": "Time to first byte",
+          "duration": 15.85500000190735
+        },
+        {
+          "subpart": "resourceLoadDelay",
+          "label": "Resource load delay",
+          "duration": 74.83899999809265
+        },
+        {
+          "subpart": "resourceLoadDuration",
+          "label": "Resource load duration",
+          "duration": 16.437
+        },
+        {
+          "subpart": "elementRenderDelay",
+          "label": "Element render delay",
+          "duration": 543.678
+        }
+      ],
+      "mainThreadEventsBeforeLCP": [
+        {
+          "name": "RunTask",
+          "startMs": 19.014,
+          "durationMs": 11.869
+        },
+        {
+          "name": "RunTask",
+          "startMs": 30.9,
+          "durationMs": 46.925
+        },
+        {
+          "name": "RunTask",
+          "startMs": 77.863,
+          "durationMs": 15.48
+        },
+        {
+          "name": "RunTask",
+          "startMs": 94.441,
+          "durationMs": 10.338
+        },
+        {
+          "name": "RunTask",
+          "startMs": 144.293,
+          "durationMs": 44.075
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "startMs": 144.811,
+          "durationMs": 42.725
+        },
+        {
+          "name": "RunTask",
+          "startMs": 205.0,
+          "durationMs": 93.623
+        },
+        {
+          "name": "Layout",
+          "startMs": 205.014,
+          "durationMs": 93.457
+        },
+        {
+          "name": "RunTask",
+          "startMs": 298.645,
+          "durationMs": 16.663
+        },
+        {
+          "name": "Paint",
+          "startMs": 301.149,
+          "durationMs": 10.588
+        },
+        {
+          "name": "RunTask",
+          "startMs": 315.331,
+          "durationMs": 61.243
+        },
+        {
+          "name": "EvaluateScript",
+          "startMs": 315.35,
+          "durationMs": 59.507
+        },
+        {
+          "name": "RunMicrotasks",
+          "startMs": 321.981,
+          "durationMs": 52.818
+        },
+        {
+          "name": "RunTask",
+          "startMs": 432.551,
+          "durationMs": 12.662
+        }
+      ],
+      "trace": "traces/heading-wrap-control.trace.json.gz"
+    },
+    {
+      "name": "final-home",
+      "url": "http://localhost:3023/",
+      "lighthouseVersion": "13.6.0",
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "performance": 88.0,
+      "LCP": 3797.5404,
+      "CLS": 0,
+      "TBT": 89.5,
+      "observedLCP": 787.159,
+      "observedBreakdown": [
+        {
+          "subpart": "timeToFirstByte",
+          "label": "Time to first byte",
+          "duration": 13.107
+        },
+        {
+          "subpart": "resourceLoadDelay",
+          "label": "Resource load delay",
+          "duration": 21.023
+        },
+        {
+          "subpart": "resourceLoadDuration",
+          "label": "Resource load duration",
+          "duration": 39.653
+        },
+        {
+          "subpart": "elementRenderDelay",
+          "label": "Element render delay",
+          "duration": 713.376
+        }
+      ],
+      "mainThreadEventsBeforeLCP": [
+        {
+          "name": "RunTask",
+          "startMs": 19.871,
+          "durationMs": 15.407
+        },
+        {
+          "name": "RunTask",
+          "startMs": 36.808,
+          "durationMs": 10.846
+        },
+        {
+          "name": "RunTask",
+          "startMs": 90.906,
+          "durationMs": 152.93
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "startMs": 91.153,
+          "durationMs": 47.079
+        },
+        {
+          "name": "Layout",
+          "startMs": 138.242,
+          "durationMs": 91.925
+        },
+        {
+          "name": "RunTask",
+          "startMs": 254.104,
+          "durationMs": 12.905
+        },
+        {
+          "name": "RunTask",
+          "startMs": 282.976,
+          "durationMs": 57.163
+        },
+        {
+          "name": "EvaluateScript",
+          "startMs": 282.992,
+          "durationMs": 55.541
+        },
+        {
+          "name": "RunMicrotasks",
+          "startMs": 289.255,
+          "durationMs": 49.21
+        },
+        {
+          "name": "RunTask",
+          "startMs": 394.077,
+          "durationMs": 11.465
+        }
+      ]
+    }
+  ]
+}

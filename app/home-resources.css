@@ -1,0 +1,74 @@
+/* Retained styling for the design-resources disclosure.
+   The current homepage does not load the former homepage layout. */
+.home-experience {
+  padding-top: 100px;
+}
+.home-experience * {
+  box-sizing: border-box;
+}
+.home-experience h1,
+.home-experience h2,
+.home-experience h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+.home-experience h2 {
+  font-size: clamp(2.25rem, 4.1vw, 4.4rem);
+  line-height: 1.08;
+  margin: 0 0 1.5rem;
+}
+.home-experience h3 {
+  font-size: clamp(1.7rem, 2.5vw, 2.8rem);
+  line-height: 1.15;
+  margin: 0 0 1rem;
+}
+.home-experience p {
+  font-size: 0.96rem;
+  line-height: 1.85;
+  margin: 1rem 0;
+}
+.home-experience .editorial-eyebrow {
+  color: #465243;
+  font-size: 0.65rem;
+  letter-spacing: 0.19em;
+  line-height: 1.6;
+  text-transform: uppercase;
+  margin: 0 0 1.5rem;
+}
+.home-experience .home-note,
+.home-experience figcaption {
+  color: #465243;
+  font-size: 0.73rem;
+  line-height: 1.75;
+}
+.home-experience figcaption {
+  margin-top: 0.8rem;
+}
+.home-experience section[id] {
+  scroll-margin-top: 110px;
+}
+.home-experience a:focus-visible,
+.home-experience button:focus-visible,
+.home-experience summary:focus-visible,
+.home-experience [tabindex]:focus-visible {
+  outline: 2px solid #b58147;
+  outline-offset: 5px;
+}
+.home-experience button,
+.home-experience summary {
+  cursor: pointer;
+}
+.home-experience svg {
+  max-width: 100%;
+}
+@media (max-width: 1279px) {
+.home-experience { padding-top: 80px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-experience * {
+    scroll-behavior: auto;
+    transition: none;
+    animation: none;
+  }
+}

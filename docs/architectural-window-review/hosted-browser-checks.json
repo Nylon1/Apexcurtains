@@ -1,0 +1,20 @@
+{
+  "report": [
+    {
+      "path": "/window-types",
+      "status": 200,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "path": "/curved-window-curtains",
+      "status": 200,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "diagramText": "Two panels meet along the curved route. The meeting detail, side returns and floor clearance need to be agreed to manage light gaps."
+    }
+  ],
+  "errors": []
+}

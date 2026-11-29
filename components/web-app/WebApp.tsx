@@ -139,6 +139,7 @@ export function InstallApp({ kind }: { kind: AppKind }) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={`/web-apps/${kind}-192.png`}
+          loading="lazy"
           width={72}
           height={72}
           alt=""

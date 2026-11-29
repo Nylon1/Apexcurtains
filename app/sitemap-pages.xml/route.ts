@@ -1,3 +1,4 @@
+import { architecturalPages } from "@/lib/architectural-windows/pages";
 import { NextResponse } from "next/server";
 import { buildXml, baseUrl } from "@/lib/sitemap-utils";
 import { HEALTHCARE_ROOT, publishedProducts, productUrl } from "@/lib/healthcare/catalogue";
@@ -10,6 +11,8 @@ export const dynamic = "force-static";
 
 export async function GET() {
   const urls = [
+    ...architecturalPages.map(page => ({ loc: `${baseUrl}${page.route}`, changefreq: "monthly", priority: "0.80" })),
+    { loc: `${baseUrl}/curved-window-curtains`, changefreq: "monthly", priority: "0.80" },
     { loc: `${baseUrl}/curtain-care-and-styling`, changefreq: "monthly", priority: "0.80" },
     ...[...Object.values(architecturalGuides).map((guide) => guide.path), architecturalPlannerPath].map((path) => ({ loc: `${baseUrl}${path}` })),
     ...[HEALTHCARE_ROOT, `${HEALTHCARE_ROOT}/fabrics`, `${HEALTHCARE_ROOT}/quotation`, ...pages.map(p => `${HEALTHCARE_ROOT}/${p.slug}`), ...sectors.map(s => `${HEALTHCARE_ROOT}/settings/${s.slug}`), ...publishedProducts.map(productUrl)].map(path => ({ loc: `${baseUrl}${path}`, lastmod: "2026-11-11", changefreq: "monthly", priority: "0.80" })),
@@ -106,12 +109,6 @@ export async function GET() {
       loc: `${baseUrl}/window-types`,
       changefreq: "weekly",
       priority: "0.95",
-      images: [
-        `${baseUrl}/window-types/apex-hero.jpg`,
-        `${baseUrl}/window-types/triangular.jpeg`,
-        `${baseUrl}/window-types/gable-end.jpeg`,
-        `${baseUrl}/window-types/barn-conversion.jpeg`,
-      ],
     },
     { loc: `${baseUrl}/apex-curtains`, changefreq: "weekly", priority: "0.95" },
     {

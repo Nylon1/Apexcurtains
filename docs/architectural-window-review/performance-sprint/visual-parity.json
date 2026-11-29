@@ -1,0 +1,82 @@
+[
+  {
+    "route": "/",
+    "width": 390,
+    "differences": []
+  },
+  {
+    "route": "/curved-window-curtains",
+    "width": 390,
+    "differences": []
+  },
+  {
+    "route": "/window-types",
+    "width": 390,
+    "differences": []
+  },
+  {
+    "route": "/gallery",
+    "width": 390,
+    "differences": []
+  },
+  {
+    "route": "/curtain-colours-and-tones",
+    "width": 390,
+    "differences": []
+  },
+  {
+    "route": "/room-visualiser",
+    "width": 390,
+    "differences": []
+  },
+  {
+    "route": "/start-designing",
+    "width": 390,
+    "differences": []
+  },
+  {
+    "route": "/architectural-curtain-project-planner",
+    "width": 390,
+    "differences": []
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "differences": []
+  },
+  {
+    "route": "/curved-window-curtains",
+    "width": 1440,
+    "differences": []
+  },
+  {
+    "route": "/window-types",
+    "width": 1440,
+    "differences": []
+  },
+  {
+    "route": "/gallery",
+    "width": 1440,
+    "differences": []
+  },
+  {
+    "route": "/curtain-colours-and-tones",
+    "width": 1440,
+    "differences": []
+  },
+  {
+    "route": "/room-visualiser",
+    "width": 1440,
+    "differences": []
+  },
+  {
+    "route": "/start-designing",
+    "width": 1440,
+    "differences": []
+  },
+  {
+    "route": "/architectural-curtain-project-planner",
+    "width": 1440,
+    "differences": []
+  }
+]

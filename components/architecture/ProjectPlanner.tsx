@@ -5,17 +5,19 @@ import Link from "next/link";
 import { useRef, useState, type ChangeEvent, type FormEvent } from "react";
 import { MAX_PROJECT_FILES, MAX_PROJECT_UPLOAD_BYTES, projectFields, projectTypes, resolveProjectType, type ProjectType } from "@/lib/architectural-enquiry";
 
+import { architecturalWindowLabels } from "@/lib/architectural-windows/catalogue";
 import { projectFileError } from "@/lib/enquiry-upload";
 
-function SelectField({ name, label, options, required }: {
+function SelectField({ name, label, options, required, defaultValue = "" }: {
   name: string;
   label: string;
   options: string[];
   required?: boolean;
+  defaultValue?: string;
 }) {
   return (
     <label>{label}
-      <select name={name} defaultValue="" required={required}>
+      <select name={name} defaultValue={defaultValue} required={required}>
         <option value="">{required ? "Please select" : "Not sure / not specified"}</option>
         {options.map((option) => <option key={option}>{option}</option>)}
       </select>
@@ -36,7 +38,7 @@ const steps = [
   { title: "Contact and files", detail: "Let us know how to reach you. Photos and drawings are welcome." },
 ];
 
-export default function ProjectPlanner({ initialType }: { initialType: ProjectType }) {
+export default function ProjectPlanner({ initialType, initialShape = "" }: { initialType: ProjectType; initialShape?: string }) {
   const counts = useEnquiryCounts("planner");
   const [stage, setStage] = useState(0);
   const [type, setType] = useState(initialType);
@@ -166,7 +168,7 @@ export default function ProjectPlanner({ initialType }: { initialType: ProjectTy
                   </select>
                 </label>
                 <SelectField name="property" label="Property type" options={["House", "Apartment or penthouse", "Barn conversion", "Hotel or hospitality", "Commercial or public building", "Other / not yet known"]} required />
-                <SelectField name="shape" label="Window shape" options={["Rectangular", "Apex or gable", "Triangular", "Single slope or angled", "Curved or bay", "Mixed / not yet known"]} required />
+                <SelectField name="shape" label="Window shape" defaultValue={initialShape} options={["Rectangular", "Apex or gable", "Triangular", "Single slope or angled", ...Object.values(architecturalWindowLabels), "Mixed / not yet known"]} required />
                 <label>Project postcode <input name="postcode" autoComplete="postal-code" minLength={3} maxLength={12} required /></label>
                 <label>Number of windows (optional) <input name="windows" type="number" inputMode="numeric" min="1" max="9999" step="1" /></label>
                 {type !== "residential" && (
