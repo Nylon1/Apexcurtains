@@ -53,7 +53,7 @@ export default function HomeWindowDiscovery() {
                     <source
                       type="image/avif"
                       srcSet={`/architectural-windows/${family.concept}-768.avif 768w, /architectural-windows/${family.concept}-1280.avif 1280w, /architectural-windows/${family.concept}-concept.avif 1536w`}
-                      sizes="(max-width: 800px) 90vw, 56vw"
+                      sizes="90vw"
                     />
                   )}
                   <Image
@@ -63,7 +63,7 @@ export default function HomeWindowDiscovery() {
                     height={family.height}
                     loading="lazy"
                     unoptimized={!!family.concept}
-                    sizes="(max-width: 800px) 90vw, 56vw"
+                    sizes={family.concept ? "90vw" : "(max-width: 800px) 90vw, 56vw"}
                   />
                 </picture>
                 <figcaption>

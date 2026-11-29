@@ -234,6 +234,47 @@
 .home-library-story :is(a, [tabindex]):focus-visible {
   outline-color: #ead8b9;
 }
+@media (min-width: 801px) {
+  .home-library-wide .home-library-scene,
+  .home-library-curved .home-library-scene {
+    grid-template-columns: 1fr;
+  }
+  .home-library-wide .home-library-photo,
+  .home-library-curved .home-library-photo {
+    min-height: clamp(22rem, 38vw, 36rem);
+  }
+  .home-library-wide .home-library-photo img,
+  .home-library-curved .home-library-photo img {
+    min-height: 0;
+    object-position: center 55%;
+  }
+  .home-library-wide .home-library-story,
+  .home-library-curved .home-library-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 7%;
+    padding-block: 2.5rem;
+  }
+  .home-library-wide .home-library-story > .home-library-eyebrow,
+  .home-library-curved .home-library-story > .home-library-eyebrow {
+    grid-column: 1 / -1;
+  }
+  .home-library-wide .home-library-story h3,
+  .home-library-curved .home-library-story h3 {
+    grid-column: 1;
+  }
+  .home-library-wide .home-library-story > p:not(.home-library-eyebrow),
+  .home-library-curved .home-library-story > p:not(.home-library-eyebrow) {
+    grid-column: 1;
+    margin-bottom: 0;
+  }
+  .home-library-wide .home-library-story nav,
+  .home-library-curved .home-library-story nav {
+    grid-column: 2;
+    grid-row: 2 / 4;
+    align-self: start;
+  }
+}
 @media (max-width: 1100px) {
   .home-library-tabs button {
     gap: 0.5rem;

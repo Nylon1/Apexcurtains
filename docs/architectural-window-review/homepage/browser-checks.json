@@ -1,0 +1,310 @@
+{
+  "base": "http://localhost:3023",
+  "results": [
+    {
+      "width": 1440,
+      "family": "Shaped",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "family": "Tall",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "family": "Wide",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "family": "Curved",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "keyboard": {
+        "end": "family-tab-curved",
+        "wrap": "family-tab-shaped",
+        "reverse": "family-tab-curved",
+        "home": "family-tab-shaped"
+      }
+    },
+    {
+      "width": 768,
+      "family": "Shaped",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 768,
+      "family": "Tall",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 768,
+      "family": "Wide",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 768,
+      "family": "Curved",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 768,
+      "keyboard": {
+        "end": "family-tab-curved",
+        "wrap": "family-tab-shaped",
+        "reverse": "family-tab-curved",
+        "home": "family-tab-shaped"
+      }
+    },
+    {
+      "width": 390,
+      "family": "Shaped",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "family": "Tall",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "family": "Wide",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "family": "Curved",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "keyboard": {
+        "end": "family-tab-curved",
+        "wrap": "family-tab-shaped",
+        "reverse": "family-tab-curved",
+        "home": "family-tab-shaped"
+      }
+    },
+    {
+      "width": 320,
+      "family": "Shaped",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 320,
+      "family": "Tall",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 320,
+      "family": "Wide",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 320,
+      "family": "Curved",
+      "status": 200,
+      "overflow": false,
+      "axe": [],
+      "activePanels": 1,
+      "broken": []
+    },
+    {
+      "width": 320,
+      "keyboard": {
+        "end": "family-tab-curved",
+        "wrap": "family-tab-shaped",
+        "reverse": "family-tab-curved",
+        "home": "family-tab-shaped"
+      }
+    }
+  ],
+  "errors": [],
+  "crawl": {
+    "panels": 4,
+    "links": [
+      "/window-types",
+      "/gallery/jesmond",
+      "/apex-curtains",
+      "/triangular-window-curtains",
+      "/angled-window-curtains",
+      "/gable-end-curtains",
+      "/arched-window-curtains",
+      "/heritage-gothic-window-curtains",
+      "/barn-conversion-curtains",
+      "/gallery/double-height-dining-room",
+      "/gable-end-curtains",
+      "/tall-window-curtains",
+      "/triple-height-window-curtains",
+      "/atrium-window-curtains",
+      "/stairwell-window-curtains",
+      "/glass-facade-curtains",
+      "/oversized-architectural-curtains",
+      "/barn-conversion-curtains",
+      "/atrium-window-curtains",
+      "/panoramic-window-curtains",
+      "/glass-facade-curtains",
+      "/oversized-architectural-curtains",
+      "/corner-window-curtains",
+      "/wraparound-window-curtains",
+      "/large-window-curtains",
+      "/curved-window-curtains",
+      "/corner-window-curtains",
+      "/wraparound-window-curtains",
+      "/architectural-curtain-project-planner"
+    ]
+  },
+  "links": [
+    {
+      "href": "/window-types",
+      "status": 200
+    },
+    {
+      "href": "/gallery/jesmond",
+      "status": 200
+    },
+    {
+      "href": "/apex-curtains",
+      "status": 200
+    },
+    {
+      "href": "/triangular-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/angled-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/gable-end-curtains",
+      "status": 200
+    },
+    {
+      "href": "/arched-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/heritage-gothic-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/barn-conversion-curtains",
+      "status": 200
+    },
+    {
+      "href": "/gallery/double-height-dining-room",
+      "status": 200
+    },
+    {
+      "href": "/tall-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/triple-height-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/atrium-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/stairwell-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/glass-facade-curtains",
+      "status": 200
+    },
+    {
+      "href": "/oversized-architectural-curtains",
+      "status": 200
+    },
+    {
+      "href": "/panoramic-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/corner-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/wraparound-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/large-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/curved-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/architectural-curtain-project-planner",
+      "status": 200
+    }
+  ]
+}

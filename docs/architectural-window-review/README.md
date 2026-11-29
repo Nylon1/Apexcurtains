@@ -1,8 +1,10 @@
-# Architectural Window Library — complete collection review
+# Architectural Window Library — collection and homepage review
 
 **29 November 2026 · Draft PR #58 · Production unchanged**
 
-The approved pine/ivory editorial direction has been refined, and the latest instruction to develop the remaining nine guides has been implemented. This review covers the existing `/window-types` library and all ten architectural window guides. The major homepage feature remains deferred until the complete collection is approved.
+**Latest stage:** the collection's visual direction is approved. The major homepage discovery feature is now implemented in the review branch. See the [homepage review, desktop/mobile screenshots and current preview](homepage/README.md) and [detailed LCP trace investigation](homepage/performance.md). Production remains unchanged and the performance acceptance item remains open.
+
+The collection checkpoint below covers `/window-types` and all ten architectural window guides, including the earlier application commit and its preview. The homepage report records the subsequent changes and verification.
 
 [Draft pull request #58](https://github.com/Nylon1/Apexcurtains/pull/58) · [Open the library preview](https://apexcurtains-43nc-8az2uebzd-hamzas-projects-4ef62f35.vercel.app/window-types?_vercel_share=AfeDGAlNrFFJGVGKaFMJoEbCTFTIg6zj) · [Open Curved](https://apexcurtains-43nc-8az2uebzd-hamzas-projects-4ef62f35.vercel.app/curved-window-curtains?_vercel_share=AfeDGAlNrFFJGVGKaFMJoEbCTFTIg6zj)
 
@@ -67,4 +69,4 @@ Vercel intentionally adds `noindex`, and Lighthouse's separate robots fetch enco
 
 ## Release boundary
 
-This is a review candidate, not a production release. No merge, production deployment, homepage feature, dashboard work or unrelated development programme is included. The recoverable production baseline is `9e226c24e0a093b61aa8abd6d9b89d82b496d048`. The user must approve the complete collection before publication.
+This is a review candidate, not a production release. The homepage discovery feature is included in the subsequent [homepage stage](homepage/README.md); no merge, production deployment, dashboard work or unrelated development programme is included. The recoverable production baseline is `9e226c24e0a093b61aa8abd6d9b89d82b496d048`. Final review of the homepage, complete collection and outstanding performance requirements is required before publication.

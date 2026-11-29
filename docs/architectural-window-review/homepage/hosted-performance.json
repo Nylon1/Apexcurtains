@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-29T11:33:55.117Z",
+  "note": "Sequential mobile lab runs, alternating previous and new homepages; fresh browser and cold resource cache per run, authorised session excludes protection redirect. No authentication headers are included in this report.",
+  "previousCommit": "b60b5c7661a20a7da1076f7aed0b36cbe9c25e54",
+  "applicationCommit": "3a76ce3025d503fc8d4d16dcb3547c84df2bef8e",
+  "rows": [
+    {
+      "name": "previous-home-1",
+      "url": "https://apexcurtains-43nc-8az2uebzd-hamzas-projects-4ef62f35.vercel.app/",
+      "lighthouse": "13.6.0",
+      "method": "simulate",
+      "performance": 86,
+      "accessibility": 100,
+      "lcp": 3225.8740000000007,
+      "cls": 0.0002953080510615606,
+      "tbt": 324.57850000000053
+    },
+    {
+      "name": "new-home-1",
+      "url": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/",
+      "lighthouse": "13.6.0",
+      "method": "simulate",
+      "performance": 88,
+      "accessibility": 100,
+      "lcp": 3381.8154999999997,
+      "cls": 0,
+      "tbt": 217
+    },
+    {
+      "name": "previous-home-2",
+      "url": "https://apexcurtains-43nc-8az2uebzd-hamzas-projects-4ef62f35.vercel.app/",
+      "lighthouse": "13.6.0",
+      "method": "simulate",
+      "performance": 88,
+      "accessibility": 100,
+      "lcp": 3238.407,
+      "cls": 0,
+      "tbt": 263.3040000000003
+    },
+    {
+      "name": "new-home-2",
+      "url": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/",
+      "lighthouse": "13.6.0",
+      "method": "simulate",
+      "performance": 91,
+      "accessibility": 100,
+      "lcp": 3296.1789999999996,
+      "cls": 0.0001087267940389555,
+      "tbt": 146.2719999999997
+    },
+    {
+      "name": "previous-home-3",
+      "url": "https://apexcurtains-43nc-8az2uebzd-hamzas-projects-4ef62f35.vercel.app/",
+      "lighthouse": "13.6.0",
+      "method": "simulate",
+      "performance": 85,
+      "accessibility": 100,
+      "lcp": 3251.3305,
+      "cls": 0,
+      "tbt": 340.7650000000003
+    },
+    {
+      "name": "new-home-3",
+      "url": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/",
+      "lighthouse": "13.6.0",
+      "method": "simulate",
+      "performance": 84,
+      "accessibility": 100,
+      "lcp": 3285.066,
+      "cls": 0,
+      "tbt": 348.01099999999997
+    },
+    {
+      "name": "new-curved",
+      "url": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/curved-window-curtains",
+      "lighthouse": "13.6.0",
+      "method": "simulate",
+      "performance": 85,
+      "accessibility": 100,
+      "lcp": 3260.7690000000002,
+      "cls": 0,
+      "tbt": 342.9999999999998
+    }
+  ]
+}

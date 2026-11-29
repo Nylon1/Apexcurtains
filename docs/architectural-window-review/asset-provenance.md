@@ -2,6 +2,12 @@
 
 29 November 2026
 
+## Homepage discovery and directory crops
+
+The homepage reuses genuine Jesmond and double-height dining-room photographs with links to their existing portfolio records. Wide and Curved reuse the collection's existing AI-generated concepts, explicitly labelled as concepts rather than Apex installations. Their desktop frames retain both ends of the curtain arrangement. No new photography was generated, no source image was recompressed and no project record was duplicated in this stage.
+
+The directory replaces the angled exterior image with Hemel Hempstead photo 6, the gable fabric close-up with Hemel Hempstead photo 3, and the triangular image with the existing Peterborough installation showing triangular upper glazing. Explicit focal positions preserve the relevant window geometry. These captions describe the visible evidence without inventing dimensions or installation capabilities.
+
 ## Complete collection refinement
 
 The nine additional architectural concepts are recorded with original generation prompts and source paths in [concept-assets.json](concept-assets.json). Each is an original AI-generated illustration, visibly labelled as a concept, never inserted into the 31-project portfolio or presented as a completed Apex installation. The ten hero concepts have 768, 1280 and 1536px AVIF sources plus a WebP fallback. The Curved mobile AVIF is 38,042 bytes; the original WebP remains available for fallback and social previews.

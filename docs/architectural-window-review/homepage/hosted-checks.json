@@ -1,0 +1,110 @@
+{
+  "base": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app",
+  "commit": "3a76ce3025d503fc8d4d16dcb3547c84df2bef8e",
+  "checkedAt": "2026-11-29T11:30:00.305Z",
+  "rows": [
+    {
+      "route": "window-types",
+      "title": "Architectural Window Library | Shaped, Tall, Wide & Curved | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/window-types",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/curved-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "curved-window-curtains",
+      "title": "Curved Window Curtains | Tracks, Fabric & Motorisation | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/curved-window-curtains",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/curved-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "panoramic-window-curtains",
+      "title": "Panoramic Window Curtains | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/panoramic-window-curtains",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/panoramic-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "corner-window-curtains",
+      "title": "Corner Window Curtains | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/corner-window-curtains",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/corner-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "wraparound-window-curtains",
+      "title": "Wraparound Window Curtains | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/wraparound-window-curtains",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/wraparound-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "glass-facade-curtains",
+      "title": "Glass Façade Curtains | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/glass-facade-curtains",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/glass-facade-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "triple-height-window-curtains",
+      "title": "Triple-Height Window Curtains | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/triple-height-window-curtains",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/triple-height-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "arched-window-curtains",
+      "title": "Arched Window Curtains | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/arched-window-curtains",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/arched-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "atrium-window-curtains",
+      "title": "Atrium Window Curtains | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/atrium-window-curtains",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/atrium-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "stairwell-window-curtains",
+      "title": "Stairwell Window Curtains | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/stairwell-window-curtains",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/stairwell-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "heritage-gothic-window-curtains",
+      "title": "Heritage & Gothic Window Curtains | Apex Curtains",
+      "canonical": "https://www.apexcurtains.com/heritage-gothic-window-curtains",
+      "hero": "https://apexcurtains-43nc-hyilpv5wd-hamzas-projects-4ef62f35.vercel.app/architectural-windows/heritage-gothic-768.avif",
+      "loaded": true,
+      "overflow": false,
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "sitemap": "All eleven routes found",
+  "consultation": "Hero CTA opens the planner with editable Curved selection",
+  "regression": "Homepage, gallery and original guided quotation render"
+}
