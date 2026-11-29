@@ -81,5 +81,17 @@
       "cls": 0,
       "tbt": 342.9999999999998
     }
-  ]
+  ],
+  "finalFramingCheck": {
+    "name": "final-home-framing",
+    "commit": "5f9f67ea41e33023f4a93096fee44af5cf9ee6b1",
+    "url": "https://apexcurtains-43nc-dnl6dvz06-hamzas-projects-4ef62f35.vercel.app/",
+    "lighthouse": "13.6.0",
+    "method": "simulate",
+    "performance": 86,
+    "accessibility": 100,
+    "lcp": 3276.3900000000003,
+    "cls": 0,
+    "tbt": 315.6460000000002
+  }
 }

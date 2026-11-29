@@ -52,6 +52,8 @@ Three fresh-browser mobile runs alternated between the preceding collection prev
 
 The median difference is **+58ms (approximately 1.8%)**. This small sample does not establish a statistically reliable regression or improvement. Every run recorded CLS 0 and accessibility 100. The separate hosted Curved check measured **3.261s**, performance 85, accessibility 100 and CLS 0. The sub-2.5s acceptance requirement remains open.
 
+A final hosted homepage check after the landscape-framing refinement (`5f9f67ea`) measured **3.276s LCP**, performance **86**, accessibility **100** and **CLS 0**. It is recorded separately from the paired comparison rather than replacing a slower earlier result.
+
 ## Remaining performance work
 
 Prioritise initial style/layout and font-driven reflow under applied throttling, followed by attribution of the shared application startup and hydration costs. Isolate above-fold layout from deep guide content in controlled experiments, and retain a change only if repeat measurements improve LCP while preserving diagrams, navigation, enquiry functionality, accessibility and stable layout. The heading-balance control did not establish that improvement. Earlier off-screen containment experiments also failed to establish a useful improvement and were removed.

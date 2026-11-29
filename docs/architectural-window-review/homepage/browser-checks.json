@@ -306,5 +306,32 @@
       "href": "/architectural-curtain-project-planner",
       "status": 200
     }
-  ]
+  ],
+  "intermediateBreakpoint": [
+    {
+      "width": 1024,
+      "family": "Shaped",
+      "overflow": false,
+      "axe": []
+    },
+    {
+      "width": 1024,
+      "family": "Tall",
+      "overflow": false,
+      "axe": []
+    },
+    {
+      "width": 1024,
+      "family": "Wide",
+      "overflow": false,
+      "axe": []
+    },
+    {
+      "width": 1024,
+      "family": "Curved",
+      "overflow": false,
+      "axe": []
+    }
+  ],
+  "print": "All four scenes visible"
 }
