@@ -306,7 +306,8 @@ test(
         "dialogs must not block without JavaScript",
       );
     }
-    assert.match(body, /<noscript>[\s\S]*?home-library-panel/);
+    assert.match(main, /home-library-grid/);
+    assert.equal((main.match(/class="home-library-group /g) || []).length, 6);
     for (const route of [
       "/apex-curtains",
       "/gable-end-curtains",

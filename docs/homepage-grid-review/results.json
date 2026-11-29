@@ -1,0 +1,240 @@
+{
+  "base": "http://localhost:3024",
+  "date": "2026-11-29T15:58:44.714Z",
+  "rows": [
+    {
+      "width": 320,
+      "columns": 2,
+      "guides": 38,
+      "images": [
+        {
+          "src": "http://localhost:3024/_next/image?url=%2Fprojects%2Fpinch-pleat-curtains-oxford-oxford.jpeg&w=256&q=75",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/triple-height-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/panoramic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/curved-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/heritage-gothic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/industrial-conversion-768.avif",
+          "loaded": true
+        }
+      ],
+      "violations": []
+    },
+    {
+      "width": 390,
+      "columns": 2,
+      "guides": 38,
+      "images": [
+        {
+          "src": "http://localhost:3024/_next/image?url=%2Fprojects%2Fpinch-pleat-curtains-oxford-oxford.jpeg&w=256&q=75",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/triple-height-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/panoramic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/curved-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/heritage-gothic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/industrial-conversion-768.avif",
+          "loaded": true
+        }
+      ],
+      "violations": []
+    },
+    {
+      "width": 450,
+      "columns": 2,
+      "guides": 38,
+      "images": [
+        {
+          "src": "http://localhost:3024/_next/image?url=%2Fprojects%2Fpinch-pleat-curtains-oxford-oxford.jpeg&w=256&q=75",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/triple-height-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/panoramic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/curved-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/heritage-gothic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/industrial-conversion-768.avif",
+          "loaded": true
+        }
+      ],
+      "violations": []
+    },
+    {
+      "width": 768,
+      "columns": 2,
+      "guides": 38,
+      "images": [
+        {
+          "src": "http://localhost:3024/_next/image?url=%2Fprojects%2Fpinch-pleat-curtains-oxford-oxford.jpeg&w=384&q=75",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/triple-height-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/panoramic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/curved-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/heritage-gothic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/industrial-conversion-768.avif",
+          "loaded": true
+        }
+      ],
+      "violations": []
+    },
+    {
+      "width": 1024,
+      "columns": 2,
+      "guides": 38,
+      "images": [
+        {
+          "src": "http://localhost:3024/_next/image?url=%2Fprojects%2Fpinch-pleat-curtains-oxford-oxford.jpeg&w=640&q=75",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/triple-height-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/panoramic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/curved-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/heritage-gothic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/industrial-conversion-768.avif",
+          "loaded": true
+        }
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "columns": 3,
+      "guides": 38,
+      "images": [
+        {
+          "src": "http://localhost:3024/_next/image?url=%2Fprojects%2Fpinch-pleat-curtains-oxford-oxford.jpeg&w=640&q=75",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/triple-height-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/panoramic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/curved-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/heritage-gothic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/industrial-conversion-768.avif",
+          "loaded": true
+        }
+      ],
+      "violations": []
+    },
+    {
+      "width": 1920,
+      "columns": 3,
+      "guides": 38,
+      "images": [
+        {
+          "src": "http://localhost:3024/_next/image?url=%2Fprojects%2Fpinch-pleat-curtains-oxford-oxford.jpeg&w=640&q=75",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/triple-height-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/panoramic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/curved-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/heritage-gothic-768.avif",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3024/architectural-windows/industrial-conversion-768.avif",
+          "loaded": true
+        }
+      ],
+      "violations": []
+    }
+  ],
+  "groups": [
+    "Shaped",
+    "Tall",
+    "Wide",
+    "Curved",
+    "Heritage",
+    "Spaces"
+  ],
+  "noJavascriptLinks": 38,
+  "allWritesBlocked": true
+}

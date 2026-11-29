@@ -434,6 +434,7 @@
 
 .aw-directory {
   padding-bottom: 5rem;
+  scroll-margin-top: 110px;
 }
 .aw-directory .aw-section-heading {
   padding-top: 3rem;

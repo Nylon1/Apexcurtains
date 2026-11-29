@@ -9,8 +9,8 @@ import {
 } from "@/lib/architectural-windows/catalogue";
 import WindowGeometry from "./DirectoryGeometry";
 
-export default function WindowDirectory() {
-  const [filter, setFilter] = useState<WindowFamily | "All">("All");
+export default function WindowDirectory({ initialFamily = "All" }: { initialFamily?: WindowFamily | "All" }) {
+  const [filter, setFilter] = useState<WindowFamily | "All">(initialFamily);
   const [query, setQuery] = useState("");
   const normalise = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const terms = normalise(query).trim().split(/\s+/).filter(Boolean);
