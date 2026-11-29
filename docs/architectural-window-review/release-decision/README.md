@@ -2,6 +2,8 @@
 
 29 November 2026. Performance optimisation is frozen. Production is unchanged.
 
+**Latest update — quiz removed:** at the user's request, the fabric-personality quiz, its homepage disclosure, lazy-loading wrapper and dedicated contrast styles have been removed. The previous quiz screenshots and measurements below are retained as historical evidence. Build/TypeScript and focused ESLint pass; [removal checks](quiz-removal.json) confirm the quiz is absent and the remaining design resources, architectural category tabs, consultation links and resource accessibility work at 390px and 1440px. No performance improvement is claimed from this removal; earlier timing evidence identifies the application version measured. Physical-device validation and publication approval remain outstanding, and the performance gate is unchanged.
+
 Application candidate: `79a0a028d246939a795efd34cc95eeb167de29f7`. Production baseline: `9e226c24e0a093b61aa8abd6d9b89d82b496d048`.
 
 [Preview](https://apexcurtains-43nc-74zk9u0vo-hamzas-projects-4ef62f35.vercel.app/?_vercel_share=lB2oCRoS5ycVcusyYIYJiXB7zTB9lIxz) · [PR #58](https://github.com/Nylon1/Apexcurtains/pull/58) · [Earlier regression and performance report](../performance-sprint/README.md)

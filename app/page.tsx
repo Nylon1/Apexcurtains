@@ -5,7 +5,6 @@ import { ArrowRight, Camera, DraftingCompass, Layers, SwatchBook } from "lucide-
 import Hero from "@/components/homepage/Hero";
 import HomeWindowDiscovery from "@/components/homepage/HomeWindowDiscovery";
 import HomeRoomVisualiser from "@/components/homepage/HomeRoomVisualiser";
-import LazyFabricQuiz from "@/components/performance/LazyFabricQuiz";
 import { studioPhotos } from "@/lib/studio-photography";
 import CurtainMotion from "@/components/architecture/CurtainMotion";
 import "@/components/architecture/architecture.css";
@@ -244,10 +243,6 @@ export default function HomePage() {
                 </div>
               ))}
             </nav>
-            <details className="studio-disclosure">
-              <summary>Find your fabric style</summary>
-              <LazyFabricQuiz />
-            </details>
           </div>
         </details>
       </section>
