@@ -1,4 +1,9 @@
-@import "tailwindcss";
+@import "tailwindcss" source(none);
+/* Only application sources define utilities. Audit reports and local tooling
+   must not change the production stylesheet between otherwise identical builds. */
+@source ".";
+@source "../components";
+@source "../lib";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 

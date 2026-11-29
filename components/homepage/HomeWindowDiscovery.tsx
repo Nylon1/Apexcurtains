@@ -62,6 +62,7 @@ export default function HomeWindowDiscovery() {
                     width={family.width}
                     height={family.height}
                     loading="lazy"
+                    fetchPriority="low"
                     unoptimized={!!family.concept}
                     sizes={family.concept ? "90vw" : "(max-width: 800px) 90vw, 56vw"}
                   />

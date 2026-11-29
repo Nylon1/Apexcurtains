@@ -2,8 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Libre_Caslon_Display } from "next/font/google";
 import "./globals.css";
 import "./editorial.css";
-import "./collections.css";
-import "./colour-studio.css";
 import "./site-navigation.css";
 import "./web-app.css";
 import "./studio.css";

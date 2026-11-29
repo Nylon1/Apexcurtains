@@ -1,5 +1,7 @@
 "use client";
 
+import "@/app/room-visualiser/visualiser.css";
+
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Check, Expand, X } from "lucide-react";
