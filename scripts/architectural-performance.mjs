@@ -4,6 +4,8 @@ import { execFileSync } from "node:child_process";
 
 const output = process.env.PERFORMANCE_OUTPUT;
 const cli = process.env.LIGHTHOUSE_CLI;
+const method = process.env.THROTTLING_METHOD || "simulate";
+if (!["simulate", "devtools"].includes(method)) throw new Error("Unsupported throttling method.");
 if (!output || !cli) throw new Error("Set PERFORMANCE_OUTPUT and LIGHTHOUSE_CLI.");
 fs.mkdirSync(output, { recursive: true });
 const rows = [];
@@ -18,12 +20,14 @@ for (let repetition = 1; repetition <= 3; repetition++) {
       execFileSync(process.execPath, [cli, `http://localhost:${port}${route}`,
         "--only-categories=performance,accessibility,seo", "--save-assets",
         "--output=json", `--output-path=${file}`,
+        `--throttling-method=${method}`,
         "--chrome-flags=--headless --no-sandbox", "--quiet"], { stdio: "inherit" });
       const report = JSON.parse(fs.readFileSync(file, "utf8"));
       if (report.runtimeError) throw new Error(JSON.stringify(report.runtimeError));
       const audit = report.audits;
       rows.push({ name, version, page, repetition,
         lighthouse: report.lighthouseVersion, userAgent: report.environment.hostUserAgent,
+        method,
         settings: report.configSettings.throttling,
         lcp: audit["largest-contentful-paint"].numericValue,
         fcp: audit["first-contentful-paint"].numericValue,
@@ -39,7 +43,7 @@ for (let repetition = 1; repetition <= 3; repetition++) {
       fs.writeFileSync(path.join(output, "measurements.json"), JSON.stringify({
         date: new Date().toISOString(), platform: process.platform,
         baseline: process.env.BASELINE_SHA, candidate: process.env.CANDIDATE_SHA,
-        methodology: "Lighthouse 13.6.0 default simulated mobile; same Linux runner and Chrome; alternating versions; fresh profile and cold resource cache; no concurrent work.",
+        methodology: `Lighthouse 13.6.0 mobile with ${method} throttling; same Linux runner and Chrome; alternating versions; fresh profile and cold resource cache; no concurrent work.`,
         rows,
       }, null, 2));
       console.log(`${name}: LCP ${Math.round(rows.at(-1).lcp)}ms`);
@@ -52,7 +56,7 @@ const summary = Object.keys(routes).map(page => ({ page,
   candidate: median(rows.filter(r => r.page === page && r.version === "candidate").map(r => r.lcp)),
 }));
 fs.writeFileSync(path.join(output, "summary.json"), JSON.stringify(summary, null, 2));
-const markdown = "## Architectural mobile LCP\n\n| Page | Approved baseline median | Candidate median | Target |\n|---|---:|---:|---:|\n"
+const markdown = `## Architectural mobile LCP (${method})\n\n| Page | Approved baseline median | Candidate median | Target |\n|---|---:|---:|---:|\n`
   + summary.map(r => `| ${r.page} | ${Math.round(r.baseline)}ms | ${Math.round(r.candidate)}ms | <2500ms |`).join("\n")
   + "\n\nLab measurements, not field Core Web Vitals. Full reports and traces are in the artifact.\n";
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, markdown);

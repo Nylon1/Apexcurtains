@@ -60,6 +60,17 @@ jobs:
             done
             curl --fail --silent "http://localhost:$port/" > /dev/null
           done
+      - name: Applied-throttling diagnostic comparison
+        # Supplement the original simulated gate; never replace it with a better score.
+        continue-on-error: true
+        working-directory: candidate
+        env:
+          LIGHTHOUSE_CLI: ${{ runner.temp }}/lighthouse/node_modules/lighthouse/cli/index.js
+          PERFORMANCE_OUTPUT: ${{ runner.temp }}/architecture-performance/applied
+          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha }}
+          CHROME_PATH: /usr/bin/google-chrome
+          THROTTLING_METHOD: devtools
+        run: node scripts/architectural-performance.mjs
       - name: Repeated cold-cache mobile comparison
         working-directory: candidate
         env:
