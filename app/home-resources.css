@@ -1,5 +1,13 @@
 /* Retained styling for the design-resources disclosure and its fabric quiz.
    The current homepage does not load the former homepage layout. */
+/* The quiz retains its dark surfaces. Use opaque light text so inherited
+   public-page colours and low-opacity utilities cannot reduce contrast. */
+.fabric-personality-quiz [class~="text-white"] {
+  color: #fffaf1;
+}
+.fabric-personality-quiz [class*="text-white/"] {
+  color: #e1e7df;
+}
 .home-experience {
   padding-top: 100px;
 }
