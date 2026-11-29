@@ -212,7 +212,7 @@ export default function ArchitecturalPage({ page }: { page: PageContent }) {
           <FinishedArrangement
             kind={page.geometry}
             notes={page.movement}
-            single={!["atrium", "wraparound"].includes(page.id)}
+            single={!["atrium", "wraparound", "split-level"].includes(page.id)}
           />
         </div>
       </section>

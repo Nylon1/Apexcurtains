@@ -1,5 +1,7 @@
 import { useId } from "react";
 import type { WindowGeometry as Geometry } from "@/lib/architectural-windows/catalogue";
+import { isPhaseTwoGeometry } from "@/lib/architectural-windows/phase-two-geometry";
+import PhaseTwoGeometry from "./PhaseTwoGeometry";
 
 // Original architectural studies, never product CAD or project setting-out.
 export default function WindowGeometry({
@@ -10,7 +12,8 @@ export default function WindowGeometry({
   position?: "open" | "closed" | "single";
 }) {
   const id = useId().replace(/:/g, "");
-  const shapes: Record<Geometry, string> = {
+  if (isPhaseTwoGeometry(kind)) return <PhaseTwoGeometry kind={kind} position={position} />;
+  const shapes: Record<string, string> = {
     apex: "M45 150V72L150 15L255 72V150Z",
     triangle: "M45 150L255 20V150Z",
     slope: "M40 150V70L260 25V150Z",

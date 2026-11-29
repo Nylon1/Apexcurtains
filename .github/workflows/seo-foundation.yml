@@ -73,7 +73,7 @@ jobs:
         run: npm run test:architecture
 
       - name: Architectural window routes, enquiry context and source provenance
-        run: npm run test:architectural-windows
+        run: npm run test:architectural-windows && npx tsx --test scripts/architectural-phase-two.test.ts
 
       - name: Production build
         run: npm run build

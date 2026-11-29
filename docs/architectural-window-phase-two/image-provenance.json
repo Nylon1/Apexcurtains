@@ -1,0 +1,251 @@
+{
+  "generatedWith": "OpenAI image generation tool",
+  "label": "AI-generated architectural concepts, not Apex installations",
+  "images": [
+    {
+      "id": "trapezoidal",
+      "prompt": "Trapezoidal glazing with level track above highest corner; vertically hanging ivory curtains. Original built-in generation; full prompt retained in conversation.",
+      "sourceFile": "exec-c68a796e-8e0a-4dfe-8362-7a7f1d20a4c5.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/trapezoidal-concept.webp",
+        "/architectural-windows/trapezoidal-768.avif",
+        "/architectural-windows/trapezoidal-1280.avif",
+        "/architectural-windows/trapezoidal-concept.avif"
+      ]
+    },
+    {
+      "id": "circular",
+      "prompt": "Use case: photorealistic-natural. One premium editorial architectural interior CONCEPT for a specialist curtain guide, landscape 3:2. A single large fully circular porthole window in a warm contemporary bedroom, no rectangular glazing. A straight horizontal curtain track entirely above the circle carries open ivory curtains parked beyond its sides, hanging vertically to the floor. Show enough wall above and beside the entire circle. Pale oak, sage textiles, morning light. No text, logos, watermark, people, blinds or shutters. Realistic buildable architecture and fabric drape; quiet British architectural interiors palette of ivory, timber, stone and pine accents. The image is an illustration, not a completed Apex installation.",
+      "sourceFile": "exec-72f05831-674e-4362-aa87-9158928c767d.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/circular-concept.webp",
+        "/architectural-windows/circular-768.avif",
+        "/architectural-windows/circular-1280.avif",
+        "/architectural-windows/circular-concept.avif"
+      ]
+    },
+    {
+      "id": "half-moon",
+      "prompt": "Use case: photorealistic-natural. One premium editorial architectural interior CONCEPT for a specialist curtain guide, landscape 3:2. An unmistakable wide semicircular HALF-MOON window with a flat horizontal base and curved top, positioned high over a low bedroom window seat. A straight level track above its crown supports open light oatmeal curtains hanging down outside the circle's edges. The glass is a semicircle, not a full arched rectangular window. Calm ivory plaster, dusk garden, modest furnishings. No text, logos, watermark, people, blinds or shutters. Realistic buildable architecture and fabric drape; quiet British architectural interiors palette of ivory, timber, stone and pine accents. The image is an illustration, not a completed Apex installation.",
+      "sourceFile": "exec-4c46803e-9335-411a-bb15-1eabcac11d6a.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/half-moon-concept.webp",
+        "/architectural-windows/half-moon-768.avif",
+        "/architectural-windows/half-moon-1280.avif",
+        "/architectural-windows/half-moon-concept.avif"
+      ]
+    },
+    {
+      "id": "polygonal",
+      "prompt": "Use case: photorealistic-natural. One premium editorial architectural interior CONCEPT for a specialist curtain guide, landscape 3:2. A pentagonal feature window, five clear straight sides with clipped angled upper corners and horizontal top, in a vaulted contemporary sitting room. A level straight track above its top has two open vertical linen curtains outside both jambs, showing all five corners. Pale stone, tobacco armchair, soft natural daylight. No curtain traveling along the angled sides. No text, logos, watermark, people, blinds or shutters. Realistic buildable architecture and fabric drape; quiet British architectural interiors palette of ivory, timber, stone and pine accents. The image is an illustration, not a completed Apex installation.",
+      "sourceFile": "exec-ec065d86-df17-4779-8af2-0e70d5f754b2.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/polygonal-concept.webp",
+        "/architectural-windows/polygonal-768.avif",
+        "/architectural-windows/polygonal-1280.avif",
+        "/architectural-windows/polygonal-concept.avif"
+      ]
+    },
+    {
+      "id": "sawtooth",
+      "prompt": "Use case: photorealistic-natural. One premium editorial architectural interior CONCEPT for a specialist curtain guide, landscape 3:2. A converted industrial artist's living/work space beneath a series of clearly visible sawtooth roof bays: alternating short near-vertical northlight roof glazing and longer opaque roof slopes. Show separate tall rectangular facade windows at eye level with straight level tracks and open oatmeal curtains; the inaccessible tooth-shaped roof glass remains uncovered. Exposed roof structure, restrained furniture, honest brick and ivory paint. Make the repeating roof geometry obvious, no invented curtain tracks running over the roof. No text, logos, watermark, people, blinds or shutters. Realistic buildable architecture and fabric drape; quiet British architectural interiors palette of ivory, timber, stone and pine accents. The image is an illustration, not a completed Apex installation.",
+      "sourceFile": "exec-548d9f15-df6e-4c9f-8cf8-f1b8aadaf59c.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/sawtooth-concept.webp",
+        "/architectural-windows/sawtooth-768.avif",
+        "/architectural-windows/sawtooth-1280.avif",
+        "/architectural-windows/sawtooth-concept.avif"
+      ]
+    },
+    {
+      "id": "mezzanine",
+      "prompt": "Use case: photorealistic-natural. Original architectural curtain interior concept, 3:2 landscape editorial photography. A double-height living room with a visible upper mezzanine gallery overlooking one tall rectangular glazed wall. A level track above the glazing has full-height open oatmeal curtains and independent pale voile; the gallery balustrade is clearly separate from the curtain, with safe access space. View from ground-floor seating across the void, timber gallery edge. No people, logos, text, watermark, shutters or blinds. Realistic curtain gravity and support; warm ivory, muted pine, timber and stone palette. This is a labelled design concept, not real Apex work.",
+      "sourceFile": "exec-6db530bd-3c2b-4222-ad2f-e0fd40e7c7bc.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/mezzanine-concept.webp",
+        "/architectural-windows/mezzanine-768.avif",
+        "/architectural-windows/mezzanine-1280.avif",
+        "/architectural-windows/mezzanine-concept.avif"
+      ]
+    },
+    {
+      "id": "clerestory",
+      "prompt": "Use case: photorealistic-natural. Original architectural curtain interior concept, 3:2 landscape editorial photography. A quiet single-storey contemporary library with a continuous HIGH HORIZONTAL band of clerestory windows just below a flat ceiling, solid wall and bookshelves below. Short open linen curtains on a LEVEL track directly above the high window band, their hems only just below its sill, not floor-length. Make the high thin band unmistakable, balanced room daylight. No people, logos, text, watermark, shutters or blinds. Realistic curtain gravity and support; warm ivory, muted pine, timber and stone palette. This is a labelled design concept, not real Apex work.",
+      "sourceFile": "exec-9406c459-bfdc-480b-b06a-9eb4faf4e7dd.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/clerestory-concept.webp",
+        "/architectural-windows/clerestory-768.avif",
+        "/architectural-windows/clerestory-1280.avif",
+        "/architectural-windows/clerestory-concept.avif"
+      ]
+    },
+    {
+      "id": "industrial-conversion",
+      "prompt": "Use case: photorealistic-natural. Original architectural curtain interior concept, 3:2 landscape editorial photography. A refined industrial warehouse conversion with three very tall steel-mullioned rectangular windows in honest brick piers, exposed steel ceiling beams, open warm grey full-length curtains on visibly LEVEL independent wall tracks. Restrained pine-green sofa, timber coffee table, no clutter, early morning light. Preserve the long repetitive original window rhythm. No people, logos, text, watermark, shutters or blinds. Realistic curtain gravity and support; warm ivory, muted pine, timber and stone palette. This is a labelled design concept, not real Apex work.",
+      "sourceFile": "exec-314e3cc2-fed1-4c7e-8433-3f4cc7dbb266.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/industrial-conversion-concept.webp",
+        "/architectural-windows/industrial-conversion-768.avif",
+        "/architectural-windows/industrial-conversion-1280.avif",
+        "/architectural-windows/industrial-conversion-concept.avif"
+      ]
+    },
+    {
+      "id": "penthouse",
+      "prompt": "Use case: photorealistic-natural. Original architectural curtain interior concept, 3:2 landscape editorial photography. A sophisticated top-floor penthouse living room with a broad glazed wall and adjoining terrace sliding door, long city-skyline outlook, warm stone floor. Ivory curtains are stacked at solid side walls on a LEVEL ceiling track, clear of the terrace threshold and door path. Low furnishings leave the horizon visible, realistic UK city distance, understated daylight. No people, logos, text, watermark, shutters or blinds. Realistic curtain gravity and support; warm ivory, muted pine, timber and stone palette. This is a labelled design concept, not real Apex work.",
+      "sourceFile": "exec-00e52806-a448-4bbf-89b3-03302d47b3a7.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/penthouse-concept.webp",
+        "/architectural-windows/penthouse-768.avif",
+        "/architectural-windows/penthouse-1280.avif",
+        "/architectural-windows/penthouse-concept.avif"
+      ]
+    },
+    {
+      "id": "split-level",
+      "prompt": "Use case: photorealistic-natural. Original architectural curtain interior concept, 3:2 landscape editorial photography. A thoughtfully designed split-level sitting room, with a broad rectangular glazed elevation behind two floor levels connected by three visible steps. A single level ceiling line has separate curtain sections: shorter curtains over the upper floor and longer curtains over the lower floor, hems stop at their respective floor levels. Clear masonry change of level, no fabric dragging across stairs. Warm ivory and oak, gentle natural light. No people, logos, text, watermark, shutters or blinds. Realistic curtain gravity and support; warm ivory, muted pine, timber and stone palette. This is a labelled design concept, not real Apex work.",
+      "sourceFile": "exec-adbd2044-3e43-4437-bd29-b4220b6203ee.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/split-level-concept.webp",
+        "/architectural-windows/split-level-768.avif",
+        "/architectural-windows/split-level-1280.avif",
+        "/architectural-windows/split-level-concept.avif"
+      ]
+    },
+    {
+      "id": "courtyard",
+      "prompt": "Use case: photorealistic-natural. One original premium architectural curtain interior CONCEPT, landscape 3:2, editorial photography. An inward-facing contemporary courtyard house. From a warm ivory living room, see two glazed elevations around a planted open-air courtyard and another occupied room facing across it. Independent open linen curtains and voile on LEVEL interior tracks at the room side, not outdoors, doors kept clear. Calm planting, low seating, architectural privacy sightlines obvious. No text, logos, people, watermarks, blinds or shutters. Realistic buildable architecture and gravity, warm ivory/pine/timber/stone palette. Not a real Apex installation.",
+      "sourceFile": "exec-a1d122c9-e319-4a36-9fdf-bb7a8db58061.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/courtyard-concept.webp",
+        "/architectural-windows/courtyard-768.avif",
+        "/architectural-windows/courtyard-1280.avif",
+        "/architectural-windows/courtyard-concept.avif"
+      ]
+    },
+    {
+      "id": "orangery",
+      "prompt": "Use case: photorealistic-natural. One original premium architectural curtain interior CONCEPT, landscape 3:2, editorial photography. A beautiful restrained English orangery with a clearly visible raised glazed ROOF LANTERN above a solid plaster cornice, and separate vertical multi-pane garden windows below. Open linen curtains hang vertically from LEVEL perimeter tracks BELOW the cornice. The roof lantern stays completely uncovered. Pale limestone floor, timber table, soft garden light. No text, logos, people, watermarks, blinds or shutters. Realistic buildable architecture and gravity, warm ivory/pine/timber/stone palette. Not a real Apex installation.",
+      "sourceFile": "exec-bc68250d-c257-4449-a519-fa69632ff587.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/orangery-concept.webp",
+        "/architectural-windows/orangery-768.avif",
+        "/architectural-windows/orangery-1280.avif",
+        "/architectural-windows/orangery-concept.avif"
+      ]
+    },
+    {
+      "id": "glass-box-extension",
+      "prompt": "Use case: photorealistic-natural. One original premium architectural curtain interior CONCEPT, landscape 3:2, editorial photography. A minimal contemporary glass-box house extension seen obliquely from indoors: glass walls meet at a frameless-looking corner below a transparent roof edge. A deliberate solid structural header set back into the existing house supports a LEVEL straight curtain track with open ivory curtains. No track attached directly to glass, the glass roof remains uncovered. Oak floor, quiet stone wall, garden. No text, logos, people, watermarks, blinds or shutters. Realistic buildable architecture and gravity, warm ivory/pine/timber/stone palette. Not a real Apex installation.",
+      "sourceFile": "exec-ade7c069-77ea-49a8-8358-d6269a353f63.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/glass-box-extension-concept.webp",
+        "/architectural-windows/glass-box-extension-768.avif",
+        "/architectural-windows/glass-box-extension-1280.avif",
+        "/architectural-windows/glass-box-extension-concept.avif"
+      ]
+    },
+    {
+      "id": "retractable-glass-wall",
+      "prompt": "Use case: photorealistic-natural. One original premium architectural curtain interior CONCEPT, landscape 3:2, editorial photography. A contemporary garden room with an extra-wide folding glass wall visibly retracted, its folded glass leaves parked together at the RIGHT jamb. A separate LEVEL interior curtain track sits inside the glazing line with the open linen curtain stack parked at the LEFT solid wall, clearly separate from the folded glass stack and threshold. Show realistic folded leaves, usable passage and garden. No text, logos, people, watermarks, blinds or shutters. Realistic buildable architecture and gravity, warm ivory/pine/timber/stone palette. Not a real Apex installation.",
+      "sourceFile": "exec-f5a44e59-4c40-4864-8d04-3ec32abb3f3e.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/retractable-glass-wall-concept.webp",
+        "/architectural-windows/retractable-glass-wall-768.avif",
+        "/architectural-windows/retractable-glass-wall-1280.avif",
+        "/architectural-windows/retractable-glass-wall-concept.avif"
+      ]
+    },
+    {
+      "id": "pivot-door",
+      "prompt": "Use case: photorealistic-natural. One original premium architectural curtain interior CONCEPT, landscape 3:2, editorial photography. A monumental oversized glazed pivot door in a contemporary stone and ivory entrance/living space, one large leaf partially open around a visibly INSET vertical pivot so a short tail of the leaf swings into the room. A separate LEVEL curtain track set safely farther inside carries ivory curtains parked at a side wall outside the full leaf sweep. Clear door geometry, no curtain touching the leaf, calm daylight. No text, logos, people, watermarks, blinds or shutters. Realistic buildable architecture and gravity, warm ivory/pine/timber/stone palette. Not a real Apex installation.",
+      "sourceFile": "exec-93727d96-4d20-4623-8b60-2a11fc8c14d0.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/pivot-door-concept.webp",
+        "/architectural-windows/pivot-door-768.avif",
+        "/architectural-windows/pivot-door-1280.avif",
+        "/architectural-windows/pivot-door-concept.avif"
+      ]
+    },
+    {
+      "id": "bow",
+      "prompt": "Use case: photorealistic-natural. Original premium architectural curtain concept, landscape 3:2 editorial interior photography. A handsome English sitting room with a clearly projecting BOW window made of five shallow angled tall panes forming a gentle curve in PLAN, NOT an arch in elevation. All pane heads are horizontal. A smooth level ceiling curtain route follows the bow in plan with ivory linen stacks parked at its two outer ends and glass clearly exposed. Warm oak, understated seating, soft garden daylight. No text, logos, watermarks, people, blinds or shutters. Realistic support, curtain gravity and buildable architecture. This is an illustrative architectural concept, not completed Apex work.",
+      "sourceFile": "exec-e0b760d5-40b6-49c5-b1c2-cf48b92d5dcc.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/bow-concept.webp",
+        "/architectural-windows/bow-768.avif",
+        "/architectural-windows/bow-1280.avif",
+        "/architectural-windows/bow-concept.avif"
+      ]
+    },
+    {
+      "id": "oversized-bay",
+      "prompt": "Use case: photorealistic-natural. Original premium architectural curtain concept, landscape 3:2 editorial interior photography. An unusually large projecting three-sided CANTED BAY window in a gracious sitting room: one broad central rectangular pane with two plainly angled rectangular returns, horizontal heads. Clearly visible deep bay floor area and a low window seat. Level tracks follow the three sides in plan, with full-height muted olive curtains open at the outer ends, leaving the seat and opening lights usable. Refined ivory walls and natural light. No text, logos, watermarks, people, blinds or shutters. Realistic support, curtain gravity and buildable architecture. This is an illustrative architectural concept, not completed Apex work.",
+      "sourceFile": "exec-e30900fa-489e-41dc-92ba-186bd805587e.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/oversized-bay-concept.webp",
+        "/architectural-windows/oversized-bay-768.avif",
+        "/architectural-windows/oversized-bay-1280.avif",
+        "/architectural-windows/oversized-bay-concept.avif"
+      ]
+    },
+    {
+      "id": "palladian",
+      "prompt": "Use case: photorealistic-natural. Original premium architectural curtain concept, landscape 3:2 editorial interior photography. A symmetrical Palladian or Venetian feature window in an elegant British interior: ONE tall CENTRAL ROUND-ARCHED opening flanked by TWO shorter RECTANGULAR sidelights, all three distinct. A single straight LEVEL curtain track ABOVE the central crown carries two open ivory curtains at the far outer sides. The entire arched centre and lower sidelights are visible. No pointed Gothic arches, no three identical arches. Warm plaster, aged oak, quiet furnishings. No text, logos, watermarks, people, blinds or shutters. Realistic support, curtain gravity and buildable architecture. This is an illustrative architectural concept, not completed Apex work.",
+      "sourceFile": "exec-fad7ee15-8e39-44f0-9452-75e3636625fc.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/palladian-concept.webp",
+        "/architectural-windows/palladian-768.avif",
+        "/architectural-windows/palladian-1280.avif",
+        "/architectural-windows/palladian-concept.avif"
+      ]
+    },
+    {
+      "id": "georgian-sash",
+      "prompt": "Use case: photorealistic-natural. Original premium architectural curtain concept, landscape 3:2 editorial interior photography. A restrained Georgian townhouse room with exceptionally tall original-style six-over-six rectangular timber SASH windows, central meeting rails and deep paneled reveals, authentic proportions. Open oatmeal pinch-pleat curtains on separate LEVEL tracks above the heads, parked outside the sash openings. Preserve sash handles and tracks, no blinds/shutters. Plaster cornice, pine-green upholstered chair, soft London garden light. No text, logos, watermarks, people, blinds or shutters. Realistic support, curtain gravity and buildable architecture. This is an illustrative architectural concept, not completed Apex work.",
+      "sourceFile": "exec-5b28578d-bcbe-4df8-915c-9212bd67a087.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/georgian-sash-concept.webp",
+        "/architectural-windows/georgian-sash-768.avif",
+        "/architectural-windows/georgian-sash-1280.avif",
+        "/architectural-windows/georgian-sash-concept.avif"
+      ]
+    },
+    {
+      "id": "dormer",
+      "prompt": "Use case: photorealistic-natural. Original premium architectural curtain concept, landscape 3:2 editorial interior photography. An attic bedroom with one unmistakable VERTICAL rectangular DORMER window in a projecting roof alcove: sloping roof surfaces and deep sloped cheeks on both sides, a small horizontal head zone above the vertical window. Short open ivory curtains on a LEVEL straight track inside the dormer, ending just below the sill clear of a low seat. Do not make an inclined rooflight or an apex window. Warm oak and soft natural daylight. No text, logos, watermarks, people, blinds or shutters. Realistic support, curtain gravity and buildable architecture. This is an illustrative architectural concept, not completed Apex work.",
+      "sourceFile": "exec-74e1c3d9-f3e8-42c8-b106-fb8d0163ffac.png",
+      "method": "Built-in image_gen, original architectural concept; not an Apex installation",
+      "assets": [
+        "/architectural-windows/dormer-concept.webp",
+        "/architectural-windows/dormer-768.avif",
+        "/architectural-windows/dormer-1280.avif",
+        "/architectural-windows/dormer-concept.avif"
+      ]
+    }
+  ],
+  "replacement": {
+    "id": "glass-box-extension",
+    "source": "exec-a4a98674-eda4-4942-b74b-3a3f043e4b3a.png",
+    "reason": "Make glass roof and independent curtain-support portal visible."
+  }
+}

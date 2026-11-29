@@ -1,4 +1,5 @@
-export type WindowFamily = "Shaped" | "Tall" | "Wide" | "Curved";
+import { phaseTwoCatalogue } from "./phase-two-catalogue";
+export type WindowFamily = "Shaped" | "Tall" | "Wide" | "Curved" | "Heritage" | "Spaces";
 export type WindowGeometry =
   | "apex"
   | "triangle"
@@ -14,7 +15,11 @@ export type WindowGeometry =
   | "facade"
   | "curve"
   | "corner"
-  | "wrap";
+  | "wrap"
+  | "trapezoidal" | "circular" | "half-moon" | "polygonal" | "sawtooth"
+  | "mezzanine" | "clerestory" | "industrial-conversion" | "penthouse" | "split-level"
+  | "courtyard" | "orangery" | "glass-box-extension" | "retractable-glass-wall" | "pivot-door"
+  | "bow" | "oversized-bay" | "palladian" | "georgian-sash" | "dormer";
 export type WindowEntry = {
   id: string;
   title: string;
@@ -63,7 +68,7 @@ export const windowCatalogue: WindowEntry[] = [
   {
     id: "arched",
     title: "Arched",
-    family: ["Shaped"],
+    family: ["Shaped", "Heritage"],
     geometry: "arch",
     description: "Preserve the arch or cover the whole opening.",
     href: "/arched-window-curtains",
@@ -71,7 +76,7 @@ export const windowCatalogue: WindowEntry[] = [
   {
     id: "heritage-gothic",
     title: "Heritage & Gothic",
-    family: ["Shaped"],
+    family: ["Shaped", "Heritage"],
     geometry: "gothic",
     description: "Pointed arches, historic fabric and sensitive fixing.",
     href: "/heritage-gothic-window-curtains",
@@ -95,7 +100,7 @@ export const windowCatalogue: WindowEntry[] = [
   {
     id: "atrium",
     title: "Atrium",
-    family: ["Tall", "Wide"],
+    family: ["Tall", "Wide", "Spaces"],
     geometry: "atrium",
     description: "Glazed internal volumes with several users and levels.",
     href: "/atrium-window-curtains",
@@ -159,7 +164,7 @@ export const windowCatalogue: WindowEntry[] = [
   {
     id: "barn",
     title: "Barn conversion",
-    family: ["Shaped", "Tall"],
+    family: ["Shaped", "Tall", "Heritage", "Spaces"],
     geometry: "apex",
     description: "Exposed structure, vaulted ceilings and generous glazing.",
     href: "/barn-conversion-curtains",
@@ -172,9 +177,11 @@ export const windowCatalogue: WindowEntry[] = [
     description: "Wide openings, patio doors and full-height glass.",
     href: "/large-window-curtains",
   },
+  ...phaseTwoCatalogue,
 ];
 
 export const architecturalWindowLabels: Record<string, string> = {
+  ...Object.fromEntries(phaseTwoCatalogue.map(item => [item.id, item.title])),
   curved: "Curved or bay",
   panoramic: "Panoramic",
   corner: "Corner",

@@ -1,0 +1,88 @@
+name: Architectural Phase 2 performance
+
+on:
+  pull_request:
+    paths:
+      - "app/**"
+      - "components/**"
+      - "lib/**"
+      - "public/**"
+      - "next.config.ts"
+      - "package*.json"
+      - "scripts/architectural-performance.mjs"
+      - ".github/workflows/architectural-phase-two-performance.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  mobile-comparison:
+    # Phase 2 comparison against the launched Phase 1 release. Its exception does not waive this gate.
+    if: github.event.pull_request.number == 59
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ci-placeholder-key
+      SUPABASE_SERVICE_ROLE_KEY: ci-placeholder-service-role-key
+      BASELINE_SHA: 36c286d7bbe7dcbd1e36af069fe00c0da46b7275
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: candidate
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/checkout@v4
+        with:
+          path: baseline
+          ref: 36c286d7bbe7dcbd1e36af069fe00c0da46b7275
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build approved baseline
+        working-directory: baseline
+        run: npm ci && npm run build
+      - name: Build candidate
+        working-directory: candidate
+        run: npm ci && npm run build
+      - name: Prepare identical browser tooling
+        run: |
+          npm install --prefix "$RUNNER_TEMP/lighthouse" --no-package-lock --no-save lighthouse@13.6.0
+          google-chrome --version
+          node --version
+      - name: Start isolated production servers
+        run: |
+          (cd baseline && npm run start -- --port 3023) > "$RUNNER_TEMP/baseline.log" 2>&1 &
+          (cd candidate && npm run start -- --port 3024) > "$RUNNER_TEMP/candidate.log" 2>&1 &
+          for port in 3023 3024; do
+            for attempt in {1..30}; do
+              if curl --fail --silent "http://localhost:$port/curved-window-curtains" > /dev/null; then break; fi
+              sleep 1
+            done
+            curl --fail --silent "http://localhost:$port/" > /dev/null
+          done
+      - name: Applied-throttling diagnostic comparison
+        # Supplement the original simulated gate; never replace it with a better score.
+        continue-on-error: true
+        working-directory: candidate
+        env:
+          LIGHTHOUSE_CLI: ${{ runner.temp }}/lighthouse/node_modules/lighthouse/cli/index.js
+          PERFORMANCE_OUTPUT: ${{ runner.temp }}/architecture-performance/applied
+          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha }}
+          CHROME_PATH: /usr/bin/google-chrome
+          THROTTLING_METHOD: devtools
+        run: node scripts/architectural-performance.mjs
+      - name: Repeated cold-cache mobile comparison
+        working-directory: candidate
+        env:
+          LIGHTHOUSE_CLI: ${{ runner.temp }}/lighthouse/node_modules/lighthouse/cli/index.js
+          PERFORMANCE_OUTPUT: ${{ runner.temp }}/architecture-performance
+          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha }}
+          CHROME_PATH: /usr/bin/google-chrome
+        run: node scripts/architectural-performance.mjs
+      - name: Preserve measurements and full traces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: architectural-phase-two-mobile-performance
+          path: ${{ runner.temp }}/architecture-performance
+          retention-days: 30

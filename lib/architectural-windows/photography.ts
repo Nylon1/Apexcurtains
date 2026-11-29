@@ -1,7 +1,9 @@
+import { phaseTwoCatalogue } from "./phase-two-catalogue";
 export const directoryPhotography: Record<
   string,
   { src: string; alt: string; label: string; position?: string }
 > = Object.fromEntries([
+  ...phaseTwoCatalogue.map(item => [item.id, { src: `/architectural-windows/${item.id}-concept.webp`, alt: `Illustrative ${item.title.toLowerCase()} curtain concept, not an Apex installation`, label: "Illustrative concept" }]),
   ...[
     "curved",
     "panoramic",

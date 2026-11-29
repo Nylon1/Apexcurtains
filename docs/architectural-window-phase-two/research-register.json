@@ -1,0 +1,1010 @@
+{
+  "reviewed": "2026-11-29",
+  "basis": "Governed Forest sources in lib/specifier-resources.json; independently retrieved and hash-verified in source-verification.json. The conclusions below are Apex preliminary coordination interpretations, not manufacturer approval of individual shapes or construction specifications.",
+  "guides": [
+    {
+      "id": "trapezoidal",
+      "route": "/trapezoidal-window-curtains",
+      "question": "Elevation / highest point versus level curtain line",
+      "coordinationFindings": [
+        "Forest KS and CS are manual starting points for an assessed level curtain route. Their published special-shape and bending illustrations do not establish gravity control for a sloping heading. Agree whether carriers move, are retained, or belong to separate curtain sections before selecting hardware.",
+        "For a level motorised option, FMS or FMS Plus with a selected Shuttle assembly is assessed against route, curtain mass and draw. The motor system is not offered here as a curtain-climbing mechanism. Published bend figures concern the documented arrangement, not permission to rotate a horizontal plan curve into a sloping elevation.",
+        "Show the fixing line on the roof section. Plasterboard, decorative trim and window frames are not assumed load-bearing. Support, bracket arrangement and recess space require project and supplier confirmation. Electrical hardwiring is by a suitably qualified electrician; Apex coordinates setup and commissioning of the agreed curtain equipment."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "For a guide price, send an overall photograph, corner details and approximate dimensions with the floor visible. Final survey records roof pitch, reveal depth, each corner, the proposed hanging datum and hem. Finished curtain drop is measured from that datum rather than copied from the glass height.",
+        "Architects should coordinate backing, insulation zones, services and a possible level recess before the ceiling closes. If the design relies on a sloping fixed arrangement, record how the customer will open it and release tiebacks from a safely accessible position.",
+        "Tall or uneven panels can be awkward to remove even where the low corner is reachable. Plan professional removal, cleaning coordination and rehanging where needed. Keep access to end stops and any motor assembly; maintenance should not require dismantling the finished roof lining."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Must the track follow the sloping head?",
+          "answer": "No. A level track above the highest corner can carry rectangular moving curtains where the wall, ceiling and support allow. A lower level line or shaped fixed heading are different options with different coverage."
+        },
+        {
+          "question": "Can a trapezoidal curtain be motorised?",
+          "answer": "An assessed level curtain route may be motorised. A shaped window or bendable track is not evidence that a curtain can traverse uphill; any non-level arrangement requires explicit supplier assessment."
+        }
+      ]
+    },
+    {
+      "id": "circular",
+      "route": "/circular-window-curtains",
+      "question": "Elevation / circle, crown and rectangular coverage",
+      "coordinationFindings": [
+        "Forest's KS literature mentions circles and other special shapes. That is evidence for considering a manufactured shape, not a claim that ordinary carriers and a hanging curtain can travel around a vertical full circle. Such a proposal requires a supplier-approved support, retention and operating method.",
+        "A conventional level arrangement can be assessed with manual KS or CS, or FMS/FMS Plus and a selected Shuttle assembly for motorisation. Confirm curtain mass, profile, draw direction and brackets as one system. Do not transfer a plan-bending limit into a circular-elevation specification.",
+        "A circular reveal often has little usable flat fixing surface. Identify independent wall or ceiling support and clearance from glazing beads, seals and operating hardware. Motor access, supply and controls are selected individually; no universal motor enclosure or recess depth is prescribed here."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Send the whole wall, not just a close-up of the round pane. Useful information includes approximate diameter, the crown's relationship to the ceiling, both side walls and whether the sash opens. Photographs cannot confirm concealed structural support.",
+        "For new buildings, draw the proposed level curtain envelope in elevation before lighting or decorative wall finishes are fixed. Agree the finished hanging datum and hem separately from the window diameter. Consider where the fabric sits relative to radiators, beds and seats.",
+        "A high circular window should not lead to customers reaching or climbing to adjust fabric. Plan accessible operation and professional handling if removal is needed. A fixed decorative treatment must have its own practical release and maintenance arrangement."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can curtains run around a complete circle?",
+          "answer": "No general claim is made. Manufacturer references to circular track shapes do not establish how a vertical hanging curtain would travel or be retained. A level cover is a separate, conventional option to assess."
+        },
+        {
+          "question": "Can I leave a bedroom porthole exposed?",
+          "answer": "You can choose to, but light and views through it remain. Assess night-time sightlines and early daylight before relying on other curtains in the room."
+        }
+      ]
+    },
+    {
+      "id": "half-moon",
+      "route": "/half-moon-window-curtains",
+      "question": "Elevation / crown, springing line and coverage choice",
+      "coordinationFindings": [
+        "KS special-shape documentation can inform a discussion about decorative geometry. CS and the motorised FMS/FMS Plus systems are also assessed for the selected route. Published horizontal bends do not verify curtains travelling over a vertical semicircular crown.",
+        "Manual or motorised operation from a level track above the crown is a different proposal from a shaped fixed upper treatment. Select the complete curtain assembly and draw strategy before confirming any Shuttle motor, control interface or electrical provision.",
+        "Check the substrate at the proposed high and low datums. The narrow strip above a door or fanlight may not provide a suitable independent fixing. Protect glazing and decorative joinery, and leave access to end components; a recess must be coordinated around the actual system and curtain folds."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "For an initial guide price, include the full opening, its flat base, the ceiling and door if present. Approximate width and crown height help describe scale. A final survey distinguishes glazing dimensions from the selected hanging point and finished curtain drop.",
+        "Architects and interior designers should show the alternative curtain datums on the same elevation as the fanlight. Agree whether upper daylight remains when the room is in its evening or sleep setting before specifying fabric and lining.",
+        "A fanlight can be high even above an ordinary door. Provide reachable everyday operation and an assessed method of removing upper fabric. Customers should not climb to release a fixed treatment or reach a motor hidden above the crown."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can the lower curtain leave the upper glass visible?",
+          "answer": "Yes, where a suitable lower track position exists. The half-moon then remains outside the privacy and light-control envelope when the lower curtain closes."
+        },
+        {
+          "question": "Can blackout lining compensate for an exposed fanlight?",
+          "answer": "No. Lining does not control light passing through glass above the curtain. Full-opening coverage needs a different hanging line or separately assessed upper treatment."
+        },
+        {
+          "question": "Can a shaped upper fabric be motorised?",
+          "answer": "No standard capability is assumed. A level moving curtain and a fixed curved heading are different systems; shaped movement requires specific supplier confirmation."
+        }
+      ]
+    },
+    {
+      "id": "polygonal",
+      "route": "/polygonal-window-curtains",
+      "question": "Elevation / vertices and a separate operating datum",
+      "coordinationFindings": [
+        "Forest KS documentation includes special-window shapes; CS and FMS/FMS Plus have profile-specific bending provisions. None of those statements alone confirms that a vertical curtain can negotiate every polygonal vertex or stay positioned on an inclined edge.",
+        "Manual operation should have a reachable, comfortable draw on the route being specified. A level FMS/FMS Plus route with an individually selected Shuttle assembly is a possible motorised assessment; fixed shaped fabric does not become moving fabric by adding a motor to an adjacent rail.",
+        "Mark each independent support and track connection on the proposed elevation and section. The glazing frame and decorative reveal cannot be treated as structural backing without evidence. Recesses, multiple layers, motor removal and cleaning access require coordinated project dimensions."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "An overall photograph and a numbered sketch of the vertices are useful before consultation. Include nearby roof slopes, wall depth and opening hardware. Preliminary photographic proportions are not manufacture dimensions.",
+        "Architects should provide an elevation and section together, identifying the intended curtain envelope separately from the glazing outline. Agree the hanging datum, adjacent wall coverage and hem before finalising lighting, sockets or furniture at the parking sides.",
+        "Avoid a maintenance strategy that depends on customers reaching an awkward high corner. Fixed sections and unequal panels need an assessed removal sequence. Preserve access to track ends and selected drive equipment rather than burying them behind permanent finishes."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can a curtain follow every straight edge?",
+          "answer": "A shaped fixed arrangement may be considered, but continuous travel around sloping and vertical edges is not assumed. A level rectangular cover is a separate option."
+        },
+        {
+          "question": "Will separate shaped panels stop all light?",
+          "answer": "Not necessarily. Junctions, retained headings and perimeter gaps need assessment. Blackout lining only controls transmission through the material itself."
+        }
+      ]
+    },
+    {
+      "id": "sawtooth",
+      "route": "/sawtooth-window-curtains",
+      "question": "Section / roof northlight versus wall curtain",
+      "coordinationFindings": [
+        "Forest KS and CS provide manual drapery starting points for assessed vertical-hanging curtains on supported routes. FMS/FMS Plus with a selected Shuttle assembly may assist operation at high wall glazing. Their plan-bending documentation does not verify a curtain travelling over alternating pitched roof sections.",
+        "A retained beam, brick pier or industrial window frame needs investigation before it is used as a fixing interface. Identify condition, concealed services and responsibility for structural support. No generic anchor capacity or bracket interval is suitable for every conversion substrate.",
+        "A high motorised wall route needs access to its drive and electrical connection. Apex's setup and commissioning scope does not include assuming that an existing industrial electrical supply suits the selected motor. Hardwiring, electrical testing and certification sit with an appropriately qualified electrician."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Provide photographs of the roof profile and wall windows separately, plus a section if available. Mark which panes cause the privacy or light issue, where the room is occupied and which doors must remain usable. A façade-only photograph can conceal the real source of unwanted daylight.",
+        "Developers should coordinate retained structure, new services, any fire or smoke provisions and the intended curtain support before finishes are closed. Curtain arrangements must not obstruct a required escape route or access for other building systems; the responsible project team must confirm those interfaces.",
+        "Large volumes require a planned access method for survey, fitting, dressing and maintenance. Do not rely on customers climbing to the northlights or removing heavy wall curtains. Professional handling and any roof-related assessment are subject to the individual site."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can curtains travel along the teeth of the roof?",
+          "answer": "No such standard capability is claimed. Conventional drapery tracks and vertical curtains must not be assumed to traverse alternating roof pitches. Any roof treatment requires its own specialist assessment."
+        },
+        {
+          "question": "Can the original steel frame support the track?",
+          "answer": "Its suitability must be established for the actual condition, loads and proposed fixings. Appearance or original industrial use is not evidence of a fixing capacity."
+        },
+        {
+          "question": "Is motorisation useful here?",
+          "answer": "It may make a high, conventional wall-curtain route easier to use. The route, curtain mass, selected assembly, power, controls and servicing access still require coordinated approval."
+        }
+      ]
+    },
+    {
+      "id": "mezzanine",
+      "route": "/mezzanine-window-curtains",
+      "question": "Section / gallery edge and hanging plane",
+      "coordinationFindings": [
+        "A manual KS or CS proposal requires comfortable operation from a safely accessible position and the assessed curtain load. The existence of a gallery should not lead to a design that depends on leaning over its edge to move the curtain or release a tieback.",
+        "Forest FMS/FMS Plus with a selected Shuttle assembly can be assessed for floor-level operation. Confirm curtain mass, route, draw direction, controls and the actual motor variant. Separate upper and lower tracks need an explicit grouping strategy rather than an assumption that one command must move everything.",
+        "Coordinate structural backing through the ceiling and gallery-edge details. Glazing mullions and balustrades are not default curtain supports. A recessed motor still needs removal access, and its power/connection requirements must be confirmed with the supplier and qualified electrician before finishes close."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Send a ground-floor view, a safe view from the gallery and a section or approximate sketch showing the floor edge. Identify how the upper space is used and when privacy is needed. Initial information supports a guide price; final drops follow the selected hanging point and hem.",
+        "Architects and developers should coordinate track access, ceiling recesses and gallery clearances together. An upper landing is not automatically a suitable platform for working on the rail. Installation and later cleaning may require different access arrangements.",
+        "Agree professional removal, cleaning coordination and rehanging where the curtain is too tall or heavy for safe customer handling. Retain access to both layers, end stops and motor connections without requiring balustrade removal or unsafe reaching."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can the curtain hang past the gallery edge?",
+          "answer": "Only if its plane, folds and stacks remain clear. The slab, balustrade and handrail must be checked over the full height, not just at the head."
+        },
+        {
+          "question": "Can I choose an independent voile?",
+          "answer": "Potentially, with a separate assessed route and sufficient space for both folds and stacks. Check upstairs sightlines and night-time privacy as well as ground-floor daylight."
+        }
+      ]
+    },
+    {
+      "id": "clerestory",
+      "route": "/clerestory-window-curtains",
+      "question": "Elevation / high band and short coverage",
+      "coordinationFindings": [
+        "Assess a manual KS or CS route only with a comfortable, safe means of everyday operation. Customers should not climb to pull high short curtains, and long operating accessories are not selected without checking their suitability and surrounding use.",
+        "A Forest FMS/FMS Plus route with a selected Shuttle assembly can make floor-level operation practical where the installation is suitable. Curtain mass, track length, draw and controls remain specific to the order. A battery option still needs an agreed charging or servicing strategy; no variant is assumed compatible solely because the window is high.",
+        "The strip between glass and ceiling may contain lintels, ducts or only decorative lining. Coordinate real backing, brackets and motor access. The face width of a profile is not a complete recess dimension. Qualified electrical work and the selected system's connection details must be confirmed before the high zone becomes inaccessible."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Useful initial photographs include the full wall, the high band, its ends and the furnishings below. Mark any opening lights and explain which panes cause the light or privacy issue. Approximate band width and height help a guide price; they are not a final curtain drop.",
+        "For architects, show the high window, structure, recess, ventilation and proposed operating equipment in one section. Agree whether a short or floor-reaching hem is intended before built-in joinery restricts the hanging plane.",
+        "Plan access for removal, cleaning and motor servicing from the outset. Keep fragile shelving and furniture out of the required access route. High-level aftercare and professional handling are assessed for the site, not assumed to be a simple customer task."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can I operate short high curtains by hand?",
+          "answer": "Only with a safely accessible, suitable operating arrangement. Customers should not climb or reach across furnishings to pull a high leading edge."
+        },
+        {
+          "question": "Can a motor be hidden above the band?",
+          "answer": "Possibly, subject to the selected assembly, real space, supply and removal access. Concealment is not a reason to seal equipment permanently behind a ceiling."
+        }
+      ]
+    },
+    {
+      "id": "industrial-conversion",
+      "route": "/industrial-conversion-window-curtains",
+      "question": "Elevation / retained piers and independent support",
+      "coordinationFindings": [
+        "Forest CS is a manual candidate for assessed heavier drapery; KS may suit a different curtain construction. Their published capabilities do not establish fixing suitability in old brick, corroded steel, new plasterboard or composite refurbishment details.",
+        "For long or inaccessible routes, FMS/FMS Plus and a selected Shuttle assembly require curtain mass, track joints, draw and operating zones to be assessed together. Plan whether several bays operate independently or as a group. Recess variants are profile-specific and cannot be substituted solely to achieve a concealed appearance.",
+        "Record who provides any independent steelwork or backing and who approves it. Coordinate track position with exposed ducts, lights and building systems. Electrical supplies, isolation and third-party controls require equipment-specific confirmation; Apex's curtain commissioning does not replace an electrician's testing or another contractor's integration responsibility."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Initial photographs should show the complete bay rhythm, track area and access route. Provide refurbishment drawings where available, with the proposed use of the room and required privacy settings. Old photographs of the building are context, not evidence of today's concealed support.",
+        "Contractors should complete and confirm the agreed fixing provisions before manufacture or installation commitments rely on them. Protect finished surfaces and clarify access through lifts, narrow stairs and shared areas for rails, curtain panels and suitable access equipment.",
+        "Allow for professional removal and rehanging where panels are heavy or tracks high. Coordinate cleaning with the complete fabric construction and site constraints. Do not rely on occupants accessing a retained beam or window ledge to service the curtain."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can the original steel window frame carry the curtains?",
+          "answer": "That must be assessed, not assumed. The condition, permitted fixing locations, glazing interface and curtain loads need confirmation for the actual building."
+        },
+        {
+          "question": "Can new curtain tracks be recessed into an existing ceiling?",
+          "answer": "Only where the selected profile, support, fabric envelope, services and access can be coordinated. A recess is not simply the width of the rail."
+        }
+      ]
+    },
+    {
+      "id": "penthouse",
+      "route": "/penthouse-window-curtains",
+      "question": "Elevation / view, parking and terrace access",
+      "coordinationFindings": [
+        "A manual KS or CS route may suit a reachable, comfortable curtain. Forest FMS/FMS Plus with a selected Shuttle assembly can be assessed for larger or inaccessible panels. Selection depends on the whole curtain and route, not the apartment's description or perceived status.",
+        "Coordinate any corner bends, track joints, independent zones and ceiling recesses before the interior finish is fixed. The exact profile and motor variant govern mounting and service requirements; published straight-track capability is not approval for an entire glazed corner.",
+        "Plan the power and control interface with the electrician and any integration contractor. Third-party smart-home requirements are assessed individually. Check building access, permitted working arrangements, lift and stair dimensions for rails, panels and access equipment; no delivery method is assumed from a façade photograph."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Useful initial information shows the whole elevation, both parking ends, terrace leaves, ceiling and neighbouring building sightlines. Add approximate dimensions and explain the usual door route. These inform a guide price and complimentary consultation, not approved track lengths or drop dimensions.",
+        "Architects and developers should coordinate ceiling backing, curtain pockets, lighting, ventilation and balcony access details together. Agree responsibilities for building permissions and working logistics before installation is programmed.",
+        "Future maintenance must be practical from within the apartment. Retain access to motors and end components, and assess professional handling for broad or tall lined panels. Do not make cleaning dependent on unsafe balcony access or customer removal of heavy curtains."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can all the glazing remain clear when the curtains open?",
+          "answer": "Only where sufficient parking space and support exist. Glazing to the corners may leave some fabric in front of the view."
+        },
+        {
+          "question": "Can the curtain stay beside an open terrace door?",
+          "answer": "The leaf sweep, threshold and air movement must be considered. Establish a safe parking and operating arrangement rather than allowing fabric to blow into the opening."
+        },
+        {
+          "question": "Will the track fit into the lift?",
+          "answer": "Delivery lengths and access routes are checked for the building. Joints, handling and any alternative delivery plan need assessment before the order is finalised."
+        }
+      ]
+    },
+    {
+      "id": "split-level",
+      "route": "/split-level-window-curtains",
+      "question": "Section / one head datum, two finished drops",
+      "coordinationFindings": [
+        "Forest KS or CS manual systems can be assessed for the chosen independent routes and comfortable operation. A shared track does not make curtains of different lengths interchangeable across the full opening. Define travel limits and parking zones before deciding whether a continuous assembly is suitable.",
+        "Motorised FMS/FMS Plus with selected Shuttle equipment may operate separate curtain zones, but grouping needs an explicit brief. Automatic movement must not pull a long panel onto an upper floor or across the steps. Complete curtain mass, route and end positions require project and supplier assessment.",
+        "Coordinate support with ceiling changes and any structure at the split. Track recesses, motors and power connections need access at the actual levels. Electrical hardwiring is the qualified electrician's work; curtain setup and operational testing should verify the agreed clearances in the finished room."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "For an initial guide price, show both floors, the step, the full glass and the ceiling in photographs or a sketch. Approximate floor differences help explain the arrangement. Final drops are measured separately from the agreed hanging point to each hem.",
+        "Architects and designers should draw the open and closed positions in plan and section, including furniture and the passage width. Agree whether any panel can cross the transition before ordering tracks or concealing support.",
+        "Access equipment must suit the stepped floor and available working area. Customers should not improvise a platform across different levels to reach the track. Professional removal and rehanging may be needed for larger panels and must be assessed independently of everyday operation."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can every panel have the same length?",
+          "answer": "Only if the chosen hanging plane and floors permit the intended hems throughout the movement. Otherwise separate drops or routes may be needed."
+        },
+        {
+          "question": "Can a long curtain travel past the step?",
+          "answer": "Not if it would drag on the upper floor or obstruct the passage. That conflict must be resolved in the operating design before a motor or track is selected."
+        },
+        {
+          "question": "Can separate drops still look coordinated?",
+          "answer": "Yes. Fabric, heading rhythm, pattern setting-out and a deliberate junction can relate panels without disguising their different floor relationships."
+        },
+        {
+          "question": "Does motorisation remove the clearance problem?",
+          "answer": "No. Motors move the defined assembly; they do not prevent an incorrectly planned hem from colliding with a floor change. Test the complete movement and end positions."
+        }
+      ]
+    },
+    {
+      "id": "courtyard",
+      "route": "/courtyard-glazing-curtains",
+      "question": "Plan / facing rooms and independent privacy",
+      "coordinationFindings": [
+        "Manual KS or CS systems are assessed for the actual room-side route, fabric mass and comfortable use. Where a bend is proposed, confirm the selected profile, carrier behaviour and lining depth rather than tracing the glazing plan without allowance for the curtain.",
+        "FMS/FMS Plus with an individually selected Shuttle assembly may provide motorised room zones. Discuss whether controls should be independent or grouped. A shared smart-home scene must not remove a bedroom's individual privacy control or be assumed compatible without integration assessment.",
+        "Coordinate fixing lines at ceiling returns, glazed corners and narrow piers. Do not attach tracks to glass, seals or unverified frame components. Profile, recess, electrical supply and servicing dimensions must be confirmed for the complete assembly; exterior exposure is not assumed acceptable for an interior curtain system."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Show the room, courtyard, opposite windows and doors in initial photographs. A simple plan identifying uses and privacy priorities is more helpful than a pane width alone. Approximate dimensions inform the guide price; final drops follow the chosen track and hem.",
+        "Architects should coordinate tracks with ceiling edges, door schedules, ventilation and the structural perimeter. Consider the view of curtain linings from the court and the effect of separate tracks when more than one room is closed.",
+        "Retain access for cleaning glass and servicing curtain ends without relying on exterior planting beds or narrow wet thresholds as working platforms. Professional removal and rehanging of larger curtains remain subject to individual assessment."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Should the track follow the whole courtyard?",
+          "answer": "Not necessarily. Tracks belong to the individual room-side arrangement; separate rooms and door groups may need independent routes and controls."
+        },
+        {
+          "question": "Can curtains sit outside beside the courtyard glass?",
+          "answer": "No exterior suitability is implied by this guidance. It discusses interior curtains; exposure, drainage and any external equipment would need a separately confirmed specification."
+        }
+      ]
+    },
+    {
+      "id": "orangery",
+      "route": "/orangery-window-curtains",
+      "question": "Section / lantern, cornice and vertical curtain",
+      "coordinationFindings": [
+        "Forest KS or CS may be assessed for manual perimeter curtains with suitable reach and load. The documented profile and bending method must match the proposed route. Different recessed profiles have different limitations; a concealed appearance does not make them equivalent.",
+        "FMS/FMS Plus and a selected Shuttle assembly can be considered for suitable motorised wall routes. Identify independent zones, corner travel, full curtain mass and where the drive can be removed. Conventional drapery motorisation is not evidence of operation across a roof lantern.",
+        "Coordinate structural backing, roof-edge services, ceiling finish and door operation before the perimeter closes. Confirm the actual power and control requirements with the supplier and electrician. Do not specify a pocket from rail width alone or seal the motor behind a permanent cornice."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Initial photographs should show the lantern, solid perimeter, cornice, vertical windows and garden doors. Mark the main privacy or light problem. Approximate dimensions help a guide price, but final track position and curtain drop are surveyed from the selected support datum.",
+        "Architects and builders should agree the curtain zone before plastering or decorative joinery. Include ventilation, lights, door leaves and any independent voile. If the glazing specification or roof design is still changing, curtain recommendations remain preliminary.",
+        "Provide a safe route for track maintenance and curtain removal without stepping onto furniture or reaching over planting. Condensation, cleaning and open-door exposure can affect the cloth; service availability and professional handling are assessed for the specific room."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Will perimeter curtains cover the roof lantern?",
+          "answer": "No. The arrangement discussed here covers vertical wall glazing. The exposed lantern remains a separate source of light."
+        },
+        {
+          "question": "Can tracks be fixed to the cornice?",
+          "answer": "Only if the proposed fixing interface is suitable and confirmed. Decorative moulding cannot be assumed to provide structural backing."
+        },
+        {
+          "question": "Should all the walls share one track?",
+          "answer": "Compare the actual corners, doors, support and operating zones. Separate elevations may be more practical than one continuous perimeter."
+        },
+        {
+          "question": "Can the motor be completely concealed?",
+          "answer": "It may be visually concealed where the selected assembly fits, but it still needs safe access for connection, removal and servicing."
+        }
+      ]
+    },
+    {
+      "id": "glass-box-extension",
+      "route": "/glass-box-extension-curtains",
+      "question": "Section / independent support beside transparent glazing",
+      "coordinationFindings": [
+        "Forest KS or CS can be assessed where an independent support and manual operating arrangement are available. FMS/FMS Plus with a selected Shuttle assembly may suit a motorised vertical curtain. System availability does not establish a fixing method into structural glass or a proprietary glazed joint.",
+        "Do not use suction, adhesive or frame attachment as a presumed substitute for structural coordination. The responsible project team must confirm what may be fixed, where loads go and whether any glazing-system restrictions apply. Exact brackets and fixings follow that assessment.",
+        "Resolve recesses, multiple layers, drive removal, electrical connections and control interfaces before the minimal finishes close. A narrow shadow gap may not fit the selected system or allow maintenance. The supplier and qualified electrician confirm the chosen equipment's requirements, not a generic diagram."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Send the extension elevations and sections, glazing details and a plan showing the original-house opening. Mark doors, furniture and the areas that need privacy. Photographs and approximate dimensions can start a guide price but cannot approve a glass interface or concealed support.",
+        "Architects and developers should allocate responsibility for any independent support before procurement. Establish whether the curtain closes at the perimeter or a setback line, then coordinate finished drops and parking with floors, lights and ventilation.",
+        "Leave practical access for cleaning both glass and fabric and for removing the chosen drive. Large panels may need professional handling. No maintenance plan should require customers to stand on glazing, use unsuitable equipment or dismantle a permanent structural joint."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can the track be fixed directly to the glass?",
+          "answer": "No such generic fixing method is offered here. The glazing designer and responsible project team must confirm an appropriate independent interface and any system restrictions."
+        },
+        {
+          "question": "Can a setback track work?",
+          "answer": "It may provide a useful alternative where support exists farther inside. The resulting curtain envelope, furniture and reduced enclosed area must be shown and agreed."
+        },
+        {
+          "question": "Will wall curtains cover a glass roof?",
+          "answer": "No. Overhead glass remains outside a conventional vertical hanging curtain's coverage."
+        },
+        {
+          "question": "When should the track be coordinated?",
+          "answer": "Before glazing junctions, ceiling recesses, support and electrical provisions are finalised. A minimal finished edge can be difficult to adapt afterwards."
+        }
+      ]
+    },
+    {
+      "id": "retractable-glass-wall",
+      "route": "/retractable-glass-wall-curtains",
+      "question": "Plan / glass parking versus fabric parking",
+      "coordinationFindings": [
+        "KS or CS manual curtain routes require comfortable use without reaching through glass parking or dragging the leading edge around hardware. Forest FMS/FMS Plus with a selected Shuttle assembly can be assessed for a suitable straight or bent interior route and complete curtain mass.",
+        "Motorisation does not detect or solve a door clash by default. If controls or interlocks are required, assess them with the actual door and integration suppliers; do not assume compatibility or obstruction protection that has not been confirmed. The customer needs a clear operating sequence.",
+        "Keep curtain support independent of unverified door-head and folding components. Coordinate building structure, ceiling recess, selected drive, electrical isolation and servicing access. Qualified electrical connection and any third-party control integration have separately agreed responsibilities."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Provide the door schedule, leaf configuration, parking side and any sections showing projecting hardware. Photographs with doors open and closed are useful where the system is installed. Approximate widths support discussion; final curtain setting-out requires the measured building and selected door arrangement.",
+        "Developers should coordinate the curtain plane before door-head and ceiling details are closed. Mark the access bay, fabric parking and safe passage in the furnished plan. A clear-opening width on a door brochure is not a curtain-stack allowance.",
+        "Allow removal and cleaning access without dismantling the glazing wall. Professional handling may be needed for broad lined panels. Check that the motor and end components remain reachable when the glass is parked and when access equipment is positioned safely inside."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can the curtain and folding doors park together?",
+          "answer": "Only if the complete glass stack, hardware, fabric folds and access clearances permit it. Sharing a corner on a sketch is not proof of a workable arrangement."
+        },
+        {
+          "question": "Will a motor stop the curtain catching a door?",
+          "answer": "No unverified protection or interlock is assumed. Resolve collisions in the layout and confirm any additional controls with the actual equipment suppliers."
+        },
+        {
+          "question": "Can the curtain hang outside the threshold?",
+          "answer": "This guide concerns interior curtains. Weather exposure and fabric movement through an open doorway must not be treated as normal suitability."
+        }
+      ]
+    },
+    {
+      "id": "pivot-door",
+      "route": "/oversized-pivot-door-curtains",
+      "question": "Plan / inset pivot and room-side swept area",
+      "coordinationFindings": [
+        "Manual KS or CS curtain systems may be assessed where their operation and support can remain clear of the door. For motorised FMS/FMS Plus with a selected Shuttle assembly, the same geometric clearance still applies. Do not rely on an unspecified motor function to prevent contact with the leaf.",
+        "If a project needs door-position sensing, interlocks or a smart-home sequence, the actual suppliers and integration contractor must confirm the design. No universal compatibility is advertised. Apex's track setup and commissioning address the agreed curtain assembly and its tested operating positions.",
+        "The door head, pivot hardware and glazing frame have their own structural purpose. Confirm an appropriate curtain support interface without assuming those components can accept extra fixings. Coordinate recesses, motor removal, power and electrical testing before finishes conceal access."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Send photographs of the full opening and both sides of the partly open leaf, plus the pivot-door drawing if available. Mark normal access, the proposed curtain side and any fixed sidelights. Photographic estimates do not establish a safe swept-volume clearance.",
+        "Architects and developers should overlay door movement, handles, curtain folds and parking in plan before fixing a ceiling pocket. Confirm which party approves any structural support and integration requirements. Final hanging point and hem are surveyed independently from the door glass height.",
+        "Maintenance must be possible with the door safely positioned and the work area available. Large panels and inaccessible drives may need professional handling. Do not expect customers to stand in the moving leaf's path or remove heavy curtains to reach operating hardware."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "How far should the track sit from the glass?",
+          "answer": "There is no universal setback. It depends on the actual pivot, leaf movement, handle, curtain folds and proposed parking, all assessed together."
+        },
+        {
+          "question": "Will motorisation prevent a clash?",
+          "answer": "No unconfirmed collision protection is assumed. Layout clearance is essential, and any sensing or interlock needs equipment-specific approval."
+        },
+        {
+          "question": "Can adjacent glass have its own curtain?",
+          "answer": "Potentially. It can keep the doorway clear, but remaining exposed door glass and the resulting privacy setting must be accepted in the brief."
+        }
+      ]
+    },
+    {
+      "id": "bow",
+      "route": "/bow-window-curtains",
+      "question": "Plan / bow projection and offset curtain route",
+      "coordinationFindings": [
+        "Forest KS documents bend and curving provisions and special-window applications. CS distinguishes ordinary bends from continuous curving, with the continuous-curving statement limited to CS rail. Confirm the exact profile and route before drawing a matching recess or assuming an exposed and recessed system are interchangeable.",
+        "Forest FMS/FMS Plus documentation includes bent and continuously curved routes, with its stated recess-profile qualification. A selected Shuttle assembly must be assessed with the real curve, length, draw and complete curtain mass. Do not apply a straight-track load figure as approval of a deep, heavy bow curtain.",
+        "Support must remain suitable around the whole projection and beyond any proposed parking extension. Confirm bracket positions, substrate, recess envelope and drive removal individually. A motorised route still needs supplier-confirmed power and controls plus an accessible servicing strategy."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Send an overall view and views into both returns, showing the ceiling, window seat, handles and floor. A plan sketch with approximate projection and width is useful before consultation. Final arc and curtain dimensions come from specialist survey, not a photograph or guessed radius.",
+        "Architects should draw the bow, the proposed track and the full fabric envelope as separate lines. Coordinate lighting, radiators, seats and any second layer. Define finished drop from the selected hanging point to the intended hem rather than the glazing height.",
+        "Plan access around the projection for fitting, cleaning glass and removing curtains. Customers should not stand on a curved seat or reach through a heavy stack to service the track. Professional handling is assessed for scale, weight and the site."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can a curved bow track be motorised?",
+          "answer": "Forest documents relevant FMS/FMS Plus curved options, but the exact profile, curve, mass, draw and selected motor must be approved together."
+        },
+        {
+          "question": "Can the track radius be estimated from a photo?",
+          "answer": "A photo can start discussion, not approve manufacture. The actual projection, facets, offset and end positions need a survey."
+        }
+      ]
+    },
+    {
+      "id": "oversized-bay",
+      "route": "/oversized-bay-window-curtains",
+      "question": "Plan / broad centre and angled returns",
+      "coordinationFindings": [
+        "Forest KS and CS have documented profile-specific bending provisions. CS may be a manual starting point for a heavier construction, subject to full assessment. Do not confuse a local bend with continuous curving or assume that a recessed product accepts the same configuration as an exposed rail.",
+        "FMS/FMS Plus with a selected Shuttle assembly may be assessed for a motorised bay route. The number and nature of bends, track length, draw direction and complete curtain weight matter together. A general product maximum is not approval for a large one-way curtain through several corners.",
+        "Confirm support at the centre, corners and any extensions beyond the opening. The bay frame and seat are not default structural fixings or access platforms. Recess, motor envelope, electrical connection and future removal clearances require supplier and project-specific confirmation."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Before consultation, send a whole-room view and photographs into each side of the projection. Add approximate widths and bay depth, noting windows that open and any door. Final corner geometry and drops are surveyed; no photographic angle is an approved bending instruction.",
+        "Architects and designers should agree whether the curtain follows the bay or spans its mouth before specifying a seat or ceiling pocket. Draw open stacks alongside furniture, radiators and handle sweeps. A second layer needs its own allowance rather than a duplicated rail line.",
+        "Large panels can require professional removal, cleaning coordination and rehanging. Keep track joints, end stops and any motor accessible. Installation access must be planned from suitable equipment and a stable working area, not from a window seat."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Should an oversized bay use one continuous track?",
+          "answer": "It is one option to assess alongside a straight bay-mouth line and independent sections. Support, corners, doors and parking determine suitability."
+        },
+        {
+          "question": "Is a bay bend the same as a bow curve?",
+          "answer": "No. A canted bay has distinct changes of direction; a bow is read as a gentler curve or sequence of shallow facets. Survey the actual route."
+        },
+        {
+          "question": "Can all the fabric stack inside one return?",
+          "answer": "Only where its real bulk and the available space permit. A narrow return or window seat cannot be assumed to hold a large lined stack."
+        },
+        {
+          "question": "Does a motor make a heavy bay curtain suitable?",
+          "answer": "Not by itself. The complete track, bends, curtain mass, draw and selected motor require assessment, along with support and access."
+        }
+      ]
+    },
+    {
+      "id": "palladian",
+      "route": "/palladian-window-curtains",
+      "question": "Elevation / central arch and lower sidelights",
+      "coordinationFindings": [
+        "KS and CS can be assessed for suitable level manual routes. KS special-shape documentation does not establish ordinary curtain travel around a vertical central arch. Any shaped retained arrangement needs its own opening, fixing and removal strategy.",
+        "FMS/FMS Plus with a selected Shuttle assembly may serve an assessed level curtain line above the composition. Confirm full width, load, draw, motor position and control requirements. A product's ability to bend in plan is not approval to climb the round head in elevation.",
+        "Investigate real backing before fixing near mouldings, historic joinery or decorative pilasters. Where historic fabric or permissions are involved, the responsible project team must confirm the acceptable intervention. Recesses, motor clearance and access must be specific to the chosen assembly and building."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Provide an overall elevation, the arch, sidelight heads, reveals and ceiling in initial photographs. Identify which parts open and how the room is used. The crown and sidelight relationships matter more than a single tallest measurement for early design discussion.",
+        "Architects and interior designers should overlay each proposed curtain datum on the complete composition. Agree the intended visible arch, support responsibility and finish interfaces before procurement. Final hanging points and panel drops follow survey, not proportions inferred from a photograph.",
+        "Plan access to the high centre and any separate tracks without using window furniture as a platform. Fixed decorative upper fabric and large lined panels may need professional removal and rehanging. Preserve access while respecting any protected building fabric."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can one pair cover all three parts?",
+          "answer": "Potentially, from a supported level line above the crown. Check the full width, outer stacks and effect of concealing the composition when closed."
+        },
+        {
+          "question": "Can the central arch stay visible?",
+          "answer": "A lower or independent arrangement may leave it exposed. Its light and privacy consequences must be accepted; lining below does not cover the upper glass."
+        },
+        {
+          "question": "Can the track fix into a decorative pilaster?",
+          "answer": "No suitability is assumed. Establish the substrate and acceptable intervention with the responsible project team before deciding fixings."
+        }
+      ]
+    },
+    {
+      "id": "georgian-sash",
+      "route": "/oversized-georgian-sash-window-curtains",
+      "question": "Elevation / sash movement and curtain parking",
+      "coordinationFindings": [
+        "Manual KS or CS systems are assessed against complete curtain weight, support and comfortable operation. CS is a relevant heavier-drapery starting point, not a substitute for evaluating old masonry, timber or plaster at the proposed fixing line.",
+        "FMS/FMS Plus and a selected Shuttle assembly may suit suitable high or heavy level routes. Consider visible equipment, power, controls and later motor removal in the historic room. Do not prescribe a universal recess or assume a cornice has space for the chosen drive.",
+        "Avoid proposed fixings through sash movement, glazing beads, pulleys or unverified decorative joinery. Where permissions or historic fabric considerations apply, the responsible project team must confirm the acceptable approach. Qualified electrical hardwiring and any integration responsibilities remain separately defined."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Initial photographs should show the full head, cornice, sill, hardware and adjacent walls, with sash or shutters open where safely possible. Explain required privacy and whether the curtain is intended to frame each window or span several. Approximate dimensions support a guide price, not an approved drop.",
+        "Architects, developers and conservation advisers should identify retained details and the permissible support interface before final specification. Agree track position, fabric projection and the hem relative to radiators or furniture. Final measurement is from the actual hanging point.",
+        "Tall lined curtains may need professional handling for cleaning and rehanging. Retain safe access to tracks and sash maintenance without expecting customers to climb or unhook heavy panels. The curtain should not prevent the window's own servicing."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Can the architrave hold a heavy track?",
+          "answer": "Its structural suitability must be established. Decorative trim, old plaster and an unseen backing condition are not a fixing specification."
+        },
+        {
+          "question": "Can the sash still open behind the curtain?",
+          "answer": "The proposed folds and stacks must be checked against the sashes, catches, ventilation and any existing shutters. Keep the intended working positions usable."
+        }
+      ]
+    },
+    {
+      "id": "dormer",
+      "route": "/dormer-window-curtains",
+      "question": "Section / vertical window within sloping roof cheeks",
+      "coordinationFindings": [
+        "KS or CS can be assessed for a suitable level manual route within the dormer or at its mouth. Their availability does not confirm that a roof cheek, insulated lining or decorative reveal will carry the selected curtain. Identify backing without compromising other building details.",
+        "Where reach or use supports motorisation, FMS/FMS Plus with an individually selected Shuttle assembly needs room for drive, folds, controls and removal. A compact window is not evidence that every motor will fit. A vertical dormer curtain is not a proposed treatment for an inclined rooflight.",
+        "Coordinate the track with sash movement, ventilation and any project-specific access requirements. Exact recess and fixing details, power and third-party controls are confirmed individually. Electrical hardwiring and its testing remain the appropriately qualified electrician's responsibility."
+      ],
+      "sources": [
+        {
+          "id": "ks",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "cs",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "page": 3
+        },
+        {
+          "id": "shuttle",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "page": 9
+        },
+        {
+          "id": "motor-manual",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2180_FOREST_manualA5_shuttle_ENG_021025_DRUK.pdf",
+          "page": null
+        }
+      ],
+      "surveyInputs": [
+        "Photograph the dormer front, both cheeks, ceiling and floor or sill in context. Include any bed, seat or radiator and explain how the window opens. Approximate measurements can support an initial guide price; a final survey sets the hanging point and hem.",
+        "Architects and builders should provide the dormer section and proposed backing before linings are complete. Decide whether curtains sit within the alcove or across its mouth. Neither the roof pitch nor glass height alone gives the finished curtain drop.",
+        "Keep everyday operation and future cleaning possible without climbing on beds or window seats. If the dormer is high or awkward, professional removal and rehanging may be required after site assessment. Preserve access to the window and track ends."
+      ],
+      "geometryLimitations": [
+        {
+          "question": "Is this guidance for a rooflight?",
+          "answer": "No. It concerns vertical glazing in a dormer projection. A pane in the inclined roof plane has a different operating and support problem."
+        },
+        {
+          "question": "Can dormer curtains finish near the sill?",
+          "answer": "Yes, if the intended coverage, sash operation and interior arrangement suit a short drop. A floor-reaching curtain is not mandatory."
+        },
+        {
+          "question": "Can the rail sit across the alcove mouth?",
+          "answer": "Potentially, where a suitable supported level line exists. It leaves the projection beyond the closed curtain and changes access and the room elevation."
+        },
+        {
+          "question": "Can a motor fit in a shallow dormer?",
+          "answer": "That depends on the selected assembly, real headroom, fabric folds, power and removal access. No universal motor clearance is assumed."
+        }
+      ]
+    }
+  ]
+}
