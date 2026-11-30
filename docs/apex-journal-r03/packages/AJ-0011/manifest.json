@@ -1,0 +1,121 @@
+{
+  "article": "AJ-0011",
+  "hero": {
+    "src": "/architectural-windows/half-moon-concept.webp",
+    "width": 1536,
+    "height": 1024,
+    "kind": "concept",
+    "alt": "Illustrative half moon interior with curtains; not an Apex installation",
+    "caption": "AI-generated architectural concept. Not an Apex installation.",
+    "concept": "half-moon"
+  },
+  "detail": {
+    "src": "/projects/portfolio/jesmond-detail-3.webp",
+    "width": 1500,
+    "height": 2000,
+    "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+    "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+    "kind": "genuine",
+    "href": "/gallery/jesmond",
+    "focus": [
+      0.68,
+      0.38
+    ]
+  },
+  "material": {
+    "src": "/projects/portfolio/jesmond-1.webp",
+    "width": 960,
+    "height": 1280,
+    "alt": "Jesmond's genuine shaped outer curtains with the lower voile partly drawn",
+    "caption": "Jesmond. Genuine Apex photograph of the independent lower voile, partly drawn. The upper triangle remains visible.",
+    "kind": "genuine",
+    "href": "/gallery/jesmond"
+  },
+  "fabric": {
+    "name": "Ivory",
+    "reference": "7154/007",
+    "image": "/fabrics/oslo/ivory.jpg",
+    "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-ivory/",
+    "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-007%20oslo%20ivory.jpg"
+  },
+  "study": {
+    "src": "/journal/r03/half-moon-study.webp",
+    "kind": "AI-generated concept",
+    "sha256": "1c11b303f924cf1cd5d64be31944a492763fef6bf89325665f792f7fe58360bb",
+    "bytes": 261052,
+    "coverage": [
+      {
+        "id": "open",
+        "label": "Open arrangement",
+        "title": "The open view and resting cloth",
+        "note": "Paired lower curtains frame the rectangular glazing beneath the fanlight. The level route is below the semicircle's base. All fanlight glass stays exposed."
+      },
+      {
+        "id": "day",
+        "label": "Daytime layer",
+        "title": "The independent daytime layer",
+        "note": "A voile filters only the lower rectangle. The half-moon remains uncovered above it, retaining a direct light and sightline path."
+      },
+      {
+        "id": "evening",
+        "label": "Evening coverage",
+        "title": "The agreed evening envelope",
+        "note": "Lined curtains close the lower rectangle only. The upper half-moon remains exposed. This is a partial enclosure, not a full-window blackout arrangement."
+      }
+    ],
+    "limitations": "Upper fanlight is uncovered in all studies. No semicircular motorised travel or full-window darkness is implied."
+  },
+  "edition": "R03",
+  "concepts": {
+    "cover": {
+      "name": "Luxury editorial cover",
+      "purpose": "An immersive photograph and a strong editorial invitation."
+    },
+    "education": {
+      "name": "Educational visual poster",
+      "purpose": "Three useful decisions, supported by a large window photograph."
+    },
+    "comparison": {
+      "name": "Curtain styling comparison",
+      "purpose": "The same architectural setting, open and closed, with explicit coverage limits."
+    },
+    "detail": {
+      "name": "Architectural and fabric detail study",
+      "purpose": "A real curtain detail and a labelled supplier texture reference."
+    },
+    "question": {
+      "name": "Question-led discovery",
+      "purpose": "A specific reader question, a clear image and a reason to read."
+    }
+  },
+  "formats": {
+    "portrait": {
+      "name": "Portrait post",
+      "width": 1080,
+      "height": 1350
+    },
+    "square": {
+      "name": "Square post",
+      "width": 1080,
+      "height": 1080
+    },
+    "story": {
+      "name": "Story and vertical title card",
+      "width": 1080,
+      "height": 1920
+    },
+    "pin": {
+      "name": "Pinterest pin",
+      "width": 1000,
+      "height": 1500
+    },
+    "landscape": {
+      "name": "Landscape link preview",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "status": "Review proofs only. No technical, editorial, media-rights or publication approval recorded.",
+  "publication": "Disabled. No CMS write, business storage activation or social connection.",
+  "scope": "Existing genuine project evidence is referenced, never relabelled as this window category. Supplier swatches do not identify installed fabric. Story JPEGs are still cards, not videos."
+}

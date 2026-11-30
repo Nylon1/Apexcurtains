@@ -1,0 +1,61 @@
+{
+  "article": "AJ-0001",
+  "revision": 1,
+  "status": "REVIEW PROOFS ONLY",
+  "source": {
+    "src": "/projects/portfolio/jesmond-2.webp",
+    "width": 960,
+    "height": 1280,
+    "alt": "Genuine Jesmond installation with shaped outer curtains and a separate level voile layer",
+    "kind": "genuine",
+    "caption": "Jesmond. Genuine Apex installation.",
+    "project": "jesmond"
+  },
+  "rights": "Reuse in social campaigns remains subject to explicit rights verification. Existing website use does not prove every social reuse is cleared.",
+  "formats": {
+    "portrait": {
+      "name": "Portrait post",
+      "width": 1080,
+      "height": 1350
+    },
+    "square": {
+      "name": "Square post",
+      "width": 1080,
+      "height": 1080
+    },
+    "story": {
+      "name": "Story and vertical title card",
+      "width": 1080,
+      "height": 1920
+    },
+    "pin": {
+      "name": "Pinterest pin",
+      "width": 1000,
+      "height": 1500
+    },
+    "landscape": {
+      "name": "Landscape link preview",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "sources": [
+    {
+      "title": "Forest KS brochure - September 2026",
+      "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+      "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+    },
+    {
+      "title": "Forest Wave System",
+      "url": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+      "basis": "Compatible wave hardware and horizontally curved tracks. Not an approval for operation on a slope or vertical arch."
+    },
+    {
+      "title": "Prestigious Textiles: fabric and lining guidance",
+      "url": "https://www.prestigious.co.uk/faqs/",
+      "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+    }
+  ],
+  "video": "Story JPEG is a title card, not a video. TikTok and YouTube packages contain channel-specific video outlines. No installation film is invented.",
+  "publication": "No connected accounts, no scheduled external posts and no authorisation to publish."
+}

@@ -1,0 +1,80 @@
+{
+  "checkedAt": "2026-11-29T23:49:49.556Z",
+  "responsive": [
+    {
+      "article": "AJ-0001",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "article": "AJ-0002",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "article": "AJ-0003",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "article": "AJ-0004",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "article": "AJ-0005",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "page": "studio",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "article": "AJ-0001",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "article": "AJ-0002",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "article": "AJ-0003",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "article": "AJ-0004",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "article": "AJ-0005",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "page": "studio",
+      "width": 768,
+      "overflow": false
+    }
+  ],
+  "productionGuard": [
+    {
+      "path": "/admin/journal/demo",
+      "status": 307,
+      "location": "/admin/login?next=%2Fadmin%2Fjournal%2Fdemo"
+    },
+    {
+      "path": "/api/journal/package/AJ-0001?edition=R02&concept=cover",
+      "status": 401
+    },
+    {
+      "path": "/api/journal",
+      "status": 401
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "article": "AJ-0003",
+  "revision": 1,
+  "status": "REVIEW PROOFS ONLY",
+  "source": {
+    "src": "/projects/tall-dining-room-curtains.jpg",
+    "width": 1085,
+    "height": 1280,
+    "alt": "Genuine Apex double-height dining room with curtains, a voile layer and an upper gallery",
+    "kind": "genuine",
+    "caption": "Double-height dining room. Genuine Apex installation.",
+    "project": "double-height-dining-room"
+  },
+  "rights": "Reuse in social campaigns remains subject to explicit rights verification. Existing website use does not prove every social reuse is cleared.",
+  "formats": {
+    "portrait": {
+      "name": "Portrait post",
+      "width": 1080,
+      "height": 1350
+    },
+    "square": {
+      "name": "Square post",
+      "width": 1080,
+      "height": 1080
+    },
+    "story": {
+      "name": "Story and vertical title card",
+      "width": 1080,
+      "height": 1920
+    },
+    "pin": {
+      "name": "Pinterest pin",
+      "width": 1000,
+      "height": 1500
+    },
+    "landscape": {
+      "name": "Landscape link preview",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "sources": [
+    {
+      "title": "Forest Shuttle Series / FMS - November 2026",
+      "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+      "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+    },
+    {
+      "title": "Forest curtain-height chart - October 2026 file / BR0024EN_280526",
+      "url": "https://www.forestgroup.com/user_files/download_files/download_2532_FOREST_Curtainheight%20Chart_ENG_161026_WEB.pdf",
+      "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+    },
+    {
+      "title": "Prestigious Textiles: fabric and lining guidance",
+      "url": "https://www.prestigious.co.uk/faqs/",
+      "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+    }
+  ],
+  "video": "Story JPEG is a title card, not a video. TikTok and YouTube packages contain channel-specific video outlines. No installation film is invented.",
+  "publication": "No connected accounts, no scheduled external posts and no authorisation to publish."
+}

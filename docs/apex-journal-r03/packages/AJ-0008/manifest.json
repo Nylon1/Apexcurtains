@@ -1,0 +1,121 @@
+{
+  "article": "AJ-0008",
+  "hero": {
+    "src": "/projects/portfolio/pinch-pleat-curtains-oxford-oxford.webp",
+    "width": 1600,
+    "height": 1200,
+    "kind": "genuine",
+    "project": "pinch-pleat-curtains-oxford-oxford",
+    "alt": "Genuine Oxford installation with shaped curtains framing a broad gable and garden doors",
+    "caption": "Oxford. Genuine Apex installation. The concept comparison is a separate illustrative room and operating arrangement."
+  },
+  "detail": {
+    "src": "/projects/portfolio/jesmond-detail-3.webp",
+    "width": 1500,
+    "height": 2000,
+    "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+    "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+    "kind": "genuine",
+    "href": "/gallery/jesmond",
+    "focus": [
+      0.68,
+      0.38
+    ]
+  },
+  "material": {
+    "src": "/projects/portfolio/twilight-1.webp",
+    "width": 720,
+    "height": 1280,
+    "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+    "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+    "kind": "genuine",
+    "href": "/gallery/twilight"
+  },
+  "fabric": {
+    "name": "Sandstone",
+    "reference": "7154/510",
+    "image": "/fabrics/oslo/sandstone.jpg",
+    "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-sandstone/",
+    "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-510%20oslo%20sandstone.jpg"
+  },
+  "study": {
+    "src": "/journal/r03/gable-study.webp",
+    "kind": "AI-generated concept",
+    "sha256": "861b6c2da10e4e81c932a15f8a5aecefcea6294e0c9a792ff49ab8ff1c318eb6",
+    "bytes": 306790,
+    "coverage": [
+      {
+        "id": "open",
+        "label": "Open arrangement",
+        "title": "The open view and resting cloth",
+        "note": "Fixed shaped outer drapes frame the gable. A separate level lower route is open across the rectangular garden-door area. The upper triangle remains exposed."
+      },
+      {
+        "id": "day",
+        "label": "Daytime layer",
+        "title": "The independent daytime layer",
+        "note": "A voile closes only across the lower rectangular glazing beneath the transom. The fixed shaped framing and upper triangle do not change."
+      },
+      {
+        "id": "evening",
+        "label": "Evening coverage",
+        "title": "The agreed evening envelope",
+        "note": "An opaque lower curtain creates an evening enclosure below the transom. The triangular upper glass still admits light and remains outside the covered area."
+      }
+    ],
+    "limitations": "Upper triangle stays exposed in every concept. No full-gable closure, sloping travel or night blackout is implied."
+  },
+  "edition": "R03",
+  "concepts": {
+    "cover": {
+      "name": "Luxury editorial cover",
+      "purpose": "An immersive photograph and a strong editorial invitation."
+    },
+    "education": {
+      "name": "Educational visual poster",
+      "purpose": "Three useful decisions, supported by a large window photograph."
+    },
+    "comparison": {
+      "name": "Curtain styling comparison",
+      "purpose": "The same architectural setting, open and closed, with explicit coverage limits."
+    },
+    "detail": {
+      "name": "Architectural and fabric detail study",
+      "purpose": "A real curtain detail and a labelled supplier texture reference."
+    },
+    "question": {
+      "name": "Question-led discovery",
+      "purpose": "A specific reader question, a clear image and a reason to read."
+    }
+  },
+  "formats": {
+    "portrait": {
+      "name": "Portrait post",
+      "width": 1080,
+      "height": 1350
+    },
+    "square": {
+      "name": "Square post",
+      "width": 1080,
+      "height": 1080
+    },
+    "story": {
+      "name": "Story and vertical title card",
+      "width": 1080,
+      "height": 1920
+    },
+    "pin": {
+      "name": "Pinterest pin",
+      "width": 1000,
+      "height": 1500
+    },
+    "landscape": {
+      "name": "Landscape link preview",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "status": "Review proofs only. No technical, editorial, media-rights or publication approval recorded.",
+  "publication": "Disabled. No CMS write, business storage activation or social connection.",
+  "scope": "Existing genuine project evidence is referenced, never relabelled as this window category. Supplier swatches do not identify installed fabric. Story JPEGs are still cards, not videos."
+}

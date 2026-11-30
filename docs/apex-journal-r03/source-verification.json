@@ -1,0 +1,156 @@
+{
+  "scope": "Qualitative styling research, not new approved manufacturer specifications.",
+  "checks": [
+    {
+      "id": "fms",
+      "url": "https://www.forestgroup.com/uk/products/forest-motorised-track-system",
+      "title": "Forest FMS product page",
+      "checkedAt": "2026-11-30T00:50:41.332Z",
+      "status": 200,
+      "finalUrl": "https://www.forestgroup.com/uk/products/forest-motorised-track-system",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 104652,
+      "sha256": "ae2841d4db86c9e898e25dd16a8105a61b523de928f6bb275bc4aa4f1ca56c2a",
+      "validPdf": false,
+      "pageTitle": "FMS Motorised Curtain Track | add extra comfort to the interior | ForestGroup.com",
+      "challenge": false,
+      "responseAssessment": "Official HTML response retrieved; editorial interpretation still requires review."
+    },
+    {
+      "id": "wave",
+      "url": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+      "title": "Forest Wave System",
+      "checkedAt": "2026-11-30T00:50:41.331Z",
+      "status": 200,
+      "finalUrl": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 92423,
+      "sha256": "e4b38de826fbef3729166e1f0dec94ec574a964c2905bdaa8ff4e42f20eb81cd",
+      "validPdf": false,
+      "pageTitle": "Forest Wave System for a perfect wave pleat | ForestGroup.com",
+      "challenge": false,
+      "responseAssessment": "Official HTML response retrieved; editorial interpretation still requires review."
+    },
+    {
+      "id": "ks-recess",
+      "url": "https://forestgroup.com/en/products/ks-manual-recess-track",
+      "title": "Forest KS Recess",
+      "checkedAt": "2026-11-30T00:50:41.522Z",
+      "status": 200,
+      "finalUrl": "https://forestgroup.com/en/products/ks-manual-recess-track",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 94038,
+      "sha256": "d1a5fb3a7f6ca4592b31ed724ba22703fc202ea81930dff0a9f7b6674f0078d5",
+      "validPdf": false,
+      "pageTitle": "KS, original hand drawn recess track | ForestGroup.com",
+      "challenge": false,
+      "responseAssessment": "Official HTML response retrieved; editorial interpretation still requires review."
+    },
+    {
+      "id": "fms-plus-recess",
+      "url": "https://www.forestgroup.com/uk/products/fms-plus-recess-motorised-recess-track",
+      "title": "Forest FMS Plus Recess",
+      "checkedAt": "2026-11-30T00:50:41.333Z",
+      "status": 200,
+      "finalUrl": "https://www.forestgroup.com/uk/products/fms-plus-recess-motorised-recess-track",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 106132,
+      "sha256": "5664ad01d94f5f810d3bc723d8e798571c07638ed0adf9b11e00bab53edcf870",
+      "validPdf": false,
+      "pageTitle": "FMS Plus recess, motorised recess curtain track | ForestGroup.com",
+      "challenge": false,
+      "responseAssessment": "Official HTML response retrieved; editorial interpretation still requires review."
+    },
+    {
+      "id": "pt",
+      "url": "https://www.prestigious.co.uk/faqs/",
+      "title": "Prestigious Textiles FAQs",
+      "checkedAt": "2026-11-30T00:50:41.171Z",
+      "status": 200,
+      "finalUrl": "https://www.prestigious.co.uk/faqs/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 321429,
+      "sha256": "32f17b5c7de5de4071ac8c32320a1a78fa6b52a918ac4591ab611d0222022eb4",
+      "validPdf": false,
+      "pageTitle": "FAQs - Prestigious Textiles",
+      "challenge": false,
+      "responseAssessment": "Official HTML response retrieved; editorial interpretation still requires review."
+    },
+    {
+      "id": "regional-index",
+      "url": "https://forestpolska.com/en/downloads/?rodzaj=broszura",
+      "title": "Official Forest Polska downloads",
+      "checkedAt": "2026-11-30T00:50:41.337Z",
+      "status": 200,
+      "finalUrl": "https://forestpolska.com/en/downloads/?rodzaj=broszura",
+      "contentType": "text/html",
+      "bytes": 477334,
+      "sha256": "8447db071a0ca820f411bc58d3e8a01e1322ccbeea2ec38b9c60f77837f7a3df",
+      "validPdf": false,
+      "pageTitle": "Downloads – brochures, manuals, forms | Forest Polska",
+      "challenge": false,
+      "responseAssessment": "Official HTML response retrieved; editorial interpretation still requires review."
+    },
+    {
+      "id": "ks-pdf",
+      "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+      "title": "Registered KS September 2026 PDF",
+      "checkedAt": "2026-11-30T00:50:41.314Z",
+      "status": 200,
+      "finalUrl": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+      "contentType": "application/pdf",
+      "bytes": 1085743,
+      "sha256": "af923c0c3712c08ca78b3ae48d26f590a0d9a7c8339a682df3bed0b6d947d357",
+      "validPdf": true,
+      "challenge": false,
+      "responseAssessment": "PDF binary retrieved"
+    },
+    {
+      "id": "cs-pdf",
+      "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+      "title": "Registered CS July 2026 PDF",
+      "checkedAt": "2026-11-30T00:50:41.282Z",
+      "status": 200,
+      "finalUrl": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+      "contentType": "application/pdf",
+      "bytes": 1048186,
+      "sha256": "f3c864774529c2f2a3603cdfdf09e5558eee5165ebd179dd366b571b206c968f",
+      "validPdf": true,
+      "challenge": false,
+      "responseAssessment": "PDF binary retrieved"
+    },
+    {
+      "id": "shuttle-pdf",
+      "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+      "title": "Registered Shuttle November 2026 PDF",
+      "checkedAt": "2026-11-30T00:50:41.513Z",
+      "status": 200,
+      "finalUrl": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+      "contentType": "application/pdf",
+      "bytes": 5267987,
+      "sha256": "27291a5e22393968c09b25d230d19af5a799ca7faa1b1c6d2808669ca868c753",
+      "validPdf": true,
+      "challenge": false,
+      "responseAssessment": "PDF binary retrieved"
+    }
+  ],
+  "priorPdfIntegrity": [
+    {
+      "id": "ks-pdf",
+      "previousCheck": "2026-11-29",
+      "sameSha256AsGovernedSource": true
+    },
+    {
+      "id": "cs-pdf",
+      "previousCheck": "2026-11-29",
+      "sameSha256AsGovernedSource": true
+    },
+    {
+      "id": "shuttle-pdf",
+      "previousCheck": "2026-11-29",
+      "sameSha256AsGovernedSource": true
+    }
+  ],
+  "existingEvidence": "Existing governed Forest source register and R02 source checks remain retained. No dimensions, bend radii, fixing capacities, motor compatibility tables or load values are added by R03.",
+  "clarification": "Current FMS Plus Recess webpage describes bending, while the registered brochure qualifies its bending statement by profile. Confirm exact profile, route and supplier drawing before specifying. R03 does not declare every recess profile bendable or unbendable."
+}

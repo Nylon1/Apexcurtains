@@ -1,0 +1,205 @@
+{
+  "status": "25 exact-size JPEG proofs, not publication approvals",
+  "items": [
+    {
+      "id": "AJ-0001",
+      "format": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 145616,
+      "sha256": "a74f83270927db359ebd360cadf0b1b5f8a1a72fa28906a0ab6d80a86b4ce7bf"
+    },
+    {
+      "id": "AJ-0001",
+      "format": "square",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 118265,
+      "sha256": "3f85f597dc971d2328eab7587f58a1552697184d7a9ef04ea3abd05836877bcb"
+    },
+    {
+      "id": "AJ-0001",
+      "format": "story",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 213476,
+      "sha256": "d36e0ac83d0da508477413abfdda191789cbb98b85fb0a9cc398ef20206130ba"
+    },
+    {
+      "id": "AJ-0001",
+      "format": "pin",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 160239,
+      "sha256": "7c96cd21b82aa404a2ce367f25dd1e1c7637018d34ba003be6da150165e9e147"
+    },
+    {
+      "id": "AJ-0001",
+      "format": "landscape",
+      "width": 1200,
+      "height": 630,
+      "bytes": 85772,
+      "sha256": "51ff81dec1efdb2c1d8dabefdd69eb794744a1950f2a0b8578a0387a02c54444"
+    },
+    {
+      "id": "AJ-0002",
+      "format": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 257048,
+      "sha256": "b2383dec80e8c1dc16135b124484ef03298c9e13773d5ee00e5aa28132155449"
+    },
+    {
+      "id": "AJ-0002",
+      "format": "square",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 199473,
+      "sha256": "384dc9ff3bf7d2b44e3c6ff70a75f719d9255b7e4cbd95749c67d5eaa232073b"
+    },
+    {
+      "id": "AJ-0002",
+      "format": "story",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 265290,
+      "sha256": "9a68297afa8b08217c91d1fb165d7fd6b4b435330a789d29fa845685643e58b4"
+    },
+    {
+      "id": "AJ-0002",
+      "format": "pin",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 229458,
+      "sha256": "d3dd0b5171dd253d143a1166bcf9c9da457f10296cc9f01d7863e2de1372589d"
+    },
+    {
+      "id": "AJ-0002",
+      "format": "landscape",
+      "width": 1200,
+      "height": 630,
+      "bytes": 120188,
+      "sha256": "122b5ad8ff687830b14d7d43929e6d58822eb6bb6022bc7bebb9dcba982d9765"
+    },
+    {
+      "id": "AJ-0003",
+      "format": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 194125,
+      "sha256": "49059c0320853f1321ac133ffc37b5741be606874ce1c850b87d42d42065e4ec"
+    },
+    {
+      "id": "AJ-0003",
+      "format": "square",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 157015,
+      "sha256": "cac330286cb5f2fbd49759f82bbd2c22773899edb5886f4464c4b744c1413b86"
+    },
+    {
+      "id": "AJ-0003",
+      "format": "story",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 280378,
+      "sha256": "b93e4bf41a25a8f9c81a8d45b9b4525a14da2376d8bd93dc2df6971fa771fd0a"
+    },
+    {
+      "id": "AJ-0003",
+      "format": "pin",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 211721,
+      "sha256": "32c58d868149d8281d8895590b1599af540fd3963976a7eaca038a88b63df911"
+    },
+    {
+      "id": "AJ-0003",
+      "format": "landscape",
+      "width": 1200,
+      "height": 630,
+      "bytes": 111808,
+      "sha256": "2e97dda089a78fe04ccd8d6a8b373e9721611525e6c1080731fd1b1586678dbd"
+    },
+    {
+      "id": "AJ-0004",
+      "format": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 254778,
+      "sha256": "5601496392de6f0c37ef698fc224ba966faae64078d5dea5192e2875df590742"
+    },
+    {
+      "id": "AJ-0004",
+      "format": "square",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 198241,
+      "sha256": "fa8c43c4c971df059062e01c006abc59b6b237f5ff22da57045b74442a1c5d20"
+    },
+    {
+      "id": "AJ-0004",
+      "format": "story",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 262649,
+      "sha256": "5267e8aec6818da37ebe637386fccb66ec2c18c7615691b026036e3a757ccf3f"
+    },
+    {
+      "id": "AJ-0004",
+      "format": "pin",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 227349,
+      "sha256": "8e5045bc5c80bbccdc7d6ca3a21a05345784f200c3b10520a14cc265ffc8f291"
+    },
+    {
+      "id": "AJ-0004",
+      "format": "landscape",
+      "width": 1200,
+      "height": 630,
+      "bytes": 119588,
+      "sha256": "2acad00e1f431941f6c52aded837e77e50796728aa26a2abe909b247bed97bc7"
+    },
+    {
+      "id": "AJ-0005",
+      "format": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 258755,
+      "sha256": "cc0077f0a8a1a4abd39dff5115711e90fa940c909621541193372e6fab32ea10"
+    },
+    {
+      "id": "AJ-0005",
+      "format": "square",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 203796,
+      "sha256": "4bd6f3e3c28d2147249b8b7d22483267541af719374edd40abd4430949cc3ed9"
+    },
+    {
+      "id": "AJ-0005",
+      "format": "story",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 266267,
+      "sha256": "1f55a754b393c38b9d96cb24d4be1e724f5d656a9411a426eb8d7253c5e72b87"
+    },
+    {
+      "id": "AJ-0005",
+      "format": "pin",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 232225,
+      "sha256": "aeed1c15c3f118939dc456a600e038880fd399480896d06356afcf488df5202a"
+    },
+    {
+      "id": "AJ-0005",
+      "format": "landscape",
+      "width": 1200,
+      "height": 630,
+      "bytes": 124098,
+      "sha256": "5c3ac0662e39286fc63bd127703ead39a7b818b8b73b320286e9c19d5923b1e5"
+    }
+  ]
+}

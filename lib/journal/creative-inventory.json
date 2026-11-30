@@ -1,0 +1,34 @@
+{
+  "edition": "R02",
+  "generatedAt": "2026-11-29T23:51:27.428Z",
+  "proofs": 125,
+  "concepts": 5,
+  "formats": 5,
+  "articles": [
+    {
+      "id": "AJ-0001",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0002",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0003",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0004",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0005",
+      "proofs": 25,
+      "approved": false
+    }
+  ]
+}

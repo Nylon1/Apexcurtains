@@ -1,0 +1,113 @@
+{
+  "reviewDate": "2026-11-29",
+  "method": "Read-only query of published advice_posts. No CMS rows changed.",
+  "publishedRecords": 13,
+  "activePublicRoutes": 10,
+  "records": [
+    {
+      "slug": "best-curtain-heading-for-apex-windows-wave-vs-pinch-pleat",
+      "title": "Best Curtain Heading for Apex Windows (Wave vs Pinch Pleat)",
+      "category": "Style",
+      "wordCount": 144,
+      "updatedAt": "2026-03-23 21:11:49.673+00",
+      "status": "Retain existing article; link or differentiate",
+      "technicalGap": "Broad wave recommendations do not establish the operating geometry. Retain the existing URL, withhold endorsement from the new collection and obtain a separate technical review."
+    },
+    {
+      "slug": "best-curtains-for-apex-windows-expert-guide",
+      "title": "Best Curtains for Apex Windows (Expert Guide)",
+      "category": "Style",
+      "wordCount": 1140,
+      "updatedAt": "2026-03-18 18:00:05.553+00",
+      "status": "Existing redirect retained"
+    },
+    {
+      "slug": "best-curtains-for-apex-windows-styles-that-actually-work",
+      "title": "Choosing a curtain style for an apex window",
+      "category": "Style",
+      "wordCount": 176,
+      "updatedAt": "2026-11-27 14:00:20.366688+00",
+      "status": "Reuse established URL for apex editorial"
+    },
+    {
+      "slug": "can-you-put-curtains-on-angled-windows",
+      "title": "Can You Put Curtains on Angled Windows?",
+      "category": "Tracks",
+      "wordCount": 840,
+      "updatedAt": "2026-03-19 03:56:07.869+00",
+      "status": "Existing redirect retained"
+    },
+    {
+      "slug": "how-much-do-apex-window-curtains-cost-in-the-uk-full-2026-pricing-guide",
+      "title": "What determines the cost of apex window curtains?",
+      "category": "Tracks",
+      "wordCount": 187,
+      "updatedAt": "2026-11-27 14:00:20.366688+00",
+      "status": "Retain existing article; link or differentiate"
+    },
+    {
+      "slug": "how-to-measure-apex-windows-for-curtains",
+      "title": "How to Measure Apex Windows for Curtains",
+      "category": "Measuring",
+      "wordCount": 1464,
+      "updatedAt": "2026-08-23 10:31:32.942+00",
+      "status": "Retain existing article; link or differentiate"
+    },
+    {
+      "slug": "how-to-measure-for-apex-curtains",
+      "title": "How to Measure for Apex Curtains",
+      "category": "Measuring",
+      "wordCount": 1140,
+      "updatedAt": "2026-03-18 17:50:03.998+00",
+      "status": "Retain existing article; link or differentiate"
+    },
+    {
+      "slug": "should-apex-window-curtains-go-to-the-floor",
+      "title": "Should Apex Window Curtains Go to the Floor?",
+      "category": "Style",
+      "wordCount": 815,
+      "updatedAt": "2026-08-23 10:38:40.082+00",
+      "status": "Retain existing article; link or differentiate"
+    },
+    {
+      "slug": "the-challenge-of-making-curtains-for-apex-windows",
+      "title": "The Challenge of Making Curtains for Apex Windows",
+      "category": "General",
+      "wordCount": 2400,
+      "updatedAt": "2026-04-27 15:47:12.231+00",
+      "status": "Retain existing article; link or differentiate"
+    },
+    {
+      "slug": "what-curtain-track-is-best-for-apex-windows",
+      "title": "What Curtain Track is Best for Apex Windows?",
+      "category": "Tracks",
+      "wordCount": 512,
+      "updatedAt": "2026-03-19 03:49:43.253+00",
+      "status": "Existing redirect retained"
+    },
+    {
+      "slug": "why-apex-windows-are-becoming-popular-in-2026",
+      "title": "Why Apex Windows Are Becoming Popular in 2026",
+      "category": "General",
+      "wordCount": 482,
+      "updatedAt": "2026-06-07 17:18:46.634+00",
+      "status": "Retain existing article; link or differentiate"
+    },
+    {
+      "slug": "why-curtains-are-a-great-solution-for-barn-conversions",
+      "title": "Why Curtains Are a Great Solution for Barn Conversions",
+      "category": "Barn Conversions",
+      "wordCount": 447,
+      "updatedAt": "2026-04-15 18:56:44.952+00",
+      "status": "Retain existing article; link or differentiate"
+    },
+    {
+      "slug": "why-most-apex-curtain-installations-fail-and-how-to-get-it-right-first-time",
+      "title": "What to check before an apex curtain installation",
+      "category": "Installation",
+      "wordCount": 153,
+      "updatedAt": "2026-11-27 14:00:20.366688+00",
+      "status": "Retain existing article; link or differentiate"
+    }
+  ]
+}

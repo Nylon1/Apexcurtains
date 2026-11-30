@@ -2,6 +2,9 @@ import { legacyAdviceDestinations, reviewedAdvice } from "@/lib/advice-editorial
 import AdvicePageClient from "@/components/advice/AdvicePageClient";
 import { createClient } from "@/lib/supabase/server";
 import type { AdvicePost } from "@/lib/advice-posts";
+import { withJournalEditions, COLLECTION_SLUG } from "@/lib/journal/content";
+import { DressingCollectionPromo } from "@/components/advice/dressing/DressingConnections";
+import {suppressedJournalSlugs} from "@/lib/journal/cms";
 
 export const revalidate = 60;
 
@@ -36,7 +39,7 @@ export default async function AdvicePage() {
     console.error("Supabase error:", error);
   }
 
-  const posts: AdvicePost[] = ((data || []) as AdvicePostRow[]).filter(post => post.slug && !legacyAdviceDestinations[post.slug]).map(reviewedAdvice).map((item) => ({
+  const posts: AdvicePost[] = withJournalEditions(((data || []) as AdvicePostRow[]).filter(post => post.slug && !legacyAdviceDestinations[post.slug]).map(reviewedAdvice),await suppressedJournalSlugs()).filter(post => post.slug !== COLLECTION_SLUG).map((item) => ({
     id: String(item.id),
     title: item.title || "",
     slug: item.slug || "",
@@ -50,9 +53,8 @@ export default async function AdvicePage() {
     meta_description: item.meta_description || "",
     focus_keyword: item.focus_keyword || "",
     related_service: item.related_service || "",
-    published_at: item.published_at || "",
     updated_at: item.updated_at || "",
   }));
 
-  return <AdvicePageClient posts={posts} />;
+  return <AdvicePageClient posts={posts} collectionFeature={<DressingCollectionPromo />} />;
 }

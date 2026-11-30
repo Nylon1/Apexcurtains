@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ks",
+    "title": "Forest KS brochure - September 2026",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+    "resolvedUrl": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+    "status": 200,
+    "contentType": "application/pdf",
+    "sha256": "af923c0c3712c08ca78b3ae48d26f590a0d9a7c8339a682df3bed0b6d947d357",
+    "bytes": 1085743,
+    "checked": "2026-11-29",
+    "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+  },
+  {
+    "id": "cs",
+    "title": "Forest CS brochure - July 2026",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+    "resolvedUrl": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+    "status": 200,
+    "contentType": "application/pdf",
+    "sha256": "f3c864774529c2f2a3603cdfdf09e5558eee5165ebd179dd366b571b206c968f",
+    "bytes": 1048186,
+    "checked": "2026-11-29",
+    "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+  },
+  {
+    "id": "shuttle",
+    "title": "Forest Shuttle Series / FMS - November 2026",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+    "resolvedUrl": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+    "status": 200,
+    "contentType": "application/pdf",
+    "sha256": "27291a5e22393968c09b25d230d19af5a799ca7faa1b1c6d2808669ca868c753",
+    "bytes": 5267987,
+    "checked": "2026-11-29",
+    "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+  },
+  {
+    "id": "fabric-height",
+    "title": "Forest curtain-height chart - October 2026 file / BR0024EN_280526",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2532_FOREST_Curtainheight%20Chart_ENG_161026_WEB.pdf",
+    "resolvedUrl": "https://www.forestgroup.com/user_files/download_files/download_2532_FOREST_Curtainheight%20Chart_ENG_161026_WEB.pdf",
+    "status": 200,
+    "contentType": "application/pdf",
+    "sha256": "22d15ff9fca28568dbd6ab5c4ac58e7a39f5913c1c81b638116f7092174148f4",
+    "bytes": 3238456,
+    "checked": "2026-11-29",
+    "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+  },
+  {
+    "id": "fes",
+    "title": "Forest Wave System",
+    "url": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+    "resolvedUrl": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "sha256": "c3849ad3951ec7b8082b0c7ee303a417c593344f47652ae797858edb906dda37",
+    "bytes": 92423,
+    "checked": "2026-11-29",
+    "basis": "Compatible wave hardware and horizontally curved tracks. Not an approval for operation on a slope or vertical arch."
+  },
+  {
+    "id": "pt",
+    "title": "Prestigious Textiles: fabric and lining guidance",
+    "url": "https://www.prestigious.co.uk/faqs/",
+    "resolvedUrl": "https://www.prestigious.co.uk/faqs/",
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "sha256": "4c1161fadfa20167aa12b2854d5243fe9309fe402f5f046ffbf5c4da30877866",
+    "bytes": 321429,
+    "checked": "2026-11-29",
+    "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+  }
+]

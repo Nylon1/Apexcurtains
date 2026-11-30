@@ -1,0 +1,99 @@
+{
+  "article": "AJ-0001",
+  "edition": "R02",
+  "status": "Review proof, not an approved publication payload",
+  "concepts": {
+    "cover": {
+      "name": "Luxury editorial cover",
+      "purpose": "An immersive photograph and a strong editorial invitation."
+    },
+    "education": {
+      "name": "Educational visual poster",
+      "purpose": "Three useful decisions, supported by a large window photograph."
+    },
+    "comparison": {
+      "name": "Curtain styling comparison",
+      "purpose": "The same architectural setting, open and closed, with explicit coverage limits."
+    },
+    "detail": {
+      "name": "Architectural and fabric detail study",
+      "purpose": "A real curtain detail and a labelled supplier texture reference."
+    },
+    "question": {
+      "name": "Question-led discovery",
+      "purpose": "A specific reader question, a clear image and a reason to read."
+    }
+  },
+  "formats": {
+    "portrait": {
+      "name": "Portrait post",
+      "width": 1080,
+      "height": 1350
+    },
+    "square": {
+      "name": "Square post",
+      "width": 1080,
+      "height": 1080
+    },
+    "story": {
+      "name": "Story and vertical title card",
+      "width": 1080,
+      "height": 1920
+    },
+    "pin": {
+      "name": "Pinterest pin",
+      "width": 1000,
+      "height": 1500
+    },
+    "landscape": {
+      "name": "Landscape link preview",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "hero": {
+    "src": "/projects/portfolio/jesmond-2.webp",
+    "width": 960,
+    "height": 1280,
+    "alt": "Genuine Jesmond installation with shaped outer curtains and a separate level voile layer",
+    "kind": "genuine",
+    "caption": "Jesmond. Genuine Apex installation.",
+    "project": "jesmond"
+  },
+  "detail": {
+    "src": "/projects/portfolio/jesmond-detail-3.webp",
+    "width": 1500,
+    "height": 2000,
+    "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+    "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+    "kind": "genuine",
+    "href": "/gallery/jesmond",
+    "focus": [
+      0.68,
+      0.38
+    ]
+  },
+  "materialRoom": {
+    "src": "/projects/portfolio/jesmond-1.webp",
+    "width": 960,
+    "height": 1280,
+    "alt": "Jesmond's genuine shaped outer curtains with the lower voile partly drawn",
+    "caption": "Jesmond. Genuine Apex photograph of the independent lower voile, partly drawn. The upper triangle remains visible.",
+    "kind": "genuine",
+    "href": "/gallery/jesmond"
+  },
+  "fabric": {
+    "name": "Linen",
+    "reference": "7154/031",
+    "image": "/fabrics/oslo/linen.jpg",
+    "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-linen/",
+    "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-031%20oslo%20linen.jpg"
+  },
+  "study": {
+    "src": "/journal/r02/apex-study.webp",
+    "kind": "AI-generated concept",
+    "limitations": "Illustrative, not an Apex installation, measured drawing or approved engineering design. Minor generated details may vary."
+  },
+  "rights": "Existing website use does not establish every social reuse permission. Review actual media rights and the selected channel before publication.",
+  "publication": "No publication authorised. No account connected. No business storage activated."
+}

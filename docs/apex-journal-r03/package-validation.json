@@ -1,0 +1,702 @@
+[
+  {
+    "article": "AJ-0006",
+    "concept": "cover",
+    "file": "AJ-0006-cover-R03.zip",
+    "bytes": 1097326,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0006",
+    "concept": "education",
+    "file": "AJ-0006-education-R03.zip",
+    "bytes": 1099390,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0006",
+    "concept": "comparison",
+    "file": "AJ-0006-comparison-R03.zip",
+    "bytes": 1018369,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0006",
+    "concept": "detail",
+    "file": "AJ-0006-detail-R03.zip",
+    "bytes": 1244535,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0006",
+    "concept": "question",
+    "file": "AJ-0006-question-R03.zip",
+    "bytes": 1230622,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0007",
+    "concept": "cover",
+    "file": "AJ-0007-cover-R03.zip",
+    "bytes": 1254820,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0007",
+    "concept": "education",
+    "file": "AJ-0007-education-R03.zip",
+    "bytes": 1178475,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0007",
+    "concept": "comparison",
+    "file": "AJ-0007-comparison-R03.zip",
+    "bytes": 1042034,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0007",
+    "concept": "detail",
+    "file": "AJ-0007-detail-R03.zip",
+    "bytes": 1255840,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0007",
+    "concept": "question",
+    "file": "AJ-0007-question-R03.zip",
+    "bytes": 1395582,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0008",
+    "concept": "cover",
+    "file": "AJ-0008-cover-R03.zip",
+    "bytes": 1300338,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0008",
+    "concept": "education",
+    "file": "AJ-0008-education-R03.zip",
+    "bytes": 1305382,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0008",
+    "concept": "comparison",
+    "file": "AJ-0008-comparison-R03.zip",
+    "bytes": 1197264,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0008",
+    "concept": "detail",
+    "file": "AJ-0008-detail-R03.zip",
+    "bytes": 1064508,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0008",
+    "concept": "question",
+    "file": "AJ-0008-question-R03.zip",
+    "bytes": 1350336,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0009",
+    "concept": "cover",
+    "file": "AJ-0009-cover-R03.zip",
+    "bytes": 1433872,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0009",
+    "concept": "education",
+    "file": "AJ-0009-education-R03.zip",
+    "bytes": 1132938,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0009",
+    "concept": "comparison",
+    "file": "AJ-0009-comparison-R03.zip",
+    "bytes": 1032204,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0009",
+    "concept": "detail",
+    "file": "AJ-0009-detail-R03.zip",
+    "bytes": 1260372,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0009",
+    "concept": "question",
+    "file": "AJ-0009-question-R03.zip",
+    "bytes": 1469900,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0010",
+    "concept": "cover",
+    "file": "AJ-0010-cover-R03.zip",
+    "bytes": 1250312,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0010",
+    "concept": "education",
+    "file": "AJ-0010-education-R03.zip",
+    "bytes": 1149077,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0010",
+    "concept": "comparison",
+    "file": "AJ-0010-comparison-R03.zip",
+    "bytes": 1045969,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0010",
+    "concept": "detail",
+    "file": "AJ-0010-detail-R03.zip",
+    "bytes": 1025780,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0010",
+    "concept": "question",
+    "file": "AJ-0010-question-R03.zip",
+    "bytes": 1325202,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0011",
+    "concept": "cover",
+    "file": "AJ-0011-cover-R03.zip",
+    "bytes": 1306082,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0011",
+    "concept": "education",
+    "file": "AJ-0011-education-R03.zip",
+    "bytes": 1250471,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0011",
+    "concept": "comparison",
+    "file": "AJ-0011-comparison-R03.zip",
+    "bytes": 1149357,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0011",
+    "concept": "detail",
+    "file": "AJ-0011-detail-R03.zip",
+    "bytes": 1062916,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0011",
+    "concept": "question",
+    "file": "AJ-0011-question-R03.zip",
+    "bytes": 1374589,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0012",
+    "concept": "cover",
+    "file": "AJ-0012-cover-R03.zip",
+    "bytes": 1394102,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0012",
+    "concept": "education",
+    "file": "AJ-0012-education-R03.zip",
+    "bytes": 1260151,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0012",
+    "concept": "comparison",
+    "file": "AJ-0012-comparison-R03.zip",
+    "bytes": 1112623,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0012",
+    "concept": "detail",
+    "file": "AJ-0012-detail-R03.zip",
+    "bytes": 1272260,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0012",
+    "concept": "question",
+    "file": "AJ-0012-question-R03.zip",
+    "bytes": 1379981,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0013",
+    "concept": "cover",
+    "file": "AJ-0013-cover-R03.zip",
+    "bytes": 1614086,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0013",
+    "concept": "education",
+    "file": "AJ-0013-education-R03.zip",
+    "bytes": 1103076,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0013",
+    "concept": "comparison",
+    "file": "AJ-0013-comparison-R03.zip",
+    "bytes": 1035945,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0013",
+    "concept": "detail",
+    "file": "AJ-0013-detail-R03.zip",
+    "bytes": 1262761,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0013",
+    "concept": "question",
+    "file": "AJ-0013-question-R03.zip",
+    "bytes": 1709123,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0014",
+    "concept": "cover",
+    "file": "AJ-0014-cover-R03.zip",
+    "bytes": 1461240,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0014",
+    "concept": "education",
+    "file": "AJ-0014-education-R03.zip",
+    "bytes": 1161008,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0014",
+    "concept": "comparison",
+    "file": "AJ-0014-comparison-R03.zip",
+    "bytes": 1054034,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0014",
+    "concept": "detail",
+    "file": "AJ-0014-detail-R03.zip",
+    "bytes": 1057775,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0014",
+    "concept": "question",
+    "file": "AJ-0014-question-R03.zip",
+    "bytes": 1501278,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0015",
+    "concept": "cover",
+    "file": "AJ-0015-cover-R03.zip",
+    "bytes": 1416884,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0015",
+    "concept": "education",
+    "file": "AJ-0015-education-R03.zip",
+    "bytes": 1250776,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0015",
+    "concept": "comparison",
+    "file": "AJ-0015-comparison-R03.zip",
+    "bytes": 1182965,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0015",
+    "concept": "detail",
+    "file": "AJ-0015-detail-R03.zip",
+    "bytes": 1231788,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0015",
+    "concept": "question",
+    "file": "AJ-0015-question-R03.zip",
+    "bytes": 1492590,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0016",
+    "concept": "cover",
+    "file": "AJ-0016-cover-R03.zip",
+    "bytes": 1673655,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0016",
+    "concept": "education",
+    "file": "AJ-0016-education-R03.zip",
+    "bytes": 1314366,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0016",
+    "concept": "comparison",
+    "file": "AJ-0016-comparison-R03.zip",
+    "bytes": 1188976,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0016",
+    "concept": "detail",
+    "file": "AJ-0016-detail-R03.zip",
+    "bytes": 1233753,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0016",
+    "concept": "question",
+    "file": "AJ-0016-question-R03.zip",
+    "bytes": 1681495,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0017",
+    "concept": "cover",
+    "file": "AJ-0017-cover-R03.zip",
+    "bytes": 1366178,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0017",
+    "concept": "education",
+    "file": "AJ-0017-education-R03.zip",
+    "bytes": 1037567,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0017",
+    "concept": "comparison",
+    "file": "AJ-0017-comparison-R03.zip",
+    "bytes": 959161,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0017",
+    "concept": "detail",
+    "file": "AJ-0017-detail-R03.zip",
+    "bytes": 1276415,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0017",
+    "concept": "question",
+    "file": "AJ-0017-question-R03.zip",
+    "bytes": 1481345,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0018",
+    "concept": "cover",
+    "file": "AJ-0018-cover-R03.zip",
+    "bytes": 1366726,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0018",
+    "concept": "education",
+    "file": "AJ-0018-education-R03.zip",
+    "bytes": 1216408,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0018",
+    "concept": "comparison",
+    "file": "AJ-0018-comparison-R03.zip",
+    "bytes": 1075812,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0018",
+    "concept": "detail",
+    "file": "AJ-0018-detail-R03.zip",
+    "bytes": 1065818,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0018",
+    "concept": "question",
+    "file": "AJ-0018-question-R03.zip",
+    "bytes": 1422305,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0019",
+    "concept": "cover",
+    "file": "AJ-0019-cover-R03.zip",
+    "bytes": 1610558,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0019",
+    "concept": "education",
+    "file": "AJ-0019-education-R03.zip",
+    "bytes": 1206483,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0019",
+    "concept": "comparison",
+    "file": "AJ-0019-comparison-R03.zip",
+    "bytes": 1071092,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0019",
+    "concept": "detail",
+    "file": "AJ-0019-detail-R03.zip",
+    "bytes": 1244674,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0019",
+    "concept": "question",
+    "file": "AJ-0019-question-R03.zip",
+    "bytes": 1684585,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0020",
+    "concept": "cover",
+    "file": "AJ-0020-cover-R03.zip",
+    "bytes": 1579078,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0020",
+    "concept": "education",
+    "file": "AJ-0020-education-R03.zip",
+    "bytes": 1317412,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0020",
+    "concept": "comparison",
+    "file": "AJ-0020-comparison-R03.zip",
+    "bytes": 1239255,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0020",
+    "concept": "detail",
+    "file": "AJ-0020-detail-R03.zip",
+    "bytes": 1077321,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0020",
+    "concept": "question",
+    "file": "AJ-0020-question-R03.zip",
+    "bytes": 1649247,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0021",
+    "concept": "cover",
+    "file": "AJ-0021-cover-R03.zip",
+    "bytes": 1807392,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0021",
+    "concept": "education",
+    "file": "AJ-0021-education-R03.zip",
+    "bytes": 1321879,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0021",
+    "concept": "comparison",
+    "file": "AJ-0021-comparison-R03.zip",
+    "bytes": 1240376,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0021",
+    "concept": "detail",
+    "file": "AJ-0021-detail-R03.zip",
+    "bytes": 1234482,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0021",
+    "concept": "question",
+    "file": "AJ-0021-question-R03.zip",
+    "bytes": 1813933,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0022",
+    "concept": "cover",
+    "file": "AJ-0022-cover-R03.zip",
+    "bytes": 1715857,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0022",
+    "concept": "education",
+    "file": "AJ-0022-education-R03.zip",
+    "bytes": 1229587,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0022",
+    "concept": "comparison",
+    "file": "AJ-0022-comparison-R03.zip",
+    "bytes": 1102018,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0022",
+    "concept": "detail",
+    "file": "AJ-0022-detail-R03.zip",
+    "bytes": 1249148,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0022",
+    "concept": "question",
+    "file": "AJ-0022-question-R03.zip",
+    "bytes": 1809767,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0023",
+    "concept": "cover",
+    "file": "AJ-0023-cover-R03.zip",
+    "bytes": 1454709,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0023",
+    "concept": "education",
+    "file": "AJ-0023-education-R03.zip",
+    "bytes": 1104225,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0023",
+    "concept": "comparison",
+    "file": "AJ-0023-comparison-R03.zip",
+    "bytes": 994965,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0023",
+    "concept": "detail",
+    "file": "AJ-0023-detail-R03.zip",
+    "bytes": 1052501,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0023",
+    "concept": "question",
+    "file": "AJ-0023-question-R03.zip",
+    "bytes": 1483548,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0024",
+    "concept": "cover",
+    "file": "AJ-0024-cover-R03.zip",
+    "bytes": 1466867,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0024",
+    "concept": "education",
+    "file": "AJ-0024-education-R03.zip",
+    "bytes": 1086029,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0024",
+    "concept": "comparison",
+    "file": "AJ-0024-comparison-R03.zip",
+    "bytes": 990677,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0024",
+    "concept": "detail",
+    "file": "AJ-0024-detail-R03.zip",
+    "bytes": 1265020,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0024",
+    "concept": "question",
+    "file": "AJ-0024-question-R03.zip",
+    "bytes": 1546605,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0025",
+    "concept": "cover",
+    "file": "AJ-0025-cover-R03.zip",
+    "bytes": 1510317,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0025",
+    "concept": "education",
+    "file": "AJ-0025-education-R03.zip",
+    "bytes": 1202923,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0025",
+    "concept": "comparison",
+    "file": "AJ-0025-comparison-R03.zip",
+    "bytes": 1080952,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0025",
+    "concept": "detail",
+    "file": "AJ-0025-detail-R03.zip",
+    "bytes": 1236353,
+    "entries": 9
+  },
+  {
+    "article": "AJ-0025",
+    "concept": "question",
+    "file": "AJ-0025-question-R03.zip",
+    "bytes": 1591737,
+    "entries": 9
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "article": "AJ-0006",
+  "hero": {
+    "src": "/journal/r03/triangular-hero.webp",
+    "width": 1200,
+    "height": 1200,
+    "kind": "concept",
+    "alt": "Illustrative triangular interior with curtains; not an Apex installation",
+    "caption": "AI-generated architectural concept. Not an Apex installation."
+  },
+  "detail": {
+    "src": "/projects/portfolio/hemel-hempstead-5.webp",
+    "width": 1500,
+    "height": 2000,
+    "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+    "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+    "kind": "genuine",
+    "href": "/gallery/hemel-hempstead",
+    "focus": [
+      0.58,
+      0.4
+    ]
+  },
+  "material": {
+    "src": "/projects/portfolio/jesmond-1.webp",
+    "width": 960,
+    "height": 1280,
+    "alt": "Jesmond's genuine shaped outer curtains with the lower voile partly drawn",
+    "caption": "Jesmond. Genuine Apex photograph of the independent lower voile, partly drawn. The upper triangle remains visible.",
+    "kind": "genuine",
+    "href": "/gallery/jesmond"
+  },
+  "fabric": {
+    "name": "Linen",
+    "reference": "7154/031",
+    "image": "/fabrics/oslo/linen.jpg",
+    "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-linen/",
+    "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-031%20oslo%20linen.jpg"
+  },
+  "study": {
+    "src": "/journal/r03/triangular-study.webp",
+    "kind": "AI-generated concept",
+    "sha256": "b535fe18121b33f2cffc2463befd430d0177f189d00db5cd2a60cf76bf5b9150",
+    "bytes": 178306,
+    "coverage": [
+      {
+        "id": "open",
+        "label": "Open arrangement",
+        "title": "The open view and resting cloth",
+        "note": "A level route above the high corner exposes the triangle between parked rectangular curtains. Wall space and support above that corner are assumptions to assess."
+      },
+      {
+        "id": "day",
+        "label": "Daytime layer",
+        "title": "The independent daytime layer",
+        "note": "A separate rectangular voile covers the triangle and adjacent wall area. The sloping glazing remains visible through this illustrative layer; actual privacy must be checked."
+      },
+      {
+        "id": "evening",
+        "label": "Evening coverage",
+        "title": "The agreed evening envelope",
+        "note": "A rectangular lined curtain closes from the same level route. It covers the triangle and wall above the low corner. The heading does not travel on the diagonal."
+      }
+    ],
+    "limitations": "Level route above high corner is conditional on headroom and support. No sloping travel or motor capability is inferred."
+  },
+  "edition": "R03",
+  "concepts": {
+    "cover": {
+      "name": "Luxury editorial cover",
+      "purpose": "An immersive photograph and a strong editorial invitation."
+    },
+    "education": {
+      "name": "Educational visual poster",
+      "purpose": "Three useful decisions, supported by a large window photograph."
+    },
+    "comparison": {
+      "name": "Curtain styling comparison",
+      "purpose": "The same architectural setting, open and closed, with explicit coverage limits."
+    },
+    "detail": {
+      "name": "Architectural and fabric detail study",
+      "purpose": "A real curtain detail and a labelled supplier texture reference."
+    },
+    "question": {
+      "name": "Question-led discovery",
+      "purpose": "A specific reader question, a clear image and a reason to read."
+    }
+  },
+  "formats": {
+    "portrait": {
+      "name": "Portrait post",
+      "width": 1080,
+      "height": 1350
+    },
+    "square": {
+      "name": "Square post",
+      "width": 1080,
+      "height": 1080
+    },
+    "story": {
+      "name": "Story and vertical title card",
+      "width": 1080,
+      "height": 1920
+    },
+    "pin": {
+      "name": "Pinterest pin",
+      "width": 1000,
+      "height": 1500
+    },
+    "landscape": {
+      "name": "Landscape link preview",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "status": "Review proofs only. No technical, editorial, media-rights or publication approval recorded.",
+  "publication": "Disabled. No CMS write, business storage activation or social connection.",
+  "scope": "Existing genuine project evidence is referenced, never relabelled as this window category. Supplier swatches do not identify installed fabric. Story JPEGs are still cards, not videos."
+}

@@ -1,0 +1,121 @@
+{
+  "article": "AJ-0015",
+  "hero": {
+    "src": "/architectural-windows/clerestory-concept.webp",
+    "width": 1536,
+    "height": 1024,
+    "kind": "concept",
+    "alt": "Illustrative clerestory interior with curtains; not an Apex installation",
+    "caption": "AI-generated architectural concept. Not an Apex installation.",
+    "concept": "clerestory"
+  },
+  "detail": {
+    "src": "/projects/portfolio/hemel-hempstead-5.webp",
+    "width": 1500,
+    "height": 2000,
+    "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+    "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+    "kind": "genuine",
+    "href": "/gallery/hemel-hempstead",
+    "focus": [
+      0.58,
+      0.4
+    ]
+  },
+  "material": {
+    "src": "/projects/portfolio/twilight-1.webp",
+    "width": 720,
+    "height": 1280,
+    "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+    "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+    "kind": "genuine",
+    "href": "/gallery/twilight"
+  },
+  "fabric": {
+    "name": "Linen",
+    "reference": "7154/031",
+    "image": "/fabrics/oslo/linen.jpg",
+    "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-linen/",
+    "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-031%20oslo%20linen.jpg"
+  },
+  "study": {
+    "src": "/journal/r03/clerestory-study.webp",
+    "kind": "AI-generated concept",
+    "sha256": "0fa5edccf6ca8d77c83dbfeeefedd2554b17ef3bfbe00a8e3825aafd3f3c262b",
+    "bytes": 265114,
+    "coverage": [
+      {
+        "id": "open",
+        "label": "Open arrangement",
+        "title": "The open view and resting cloth",
+        "note": "The high clerestory strip remains uncovered while curtains frame a separate lower garden opening on a level route beneath it."
+      },
+      {
+        "id": "day",
+        "label": "Daytime layer",
+        "title": "The independent daytime layer",
+        "note": "A voile filters only the lower rectangular opening. The high strip continues to admit light and remains outside the privacy envelope."
+      },
+      {
+        "id": "evening",
+        "label": "Evening coverage",
+        "title": "The agreed evening envelope",
+        "note": "Lined curtains close the lower opening only. The clerestory is still exposed, so full-room darkness or complete high-level privacy is not represented."
+      }
+    ],
+    "limitations": "No treatment of the high strip is illustrated. Lower lining cannot guarantee darkness, glare control or privacy at the upper glazing."
+  },
+  "edition": "R03",
+  "concepts": {
+    "cover": {
+      "name": "Luxury editorial cover",
+      "purpose": "An immersive photograph and a strong editorial invitation."
+    },
+    "education": {
+      "name": "Educational visual poster",
+      "purpose": "Three useful decisions, supported by a large window photograph."
+    },
+    "comparison": {
+      "name": "Curtain styling comparison",
+      "purpose": "The same architectural setting, open and closed, with explicit coverage limits."
+    },
+    "detail": {
+      "name": "Architectural and fabric detail study",
+      "purpose": "A real curtain detail and a labelled supplier texture reference."
+    },
+    "question": {
+      "name": "Question-led discovery",
+      "purpose": "A specific reader question, a clear image and a reason to read."
+    }
+  },
+  "formats": {
+    "portrait": {
+      "name": "Portrait post",
+      "width": 1080,
+      "height": 1350
+    },
+    "square": {
+      "name": "Square post",
+      "width": 1080,
+      "height": 1080
+    },
+    "story": {
+      "name": "Story and vertical title card",
+      "width": 1080,
+      "height": 1920
+    },
+    "pin": {
+      "name": "Pinterest pin",
+      "width": 1000,
+      "height": 1500
+    },
+    "landscape": {
+      "name": "Landscape link preview",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "status": "Review proofs only. No technical, editorial, media-rights or publication approval recorded.",
+  "publication": "Disabled. No CMS write, business storage activation or social connection.",
+  "scope": "Existing genuine project evidence is referenced, never relabelled as this window category. Supplier swatches do not identify installed fabric. Story JPEGs are still cards, not videos."
+}

@@ -1,5 +1,6 @@
 import sharp from "sharp";
 import type { Resend } from "resend";
+import { journalContext } from "./journal/attribution";
 import { MAX_PROJECT_FILES, MAX_PROJECT_UPLOAD_BYTES, parseArchitecturalEnquiry, projectFields, projectTypes } from "./architectural-enquiry";
 
 class AttachmentError extends Error {}
@@ -50,6 +51,7 @@ export async function sendArchitecturalLead(resend: Resend, form: FormData, requ
   }
 
   const project = parsed.data;
+  const journal=journalContext(form.get("journalArticleId"),form.get("journalSource"));
   const projectType = projectTypes.find(({ value }) => value === project.type)!.label;
   const details = Object.entries(project)
     .filter(([key, value]) => key !== "type" && value)
@@ -65,6 +67,7 @@ export async function sendArchitecturalLead(resend: Resend, form: FormData, requ
     text: [
       projectType,
       ...details,
+      ...(journal?[`Journal journey reference: ${journal.articleRef}; selected source: ${journal.source}. Self-contained link context, not verified causal attribution.`]:[]),
       `\nProject attachments: ${attachments.length}`,
       "Treat drawings and other customer files as untrusted attachments.",
       "Preliminary enquiry. Dimensions, access and feasibility are subject to survey.",

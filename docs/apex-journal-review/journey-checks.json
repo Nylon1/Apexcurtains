@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-29",
+  "mobileWidth": 390,
+  "checks": [
+    "25-brief filter",
+    "rights and intent fields",
+    "role-specific review",
+    "publication review ordering",
+    "content revision invalidation",
+    "blocked planning",
+    "duplicate rejection",
+    "browser reload persistence",
+    "no external writes",
+    "cross-origin API rejection",
+    "unauthenticated API rejection",
+    "private admin redirect",
+    "allowlisted article and channel planner context",
+    "native comparisons without JavaScript"
+  ],
+  "passed": 14
+}

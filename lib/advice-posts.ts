@@ -1,4 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
+import { withJournalEditions } from "@/lib/journal/content";
+import { suppressedJournalSlugs } from "@/lib/journal/cms";
 
 export type AdvicePost = {
   id: string;
@@ -43,5 +45,5 @@ export async function getAdvicePosts(
     return [];
   }
 
-  return (data || []).filter((post) => !RETIRED_ADVICE_SLUGS.has(post.slug));
+  return withJournalEditions((data || []).filter((post) => !RETIRED_ADVICE_SLUGS.has(post.slug)),await suppressedJournalSlugs()) as AdvicePost[];
 }

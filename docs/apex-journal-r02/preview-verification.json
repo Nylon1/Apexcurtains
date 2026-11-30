@@ -1,0 +1,232 @@
+{
+  "base": "https://apexcurtains-43nc-9xscvon92-hamzas-projects-4ef62f35.vercel.app",
+  "checkedAt": "2026-11-30T00:03:24.272Z",
+  "articles": [
+    {
+      "article": "AJ-0001",
+      "status": 200,
+      "canonical": "https://www.apexcurtains.com/advice/best-curtains-for-apex-windows-styles-that-actually-work",
+      "xRobots": "noindex",
+      "keyboardComparison": true,
+      "brokenImages": 0,
+      "belowFoldPriority": "low",
+      "mobileOverflow": false
+    },
+    {
+      "article": "AJ-0002",
+      "status": 200,
+      "canonical": "https://www.apexcurtains.com/advice/styling-curtains-for-curved-windows",
+      "xRobots": "noindex",
+      "keyboardComparison": true,
+      "brokenImages": 0,
+      "belowFoldPriority": "low",
+      "mobileOverflow": false
+    },
+    {
+      "article": "AJ-0003",
+      "status": 200,
+      "canonical": "https://www.apexcurtains.com/advice/dressing-double-height-windows",
+      "xRobots": "noindex",
+      "keyboardComparison": true,
+      "brokenImages": 0,
+      "belowFoldPriority": "low",
+      "mobileOverflow": false
+    },
+    {
+      "article": "AJ-0004",
+      "status": 200,
+      "canonical": "https://www.apexcurtains.com/advice/styling-curtains-for-panoramic-windows",
+      "xRobots": "noindex",
+      "keyboardComparison": true,
+      "brokenImages": 0,
+      "belowFoldPriority": "low",
+      "mobileOverflow": false
+    },
+    {
+      "article": "AJ-0005",
+      "status": 200,
+      "canonical": "https://www.apexcurtains.com/advice/dressing-arched-windows-with-curtains",
+      "xRobots": "noindex",
+      "keyboardComparison": true,
+      "brokenImages": 0,
+      "belowFoldPriority": "low",
+      "mobileOverflow": false
+    }
+  ],
+  "packages": [
+    {
+      "article": "AJ-0001",
+      "concept": "cover",
+      "status": 200,
+      "bytes": 827946
+    },
+    {
+      "article": "AJ-0001",
+      "concept": "education",
+      "status": 200,
+      "bytes": 1199490
+    },
+    {
+      "article": "AJ-0001",
+      "concept": "comparison",
+      "status": 200,
+      "bytes": 1139740
+    },
+    {
+      "article": "AJ-0001",
+      "concept": "detail",
+      "status": 200,
+      "bytes": 1031978
+    },
+    {
+      "article": "AJ-0001",
+      "concept": "question",
+      "status": 200,
+      "bytes": 1165058
+    },
+    {
+      "article": "AJ-0002",
+      "concept": "cover",
+      "status": 200,
+      "bytes": 1363876
+    },
+    {
+      "article": "AJ-0002",
+      "concept": "education",
+      "status": 200,
+      "bytes": 1084363
+    },
+    {
+      "article": "AJ-0002",
+      "concept": "comparison",
+      "status": 200,
+      "bytes": 1010684
+    },
+    {
+      "article": "AJ-0002",
+      "concept": "detail",
+      "status": 200,
+      "bytes": 1234000
+    },
+    {
+      "article": "AJ-0002",
+      "concept": "question",
+      "status": 200,
+      "bytes": 1438521
+    },
+    {
+      "article": "AJ-0003",
+      "concept": "cover",
+      "status": 200,
+      "bytes": 1223755
+    },
+    {
+      "article": "AJ-0003",
+      "concept": "education",
+      "status": 200,
+      "bytes": 1227736
+    },
+    {
+      "article": "AJ-0003",
+      "concept": "comparison",
+      "status": 200,
+      "bytes": 1143984
+    },
+    {
+      "article": "AJ-0003",
+      "concept": "detail",
+      "status": 200,
+      "bytes": 1026918
+    },
+    {
+      "article": "AJ-0003",
+      "concept": "question",
+      "status": 200,
+      "bytes": 1260413
+    },
+    {
+      "article": "AJ-0004",
+      "concept": "cover",
+      "status": 200,
+      "bytes": 1306309
+    },
+    {
+      "article": "AJ-0004",
+      "concept": "education",
+      "status": 200,
+      "bytes": 1059450
+    },
+    {
+      "article": "AJ-0004",
+      "concept": "comparison",
+      "status": 200,
+      "bytes": 1022466
+    },
+    {
+      "article": "AJ-0004",
+      "concept": "detail",
+      "status": 200,
+      "bytes": 1228728
+    },
+    {
+      "article": "AJ-0004",
+      "concept": "question",
+      "status": 200,
+      "bytes": 1381573
+    },
+    {
+      "article": "AJ-0005",
+      "concept": "cover",
+      "status": 200,
+      "bytes": 1358686
+    },
+    {
+      "article": "AJ-0005",
+      "concept": "education",
+      "status": 200,
+      "bytes": 1118799
+    },
+    {
+      "article": "AJ-0005",
+      "concept": "comparison",
+      "status": 200,
+      "bytes": 1030270
+    },
+    {
+      "article": "AJ-0005",
+      "concept": "detail",
+      "status": 200,
+      "bytes": 1234651
+    },
+    {
+      "article": "AJ-0005",
+      "concept": "question",
+      "status": 200,
+      "bytes": 1420556
+    }
+  ],
+  "studio": [
+    {
+      "concept": "cover",
+      "source": "Alt text: Genuine Jesmond installation with shaped outer curtains and a separate level voile layer Jesmond. Genuine Apex installation. Some formats also include a separately labelled genuine Apex detail photograph. These are separate visual references."
+    },
+    {
+      "concept": "education",
+      "source": "Alt text: AI-generated apex room with the curtains open. Discussion points: Fixed drapes frame. Separate curtains move. Agree the exposed upper glazing. Release tiebacks before curtain operation. AI-generated styling concept. Three discussion points, not an Apex installation or installation specification."
+    },
+    {
+      "concept": "comparison",
+      "source": "Alt text: Open and closed curtain arrangements for apex glazing in the same AI-generated room. Only the lower level layer closes in this study. It does not provide full-height privacy or blackout. Full shaped coverage requires a separately assessed arrangement. AI-generated open and closed styling concepts in one illustrative setting. Not Apex installations, measured drawings or performance predictions."
+    },
+    {
+      "concept": "detail",
+      "source": "Alt text: Close view of the grouped folds and tieback on the shaped Jesmond curtain Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer. The supplier swatch is a separate reference, not identification of the installed fabric."
+    },
+    {
+      "concept": "question",
+      "source": "Alt text: Genuine Jesmond installation with shaped outer curtains and a separate level voile layer Jesmond. Genuine Apex installation. Some formats also include a separately labelled genuine Apex detail photograph. These are separate visual references."
+    }
+  ],
+  "errors": [],
+  "privateApiStatus": 401
+}

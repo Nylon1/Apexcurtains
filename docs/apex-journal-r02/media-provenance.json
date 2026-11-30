@@ -1,0 +1,235 @@
+[
+  {
+    "article": "AJ-0001",
+    "hero": {
+      "src": "/projects/portfolio/jesmond-2.webp",
+      "width": 960,
+      "height": 1280,
+      "alt": "Genuine Jesmond installation with shaped outer curtains and a separate level voile layer",
+      "kind": "genuine",
+      "caption": "Jesmond. Genuine Apex installation.",
+      "project": "jesmond"
+    },
+    "detail": {
+      "src": "/projects/portfolio/jesmond-detail-3.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+      "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond",
+      "focus": [
+        0.68,
+        0.38
+      ]
+    },
+    "materialRoom": {
+      "src": "/projects/portfolio/jesmond-1.webp",
+      "width": 960,
+      "height": 1280,
+      "alt": "Jesmond's genuine shaped outer curtains with the lower voile partly drawn",
+      "caption": "Jesmond. Genuine Apex photograph of the independent lower voile, partly drawn. The upper triangle remains visible.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond"
+    },
+    "fabric": {
+      "name": "Linen",
+      "reference": "7154/031",
+      "image": "/fabrics/oslo/linen.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-linen/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-031%20oslo%20linen.jpg"
+    },
+    "study": {
+      "src": "/journal/r02/apex-study.webp",
+      "bytes": 282836,
+      "kind": "AI-generated concept",
+      "sha256": "b2f66e50da4118b1afb8e68491404172b4eb043ed724a44e2255e1145e368548"
+    }
+  },
+  {
+    "article": "AJ-0002",
+    "hero": {
+      "src": "/architectural-windows/curved-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative curved glazed wall with separate curtains and voiles",
+      "kind": "concept",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "curved"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "materialRoom": {
+      "src": "/atelier-images/fabric-swatch-still-life.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+      "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+      "kind": "concept"
+    },
+    "fabric": {
+      "name": "Hemp",
+      "reference": "7154/179",
+      "image": "/fabrics/oslo/hemp.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-hemp/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-179%20oslo%20hemp.jpg"
+    },
+    "study": {
+      "src": "/journal/r02/curved-study.webp",
+      "bytes": 205994,
+      "kind": "AI-generated concept",
+      "sha256": "6139434f60d21b90bfa1903311b155cb24e09e89eb38761675f76cfca54e66f2"
+    }
+  },
+  {
+    "article": "AJ-0003",
+    "hero": {
+      "src": "/projects/tall-dining-room-curtains.jpg",
+      "width": 1085,
+      "height": 1280,
+      "alt": "Genuine Apex double-height dining room with curtains, a voile layer and an upper gallery",
+      "kind": "genuine",
+      "caption": "Double-height dining room. Genuine Apex installation.",
+      "project": "double-height-dining-room"
+    },
+    "detail": {
+      "src": "/projects/portfolio/jesmond-detail-3.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+      "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond",
+      "focus": [
+        0.68,
+        0.38
+      ]
+    },
+    "materialRoom": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Ivory",
+      "reference": "7154/007",
+      "image": "/fabrics/oslo/ivory.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-ivory/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-007%20oslo%20ivory.jpg"
+    },
+    "study": {
+      "src": "/journal/r02/double-height-study.webp",
+      "bytes": 235984,
+      "kind": "AI-generated concept",
+      "sha256": "04f9e90f72a2e001515fe775e8f32fb32e832aac4675f8426f33577815dd8de2"
+    }
+  },
+  {
+    "article": "AJ-0004",
+    "hero": {
+      "src": "/architectural-windows/panoramic-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative panoramic room with broad rectangular glazing and curtains at each end",
+      "kind": "concept",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "panoramic"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "materialRoom": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Sandstone",
+      "reference": "7154/510",
+      "image": "/fabrics/oslo/sandstone.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-sandstone/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-510%20oslo%20sandstone.jpg"
+    },
+    "study": {
+      "src": "/journal/r02/panoramic-study.webp",
+      "bytes": 206480,
+      "kind": "AI-generated concept",
+      "sha256": "79f93b0be8267d2b9466d68544147d9f4b9705c1fe022ac30d40a1178c3c46c2"
+    }
+  },
+  {
+    "article": "AJ-0005",
+    "hero": {
+      "src": "/architectural-windows/arched-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arched glazing with open curtains on a level track above the arch",
+      "kind": "concept",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "arched"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "materialRoom": {
+      "src": "/atelier-images/fabric-swatch-still-life.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+      "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+      "kind": "concept"
+    },
+    "fabric": {
+      "name": "Parchment",
+      "reference": "7154/022",
+      "image": "/fabrics/oslo/parchment.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-parchment/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-022%20oslo%20parchment.jpg"
+    },
+    "study": {
+      "src": "/journal/r02/arched-study.webp",
+      "bytes": 193210,
+      "kind": "AI-generated concept",
+      "sha256": "29d9758e3ed031c181697976cf45bc024009b7114ea31e5c28319213a6d91f27"
+    }
+  }
+]

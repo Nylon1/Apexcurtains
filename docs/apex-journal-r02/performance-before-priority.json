@@ -1,0 +1,785 @@
+{
+  "checkedAt": "2026-11-29T23:58:28.224Z",
+  "method": {
+    "browser": "Installed Chrome, headless",
+    "viewport": "390 x 844",
+    "dpr": 2,
+    "cpu": 4,
+    "latency": 150,
+    "downloadBitsPerSecond": 1600000,
+    "uploadBitsPerSecond": 750000,
+    "cache": "Cold HTTP cache, fresh context per navigation",
+    "duration": "Load plus 4.5 seconds, no scroll",
+    "limit": "Direct CDP throttling, not a physical phone, CrUX or Lighthouse simulated gate."
+  },
+  "summaries": [
+    {
+      "article": "AJ-0001",
+      "edition": "R01",
+      "runs": 3,
+      "lcpMedian": 3656,
+      "lcpRange": [
+        3656,
+        3796,
+        3416
+      ],
+      "clsMax": 0,
+      "transferMedian": 326050
+    },
+    {
+      "article": "AJ-0001",
+      "edition": "R02",
+      "runs": 3,
+      "lcpMedian": 3488,
+      "lcpRange": [
+        3488,
+        3732,
+        3488
+      ],
+      "clsMax": 0,
+      "transferMedian": 361198
+    },
+    {
+      "article": "AJ-0002",
+      "edition": "R01",
+      "runs": 3,
+      "lcpMedian": 3552,
+      "lcpRange": [
+        3344,
+        3552,
+        3568
+      ],
+      "clsMax": 0,
+      "transferMedian": 318722
+    },
+    {
+      "article": "AJ-0002",
+      "edition": "R02",
+      "runs": 3,
+      "lcpMedian": 3620,
+      "lcpRange": [
+        3620,
+        3572,
+        3708
+      ],
+      "clsMax": 0,
+      "transferMedian": 370471
+    },
+    {
+      "article": "AJ-0003",
+      "edition": "R01",
+      "runs": 3,
+      "lcpMedian": 3384,
+      "lcpRange": [
+        3408,
+        3300,
+        3384
+      ],
+      "clsMax": 0,
+      "transferMedian": 330173
+    },
+    {
+      "article": "AJ-0003",
+      "edition": "R02",
+      "runs": 3,
+      "lcpMedian": 3712,
+      "lcpRange": [
+        3680,
+        3716,
+        3712
+      ],
+      "clsMax": 0,
+      "transferMedian": 365320
+    },
+    {
+      "article": "AJ-0004",
+      "edition": "R01",
+      "runs": 3,
+      "lcpMedian": 3432,
+      "lcpRange": [
+        3544,
+        3364,
+        3432
+      ],
+      "clsMax": 0,
+      "transferMedian": 322342
+    },
+    {
+      "article": "AJ-0004",
+      "edition": "R02",
+      "runs": 3,
+      "lcpMedian": 3428,
+      "lcpRange": [
+        3428,
+        3544,
+        3412
+      ],
+      "clsMax": 0,
+      "transferMedian": 374091
+    },
+    {
+      "article": "AJ-0005",
+      "edition": "R01",
+      "runs": 3,
+      "lcpMedian": 3416,
+      "lcpRange": [
+        3416,
+        3480,
+        3180
+      ],
+      "clsMax": 0,
+      "transferMedian": 320196
+    },
+    {
+      "article": "AJ-0005",
+      "edition": "R02",
+      "runs": 3,
+      "lcpMedian": 3672,
+      "lcpRange": [
+        3260,
+        3680,
+        3672
+      ],
+      "clsMax": 0,
+      "transferMedian": 371947
+    }
+  ],
+  "samples": [
+    {
+      "edition": "R01",
+      "article": "AJ-0001",
+      "run": 1,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3656,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 153.10000000149012,
+      "fcp": 3304,
+      "transferred": 326048,
+      "imageTransfers": []
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0001",
+      "run": 1,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3488,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 152.09999999403954,
+      "fcp": 3056,
+      "transferred": 361187,
+      "imageTransfers": [
+        {
+          "path": "/_next/image",
+          "bytes": 34440
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0001",
+      "run": 2,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3796,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 1318.3000000044703,
+      "fcp": 3412,
+      "transferred": 326051,
+      "imageTransfers": []
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0001",
+      "run": 2,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3732,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 152.20000000298023,
+      "fcp": 3300,
+      "transferred": 361199,
+      "imageTransfers": [
+        {
+          "path": "/_next/image",
+          "bytes": 34440
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0001",
+      "run": 3,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3416,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 152.29999999701977,
+      "fcp": 3052,
+      "transferred": 326050,
+      "imageTransfers": []
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0001",
+      "run": 3,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3488,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 152.10000000149012,
+      "fcp": 3092,
+      "transferred": 361198,
+      "imageTransfers": [
+        {
+          "path": "/_next/image",
+          "bytes": 34440
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0002",
+      "run": 1,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3344,
+        "element": "IMG",
+        "url": "/architectural-windows/curved-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.19999999552965,
+      "fcp": 2944,
+      "transferred": 318724,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/curved-768.avif",
+          "bytes": 38342
+        }
+      ]
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0002",
+      "run": 1,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3620,
+        "element": "IMG",
+        "url": "/architectural-windows/curved-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.20000000298023,
+      "fcp": 3220,
+      "transferred": 370472,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/curved-768.avif",
+          "bytes": 38342
+        },
+        {
+          "path": "/_next/image",
+          "bytes": 51040
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0002",
+      "run": 2,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3552,
+        "element": "IMG",
+        "url": "/architectural-windows/curved-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152,
+      "fcp": 3136,
+      "transferred": 318722,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/curved-768.avif",
+          "bytes": 38342
+        }
+      ]
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0002",
+      "run": 2,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3572,
+        "element": "IMG",
+        "url": "/architectural-windows/curved-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.10000000149012,
+      "fcp": 3172,
+      "transferred": 370461,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/curved-768.avif",
+          "bytes": 38342
+        },
+        {
+          "path": "/_next/image",
+          "bytes": 51040
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0002",
+      "run": 3,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3568,
+        "element": "IMG",
+        "url": "/architectural-windows/curved-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 974.4000000059605,
+      "fcp": 3120,
+      "transferred": 318722,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/curved-768.avif",
+          "bytes": 38342
+        }
+      ]
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0002",
+      "run": 3,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3708,
+        "element": "IMG",
+        "url": "/architectural-windows/curved-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.20000000298023,
+      "fcp": 3312,
+      "transferred": 370471,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/curved-768.avif",
+          "bytes": 38342
+        },
+        {
+          "path": "/_next/image",
+          "bytes": 51040
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0003",
+      "run": 1,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3408,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 152.10000000149012,
+      "fcp": 3028,
+      "transferred": 330174,
+      "imageTransfers": []
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0003",
+      "run": 1,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3680,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 152.5,
+      "fcp": 3216,
+      "transferred": 365320,
+      "imageTransfers": [
+        {
+          "path": "/_next/image",
+          "bytes": 34440
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0003",
+      "run": 2,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3300,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 152,
+      "fcp": 2932,
+      "transferred": 330171,
+      "imageTransfers": []
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0003",
+      "run": 2,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3716,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 152.79999999701977,
+      "fcp": 3268,
+      "transferred": 365318,
+      "imageTransfers": [
+        {
+          "path": "/_next/image",
+          "bytes": 34440
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0003",
+      "run": 3,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3384,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 152.59999999403954,
+      "fcp": 3036,
+      "transferred": 330173,
+      "imageTransfers": []
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0003",
+      "run": 3,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3712,
+        "element": "IMG",
+        "url": "/_next/image"
+      },
+      "cls": 0,
+      "ttfb": 152.10000000149012,
+      "fcp": 3248,
+      "transferred": 365320,
+      "imageTransfers": [
+        {
+          "path": "/_next/image",
+          "bytes": 34440
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0004",
+      "run": 1,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3544,
+        "element": "IMG",
+        "url": "/architectural-windows/panoramic-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.20000000298023,
+      "fcp": 3128,
+      "transferred": 322342,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/panoramic-768.avif",
+          "bytes": 41961
+        }
+      ]
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0004",
+      "run": 1,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3428,
+        "element": "IMG",
+        "url": "/architectural-windows/panoramic-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.39999999850988,
+      "fcp": 3012,
+      "transferred": 374091,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/panoramic-768.avif",
+          "bytes": 41961
+        },
+        {
+          "path": "/_next/image",
+          "bytes": 51040
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0004",
+      "run": 2,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3364,
+        "element": "IMG",
+        "url": "/architectural-windows/panoramic-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.69999999552965,
+      "fcp": 2984,
+      "transferred": 322344,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/panoramic-768.avif",
+          "bytes": 41961
+        }
+      ]
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0004",
+      "run": 2,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3544,
+        "element": "IMG",
+        "url": "/architectural-windows/panoramic-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.29999999701977,
+      "fcp": 3144,
+      "transferred": 374091,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/panoramic-768.avif",
+          "bytes": 41961
+        },
+        {
+          "path": "/_next/image",
+          "bytes": 51040
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0004",
+      "run": 3,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3432,
+        "element": "IMG",
+        "url": "/architectural-windows/panoramic-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 153,
+      "fcp": 3000,
+      "transferred": 322342,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/panoramic-768.avif",
+          "bytes": 41961
+        }
+      ]
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0004",
+      "run": 3,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3412,
+        "element": "IMG",
+        "url": "/architectural-windows/panoramic-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 151.90000000596046,
+      "fcp": 2948,
+      "transferred": 374089,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/panoramic-768.avif",
+          "bytes": 41961
+        },
+        {
+          "path": "/_next/image",
+          "bytes": 51040
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0005",
+      "run": 1,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3416,
+        "element": "IMG",
+        "url": "/architectural-windows/arched-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 927.1000000014901,
+      "fcp": 3036,
+      "transferred": 320196,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/arched-768.avif",
+          "bytes": 39818
+        }
+      ]
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0005",
+      "run": 1,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3260,
+        "element": "IMG",
+        "url": "/architectural-windows/arched-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.79999999701977,
+      "fcp": 2844,
+      "transferred": 371949,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/arched-768.avif",
+          "bytes": 39818
+        },
+        {
+          "path": "/_next/image",
+          "bytes": 51040
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0005",
+      "run": 2,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3480,
+        "element": "IMG",
+        "url": "/architectural-windows/arched-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.29999999701977,
+      "fcp": 3080,
+      "transferred": 320196,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/arched-768.avif",
+          "bytes": 39818
+        }
+      ]
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0005",
+      "run": 2,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3680,
+        "element": "IMG",
+        "url": "/architectural-windows/arched-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.10000000149012,
+      "fcp": 3164,
+      "transferred": 371945,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/arched-768.avif",
+          "bytes": 39818
+        },
+        {
+          "path": "/_next/image",
+          "bytes": 51040
+        }
+      ]
+    },
+    {
+      "edition": "R01",
+      "article": "AJ-0005",
+      "run": 3,
+      "origin": "https://apexcurtains-43nc-dpwa4so1t-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3180,
+        "element": "IMG",
+        "url": "/architectural-windows/arched-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 152.80000000447035,
+      "fcp": 2800,
+      "transferred": 320188,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/arched-768.avif",
+          "bytes": 39818
+        }
+      ]
+    },
+    {
+      "edition": "R02",
+      "article": "AJ-0005",
+      "run": 3,
+      "origin": "https://apexcurtains-43nc-n921cidk8-hamzas-projects-4ef62f35.vercel.app",
+      "lcp": {
+        "value": 3672,
+        "element": "IMG",
+        "url": "/architectural-windows/arched-768.avif"
+      },
+      "cls": 0,
+      "ttfb": 882.7000000029802,
+      "fcp": 3040,
+      "transferred": 371947,
+      "imageTransfers": [
+        {
+          "path": "/architectural-windows/arched-768.avif",
+          "bytes": 39818
+        },
+        {
+          "path": "/_next/image",
+          "bytes": 51040
+        }
+      ]
+    }
+  ]
+}

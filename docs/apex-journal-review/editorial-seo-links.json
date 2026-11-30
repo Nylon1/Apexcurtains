@@ -1,0 +1,187 @@
+{
+  "records": [
+    {
+      "id": "AJ-0001",
+      "canonical": "https://www.apexcurtains.com/advice/best-curtains-for-apex-windows-styles-that-actually-work",
+      "h1": "The art of dressing an apex window\nLet the gable lead.",
+      "structuredDataValid": true
+    },
+    {
+      "id": "AJ-0002",
+      "canonical": "https://www.apexcurtains.com/advice/styling-curtains-for-curved-windows",
+      "h1": "How to style curtains around curved glazing\nFollow the room, softly.",
+      "structuredDataValid": true
+    },
+    {
+      "id": "AJ-0003",
+      "canonical": "https://www.apexcurtains.com/advice/dressing-double-height-windows",
+      "h1": "Dressing double-height windows without overwhelming the room\nMake height feel at home.",
+      "structuredDataValid": true
+    },
+    {
+      "id": "AJ-0004",
+      "canonical": "https://www.apexcurtains.com/advice/styling-curtains-for-panoramic-windows",
+      "h1": "Styling curtains for panoramic windows\nKeep the view in the conversation.",
+      "structuredDataValid": true
+    },
+    {
+      "id": "AJ-0005",
+      "canonical": "https://www.apexcurtains.com/advice/dressing-arched-windows-with-curtains",
+      "h1": "Dressing arched windows with curtains\nGive the arch room to breathe.",
+      "structuredDataValid": true
+    }
+  ],
+  "links": [
+    {
+      "href": "/advice",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/advice/the-art-of-dressing-architectural-windows",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/gallery/jesmond",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/apex-curtains",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/curtain-fabrics",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/curtain-linings",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/curtain-headings",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/curtain-tiebacks",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/curtain-colours-and-tones",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/curtain-care-and-styling",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/room-visualiser?room=double-pinch-gable&colour=linen",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/architectural-curtain-project-planner?journal=AJ-0001&source=direct",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/advice/styling-curtains-for-curved-windows",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/advice/dressing-double-height-windows",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/advice/styling-curtains-for-panoramic-windows",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/advice/dressing-arched-windows-with-curtains",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/advice/should-apex-window-curtains-go-to-the-floor",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/gallery/coventry-cottage-wave-pleat-curtains",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/curved-window-curtains",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/room-visualiser",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/architectural-curtain-project-planner?journal=AJ-0002&source=direct&window=curved",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/advice/best-curtains-for-apex-windows-styles-that-actually-work",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/gallery/double-height-dining-room",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/tall-window-curtains",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/architectural-curtain-project-planner?journal=AJ-0003&source=direct",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/gallery/pinch-pleat-curtains-oxford-oxford",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/panoramic-window-curtains",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/architectural-curtain-project-planner?journal=AJ-0004&source=direct&window=panoramic",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/arched-window-curtains",
+      "status": 200,
+      "source": "local release build"
+    },
+    {
+      "href": "/architectural-curtain-project-planner?journal=AJ-0005&source=direct&window=arched",
+      "status": 200,
+      "source": "local release build"
+    }
+  ],
+  "withheldLegacyLink": "Existing wave comparison needs technical review before endorsement. Its live URL is unchanged."
+}

@@ -3,9 +3,14 @@ import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import AdvicePostPageClient from "@/components/advice/AdvicePostPageClient";
 import { createClient } from "@/lib/supabase/server";
+import { storyBySlug, storyPost, journalCmsTakesPrecedence } from "@/lib/journal/content";
+import { journalReferralSource } from "@/lib/journal/attribution";
+import {suppressedJournalSlugs} from "@/lib/journal/cms";
+import DressingEdition from "@/components/advice/dressing/DressingEdition";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{utm_source?:string|string[]}>;
 };
 
 type AdvicePostRow = {
@@ -21,6 +26,7 @@ type AdvicePostRow = {
   meta_title?: string | null;
   meta_description?: string | null;
   related_service?: string | null;
+  updated_at?:string|null;
 };
 
 const SITE_URL = "https://www.apexcurtains.com";
@@ -37,16 +43,16 @@ function redirectLegacyAdviceSlug(slug: string) {
 }
 
 async function getPostBySlug(slug: string) {
+  const edition = storyBySlug(slug);
+  if(edition&&(await suppressedJournalSlugs()).includes(slug))return null;
   const supabase = await createClient();
-
-  const { data, error } = await supabase
-    .from("advice_posts")
-    .select("*")
-    .eq("slug", slug)
-    .eq("published", true)
-    .single();
-
-  if (error || !data) return null;
+  const query=supabase.from("advice_posts").select("*").eq("slug",slug);
+  const {data,error}=edition?await query.maybeSingle():await query.eq("published",true).maybeSingle();
+  if (edition&&(!data||!journalCmsTakesPrecedence(data))) {
+    const row = storyPost(edition);
+    return { ...row, id: Number(row.id), image: row.image_url || "", category: row.category || "", excerpt: row.excerpt || "", content: row.content || "", featured: false };
+  }
+  if (error || !data || !data.published) return null;
 
   const row = reviewedAdvice(data as AdvicePostRow);
 
@@ -147,13 +153,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
-export default async function AdvicePostPage({ params }: PageProps) {
+export default async function AdvicePostPage({ params, searchParams }: PageProps) {
   const { slug } = await params;
   redirectLegacyAdviceSlug(slug);
 
   const post = await getPostBySlug(slug);
 
   if (!post) notFound();
+
+  const edition = storyBySlug(slug);
+  if (edition&&post.id<0) return <AdvicePostPageClient post={post} relatedPosts={[]} editorial={<DressingEdition story={edition} referralSource={journalReferralSource((await searchParams).utm_source)} />} />;
 
   const relatedPosts = await getRelatedPosts(post.slug, post.category);
 

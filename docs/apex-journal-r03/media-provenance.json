@@ -1,0 +1,1352 @@
+[
+  {
+    "article": "AJ-0006",
+    "hero": {
+      "src": "/journal/r03/triangular-hero.webp",
+      "width": 1200,
+      "height": 1200,
+      "kind": "concept",
+      "alt": "Illustrative triangular interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation."
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/jesmond-1.webp",
+      "width": 960,
+      "height": 1280,
+      "alt": "Jesmond's genuine shaped outer curtains with the lower voile partly drawn",
+      "caption": "Jesmond. Genuine Apex photograph of the independent lower voile, partly drawn. The upper triangle remains visible.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond"
+    },
+    "fabric": {
+      "name": "Linen",
+      "reference": "7154/031",
+      "image": "/fabrics/oslo/linen.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-linen/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-031%20oslo%20linen.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/triangular-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "b535fe18121b33f2cffc2463befd430d0177f189d00db5cd2a60cf76bf5b9150",
+      "bytes": 178306,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "A level route above the high corner exposes the triangle between parked rectangular curtains. Wall space and support above that corner are assumptions to assess."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A separate rectangular voile covers the triangle and adjacent wall area. The sloping glazing remains visible through this illustrative layer; actual privacy must be checked."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "A rectangular lined curtain closes from the same level route. It covers the triangle and wall above the low corner. The heading does not travel on the diagonal."
+        }
+      ],
+      "limitations": "Level route above high corner is conditional on headroom and support. No sloping travel or motor capability is inferred."
+    }
+  },
+  {
+    "article": "AJ-0007",
+    "hero": {
+      "src": "/journal/r03/angled-hero.webp",
+      "width": 1200,
+      "height": 1200,
+      "kind": "concept",
+      "alt": "Illustrative angled interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation."
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/atelier-images/fabric-swatch-still-life.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+      "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+      "kind": "concept"
+    },
+    "fabric": {
+      "name": "Hemp",
+      "reference": "7154/179",
+      "image": "/fabrics/oslo/hemp.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-hemp/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-179%20oslo%20hemp.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/angled-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "4aec45e0f529a070bcdd10c900a6bca42f0034d0ed3bd56d6e957aaa02a25275",
+      "bytes": 216888,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "Rectangular curtains park beside four-sided glazing with a sloping head. A level route above its highest corner is assumed, subject to the available ceiling and support."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "The independent voile creates a rectangular filter in front of the uneven glazing. It does not rise or fall along the sloping head."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Lined rectangular panels close across the entire assessed area. Cloth covers some wall above the low jamb. This example is not a shaped travelling curtain."
+        }
+      ],
+      "limitations": "No universal mounting offset, slope operation or night-privacy performance is promised."
+    }
+  },
+  {
+    "article": "AJ-0008",
+    "hero": {
+      "src": "/projects/portfolio/pinch-pleat-curtains-oxford-oxford.webp",
+      "width": 1600,
+      "height": 1200,
+      "kind": "genuine",
+      "project": "pinch-pleat-curtains-oxford-oxford",
+      "alt": "Genuine Oxford installation with shaped curtains framing a broad gable and garden doors",
+      "caption": "Oxford. Genuine Apex installation. The concept comparison is a separate illustrative room and operating arrangement."
+    },
+    "detail": {
+      "src": "/projects/portfolio/jesmond-detail-3.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+      "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond",
+      "focus": [
+        0.68,
+        0.38
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Sandstone",
+      "reference": "7154/510",
+      "image": "/fabrics/oslo/sandstone.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-sandstone/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-510%20oslo%20sandstone.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/gable-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "861b6c2da10e4e81c932a15f8a5aecefcea6294e0c9a792ff49ab8ff1c318eb6",
+      "bytes": 306790,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "Fixed shaped outer drapes frame the gable. A separate level lower route is open across the rectangular garden-door area. The upper triangle remains exposed."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A voile closes only across the lower rectangular glazing beneath the transom. The fixed shaped framing and upper triangle do not change."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "An opaque lower curtain creates an evening enclosure below the transom. The triangular upper glass still admits light and remains outside the covered area."
+        }
+      ],
+      "limitations": "Upper triangle stays exposed in every concept. No full-gable closure, sloping travel or night blackout is implied."
+    }
+  },
+  {
+    "article": "AJ-0009",
+    "hero": {
+      "src": "/architectural-windows/trapezoidal-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative trapezoidal interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "trapezoidal"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/atelier-images/fabric-swatch-still-life.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+      "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+      "kind": "concept"
+    },
+    "fabric": {
+      "name": "Parchment",
+      "reference": "7154/022",
+      "image": "/fabrics/oslo/parchment.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-parchment/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-022%20oslo%20parchment.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/trapezoidal-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "17a3524ac9fa29f4a6240e08c94cbebfe78167d5bd33e764bed14b6b8986536e",
+      "bytes": 185070,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "A high level track frames a four-sided trapezoid with unequal jambs. Suitable headroom and structural support above the high corner are assumptions, not supplied dimensions."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A rectangular voile filters the complete outlined glazing and some adjacent wall. The curtain does not run down the sloping head."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "A rectangular lined curtain covers the trapezoid and additional wall above the low jamb. No shaped travelling heading is illustrated."
+        }
+      ],
+      "limitations": "The high level route is illustrative and conditional. No generic support, motor, slope or recess approval is supplied."
+    }
+  },
+  {
+    "article": "AJ-0010",
+    "hero": {
+      "src": "/architectural-windows/circular-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative circular interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "circular"
+    },
+    "detail": {
+      "src": "/projects/portfolio/jesmond-detail-3.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+      "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond",
+      "focus": [
+        0.68,
+        0.38
+      ]
+    },
+    "material": {
+      "src": "/atelier-images/fabric-swatch-still-life.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+      "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+      "kind": "concept"
+    },
+    "fabric": {
+      "name": "Ivory",
+      "reference": "7154/007",
+      "image": "/fabrics/oslo/ivory.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-ivory/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-007%20oslo%20ivory.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/circular-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "89e3f201ea9d15d839b57eca943276d2282223e593536bbc6cbb8954e2bb4576",
+      "bytes": 224104,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "A circular window is fully visible between rectangular side curtains on a straight level route above its crown. The surrounding wall provides the assumed fixing space."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "An independent rectangular voile sits in front of the round opening. It does not follow the circular perimeter and does not establish night privacy."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Rectangular outer curtains close over the circle and surrounding wall from the same level route. No circular travelling track is shown."
+        }
+      ],
+      "limitations": "No circular carrier travel, motorisation of a vertical circle, ventilation outcome or privacy guarantee is inferred."
+    }
+  },
+  {
+    "article": "AJ-0011",
+    "hero": {
+      "src": "/architectural-windows/half-moon-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative half moon interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "half-moon"
+    },
+    "detail": {
+      "src": "/projects/portfolio/jesmond-detail-3.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+      "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond",
+      "focus": [
+        0.68,
+        0.38
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/jesmond-1.webp",
+      "width": 960,
+      "height": 1280,
+      "alt": "Jesmond's genuine shaped outer curtains with the lower voile partly drawn",
+      "caption": "Jesmond. Genuine Apex photograph of the independent lower voile, partly drawn. The upper triangle remains visible.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond"
+    },
+    "fabric": {
+      "name": "Ivory",
+      "reference": "7154/007",
+      "image": "/fabrics/oslo/ivory.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-ivory/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-007%20oslo%20ivory.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/half-moon-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "1c11b303f924cf1cd5d64be31944a492763fef6bf89325665f792f7fe58360bb",
+      "bytes": 261052,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "Paired lower curtains frame the rectangular glazing beneath the fanlight. The level route is below the semicircle's base. All fanlight glass stays exposed."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A voile filters only the lower rectangle. The half-moon remains uncovered above it, retaining a direct light and sightline path."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Lined curtains close the lower rectangle only. The upper half-moon remains exposed. This is a partial enclosure, not a full-window blackout arrangement."
+        }
+      ],
+      "limitations": "Upper fanlight is uncovered in all studies. No semicircular motorised travel or full-window darkness is implied."
+    }
+  },
+  {
+    "article": "AJ-0012",
+    "hero": {
+      "src": "/architectural-windows/polygonal-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative polygonal interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "polygonal"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/atelier-images/fabric-swatch-still-life.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+      "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+      "kind": "concept"
+    },
+    "fabric": {
+      "name": "Parchment",
+      "reference": "7154/022",
+      "image": "/fabrics/oslo/parchment.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-parchment/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-022%20oslo%20parchment.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/polygonal-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "a730e098d2f247dae5fadbecaaa3a06cbf834de2285ef0fcdc55be69e72adb5d",
+      "bytes": 235516,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "A single flat-wall polygon with clipped upper corners is revealed between rectangular stacks on a level route above its highest edge. This is not a projecting bay."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A rectangular voile sits in front of the polygon and surrounding clipped-corner wall areas. It does not follow the perimeter edges."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Rectangular lined curtains cover the complete assessed area from the same level route. The curtain heading does not turn around the polygon's vertical outline."
+        }
+      ],
+      "limitations": "No perimeter-travelling curtain, sharp hardware corner or motorised vertical polygon is proposed."
+    }
+  },
+  {
+    "article": "AJ-0013",
+    "hero": {
+      "src": "/architectural-windows/sawtooth-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative sawtooth interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "sawtooth"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Linen",
+      "reference": "7154/031",
+      "image": "/fabrics/oslo/linen.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-linen/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-031%20oslo%20linen.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/sawtooth-study-v2.webp",
+      "kind": "AI-generated concept",
+      "sha256": "c352b1781362e5a6187d164581b25bc08e624096d897627571357753ce4dbb9b",
+      "bytes": 194462,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "A level route frames only the vertical garden glazing below the sawtooth roof. The high sloping rooflights remain uncovered."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A voile filters the vertical garden wall only. Rooflight glare and upper light are unchanged by this layer."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Opaque curtains close the lower vertical window wall. All rooflights remain exposed, so the room is not represented as fully darkened."
+        }
+      ],
+      "limitations": "No roof curtain system, sloping rooflight travel, acoustic rating or whole-room darkness is shown or promised."
+    }
+  },
+  {
+    "article": "AJ-0014",
+    "hero": {
+      "src": "/architectural-windows/mezzanine-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative mezzanine interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "mezzanine"
+    },
+    "detail": {
+      "src": "/projects/portfolio/jesmond-detail-3.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+      "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond",
+      "focus": [
+        0.68,
+        0.38
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Ivory",
+      "reference": "7154/007",
+      "image": "/fabrics/oslo/ivory.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-ivory/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-007%20oslo%20ivory.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/mezzanine-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "001659714428c9e7211d9da24af50d7bbd7bfeccfae88c2eca6293ca344cbee6",
+      "bytes": 196458,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "Full-height curtains frame one tall window beside, not through, the mezzanine. The curtain falls to the lower continuous floor without crossing the gallery structure."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A separate full-drop voile filters the same window. Its privacy needs assessment from both occupied levels and from outside."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Lined curtains close from the same level upper route to the lower floor. The gallery remains outside the fabric route, and high-level access is not illustrated as a customer task."
+        }
+      ],
+      "limitations": "The fabric never crosses a floor or balustrade in the study. No customer high-level access or generic motor capacity is proposed."
+    }
+  },
+  {
+    "article": "AJ-0015",
+    "hero": {
+      "src": "/architectural-windows/clerestory-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative clerestory interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "clerestory"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Linen",
+      "reference": "7154/031",
+      "image": "/fabrics/oslo/linen.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-linen/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-031%20oslo%20linen.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/clerestory-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "0fa5edccf6ca8d77c83dbfeeefedd2554b17ef3bfbe00a8e3825aafd3f3c262b",
+      "bytes": 265114,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "The high clerestory strip remains uncovered while curtains frame a separate lower garden opening on a level route beneath it."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A voile filters only the lower rectangular opening. The high strip continues to admit light and remains outside the privacy envelope."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Lined curtains close the lower opening only. The clerestory is still exposed, so full-room darkness or complete high-level privacy is not represented."
+        }
+      ],
+      "limitations": "No treatment of the high strip is illustrated. Lower lining cannot guarantee darkness, glare control or privacy at the upper glazing."
+    }
+  },
+  {
+    "article": "AJ-0016",
+    "hero": {
+      "src": "/architectural-windows/industrial-conversion-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative industrial conversion interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "industrial-conversion"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/atelier-images/fabric-swatch-still-life.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+      "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+      "kind": "concept"
+    },
+    "fabric": {
+      "name": "Hemp",
+      "reference": "7154/179",
+      "image": "/fabrics/oslo/hemp.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-hemp/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-179%20oslo%20hemp.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/industrial-conversion-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "42a684c37db2b8cc917066bb368541a5bc6bd9f3a675f32f5d3723744dada9ff",
+      "bytes": 288268,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "Rectangular stacks frame the factory-style glazing grid on a level route, with columns and their bases kept outside the fabric path."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A separate voile filters the framed window wall. The structural columns remain visible and the actual privacy needs individual assessment."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Lined curtains create a broad evening surface in front of the vertical glazing. This is a styling comparison, not evidence of an acoustic, fire or thermal rating."
+        }
+      ],
+      "limitations": "No acoustic, thermal, fire or fixing performance is implied by the concept or material reference."
+    }
+  },
+  {
+    "article": "AJ-0017",
+    "hero": {
+      "src": "/architectural-windows/penthouse-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative penthouse interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "penthouse"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Parchment",
+      "reference": "7154/022",
+      "image": "/fabrics/oslo/parchment.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-parchment/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-022%20oslo%20parchment.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/penthouse-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "e7b643fa2f0a5d2f3dec5863f85dbc4bdf5b4bd7283c83879083fbc6b473943a",
+      "bytes": 186900,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "Rectangular side curtains frame the principal skyline window. A separate right-hand terrace door remains outside the illustrated curtain envelope."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A voile filters the main skyline glazing only. The terrace-door glass remains exposed and must be assessed separately for privacy or light control."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Lined curtains close the principal window. The right-hand terrace door still remains uncovered; this is not full-facade enclosure or a complete privacy solution."
+        }
+      ],
+      "limitations": "The terrace door stays exposed in every comparison. No full-facade privacy, building access or motor capability is assumed."
+    }
+  },
+  {
+    "article": "AJ-0018",
+    "hero": {
+      "src": "/architectural-windows/split-level-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative split level interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "split-level"
+    },
+    "detail": {
+      "src": "/projects/portfolio/jesmond-detail-3.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+      "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond",
+      "focus": [
+        0.68,
+        0.38
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Sandstone",
+      "reference": "7154/510",
+      "image": "/fabrics/oslo/sandstone.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-sandstone/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-510%20oslo%20sandstone.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/split-level-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "80d815cd192744bead6d0d921c03f93d8413a2a1a9b4f164fb941c2319994481",
+      "bytes": 260012,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "Curtains frame one rectangular opening entirely beside the lower floor. The steps to the higher sitting area are outside the curtain route."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A separate voile closes across the same lower opening, with its hem related to the lower continuous floor only."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Lined curtains close the lower opening. No diagonal hem or single panel spanning the steps is illustrated. Other floor levels require separately assessed sections."
+        }
+      ],
+      "limitations": "No panel crosses a step in the study. No diagonal hem, shared drop or customer hardware adjustment is proposed."
+    }
+  },
+  {
+    "article": "AJ-0019",
+    "hero": {
+      "src": "/architectural-windows/courtyard-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative courtyard interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "courtyard"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Hemp",
+      "reference": "7154/179",
+      "image": "/fabrics/oslo/hemp.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-hemp/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-179%20oslo%20hemp.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/courtyard-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "4380ca6d92cc41ce0db2b54856eeee7e7cb86cc66bd39eab6b2c7bf266e88efd",
+      "bytes": 228122,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "The near room's rectangular courtyard glazing is open between parked curtains. Another occupied room is visible across the planted space."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A voile filters the near glazing while the opposite room remains discernible. This is not a demonstration of assured privacy."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Opaque near-room curtains close the assessed opening. The comparison changes only this room's layer, not the glazing or occupants' sightlines elsewhere around the courtyard."
+        }
+      ],
+      "limitations": "No guaranteed sheer privacy, full-courtyard coverage or moisture-resistant fabric performance is claimed."
+    }
+  },
+  {
+    "article": "AJ-0020",
+    "hero": {
+      "src": "/architectural-windows/orangery-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative orangery interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "orangery"
+    },
+    "detail": {
+      "src": "/projects/portfolio/jesmond-detail-3.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+      "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond",
+      "focus": [
+        0.68,
+        0.38
+      ]
+    },
+    "material": {
+      "src": "/atelier-images/fabric-swatch-still-life.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+      "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+      "kind": "concept"
+    },
+    "fabric": {
+      "name": "Linen",
+      "reference": "7154/031",
+      "image": "/fabrics/oslo/linen.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-linen/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-031%20oslo%20linen.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/orangery-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "4cf85f510853d12ec33584718e24a2c93120639a1cddf6e5d445d9788a26972f",
+      "bytes": 309174,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "Curtains frame vertical perimeter glazing between masonry piers. The roof lantern is fully exposed and has no curtain layer in this study."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A voile filters the vertical wall only. The lantern continues to admit light from above."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Opaque curtains close the selected vertical elevation. The lantern remains uncovered, so the room is not represented as fully darkened or thermally specified."
+        }
+      ],
+      "limitations": "The lantern is uncovered in all studies. No roof curtain, whole-room blackout, generic fixing or thermal rating is proposed."
+    }
+  },
+  {
+    "article": "AJ-0021",
+    "hero": {
+      "src": "/architectural-windows/glass-box-extension-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative glass box extension interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "glass-box-extension"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Sandstone",
+      "reference": "7154/510",
+      "image": "/fabrics/oslo/sandstone.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-sandstone/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-510%20oslo%20sandstone.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/glass-box-extension-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "7cc7bd9212617a9cdd63ad50d34bbd6e9b8b8af842a2f87001887d5eee5244a7",
+      "bytes": 316400,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "Curtains frame the principal vertical glazed wall beneath a substantial illustrative room-side beam. The glazed roof and perpendicular return remain exposed."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A voile filters only that principal vertical wall. Roof and return glazing remain outside the curtain's envelope."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Lined curtains close the principal vertical wall only. Neither the glazed roof nor the return is covered, and the illustrated beam is not a project-specific support design."
+        }
+      ],
+      "limitations": "No fixing to glass, roof curtain, unsupported corner or whole-box thermal/privacy result is implied."
+    }
+  },
+  {
+    "article": "AJ-0022",
+    "hero": {
+      "src": "/architectural-windows/retractable-glass-wall-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative retractable glass wall interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "retractable-glass-wall"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Parchment",
+      "reference": "7154/022",
+      "image": "/fabrics/oslo/parchment.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-parchment/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-022%20oslo%20parchment.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/retractable-glass-wall-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "3425d88bc0150a17392973f2f7bf64978f1ee98ab7660fb796d79021b28758b6",
+      "bytes": 252846,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "The glass wall is closed and curtains are parked at the ends of an assessed level route. The image does not demonstrate the glass panels' open parking configuration."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A voile filters the closed glass wall. Glass movement is not shown, and its full parking area must be coordinated separately from the curtain stacks."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Opaque curtains close in front of the still-closed glass wall. This illustrates the evening surface, not an approved sequence or interlock between glass and curtain movement."
+        }
+      ],
+      "limitations": "Glass remains closed in all concepts. No validated panel-parking layout, shared pocket or automated coordination is implied."
+    }
+  },
+  {
+    "article": "AJ-0023",
+    "hero": {
+      "src": "/architectural-windows/pivot-door-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative pivot door interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "pivot-door"
+    },
+    "detail": {
+      "src": "/projects/portfolio/jesmond-detail-3.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Close view of the grouped folds and tieback on the shaped Jesmond curtain",
+      "caption": "Jesmond. Genuine Apex installation detail. The shaped outer panel is distinct from the independent voile layer.",
+      "kind": "genuine",
+      "href": "/gallery/jesmond",
+      "focus": [
+        0.68,
+        0.38
+      ]
+    },
+    "material": {
+      "src": "/projects/portfolio/twilight-1.webp",
+      "width": 720,
+      "height": 1280,
+      "alt": "Twilight installation with a translucent voile behind the heavier grey curtains",
+      "caption": "Twilight. Genuine Apex layering reference. The cloth and voile are shown as installed; this is not an installation of the article's window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/twilight"
+    },
+    "fabric": {
+      "name": "Ivory",
+      "reference": "7154/007",
+      "image": "/fabrics/oslo/ivory.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-ivory/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-007%20oslo%20ivory.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/pivot-door-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "fa477db9911b044f94822b43a7e0b95a6dc6b03eb1ec28c1bf6396d407980ab9",
+      "bytes": 186324,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "The pivot leaf is shown closed between parked curtains. The image is not a test of its full sweep or an approved setback distance."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A rectangular voile filters the still-closed door. Opening the pivot requires the agreed curtain parking and clearance sequence to be assessed separately."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Lined curtains close while the pivot leaf remains closed. Full movement on both sides of the pivot axis, handles and fabric bulk require individual assessment."
+        }
+      ],
+      "limitations": "All concepts show a closed leaf. They do not validate setback, opening range, motorisation or an automatic interlock."
+    }
+  },
+  {
+    "article": "AJ-0024",
+    "hero": {
+      "src": "/architectural-windows/bow-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative bow interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "bow"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/atelier-images/fabric-swatch-still-life.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+      "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+      "kind": "concept"
+    },
+    "fabric": {
+      "name": "Hemp",
+      "reference": "7154/179",
+      "image": "/fabrics/oslo/hemp.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-hemp/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-179%20oslo%20hemp.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/bow-study-v2.webp",
+      "kind": "AI-generated concept",
+      "sha256": "e25b38cd40ecfab5706df6a6a57fd852a65329ef862bd579712ed67f0bb3a943",
+      "bytes": 177766,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "A straight level route crosses the room-side mouth of the projecting bow. Full-length side curtains reveal the window seat entirely behind their plane."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A full-length rectangular voile closes across the same straight mouth. The seat remains behind the fabric, and the hem stays at the main room floor."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Full-length lined curtains close across the straight mouth and conceal the seat behind them. The curtains do not shorten to seat height or travel through the bench."
+        }
+      ],
+      "limitations": "The illustrated route is straight across the mouth. No variable hem, cloth through joinery or seat-height change during travel is allowed."
+    }
+  },
+  {
+    "article": "AJ-0025",
+    "hero": {
+      "src": "/architectural-windows/oversized-bay-concept.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "concept",
+      "alt": "Illustrative oversized bay interior with curtains; not an Apex installation",
+      "caption": "AI-generated architectural concept. Not an Apex installation.",
+      "concept": "oversized-bay"
+    },
+    "detail": {
+      "src": "/projects/portfolio/hemel-hempstead-5.webp",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+      "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+      "kind": "genuine",
+      "href": "/gallery/hemel-hempstead",
+      "focus": [
+        0.58,
+        0.4
+      ]
+    },
+    "material": {
+      "src": "/atelier-images/fabric-swatch-still-life.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+      "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+      "kind": "concept"
+    },
+    "fabric": {
+      "name": "Linen",
+      "reference": "7154/031",
+      "image": "/fabrics/oslo/linen.jpg",
+      "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-linen/",
+      "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-031%20oslo%20linen.jpg"
+    },
+    "study": {
+      "src": "/journal/r03/oversized-bay-study.webp",
+      "kind": "AI-generated concept",
+      "sha256": "43c65e398d9d1b21ead48f55a497f0f8ed3a07ac16a5510a8159222365918894",
+      "bytes": 216450,
+      "coverage": [
+        {
+          "id": "open",
+          "label": "Open arrangement",
+          "title": "The open view and resting cloth",
+          "note": "Curtains park beside a three-sided projecting bay with one broad centre and two deep angled returns. The route is level in the room and turns horizontally in plan."
+        },
+        {
+          "id": "day",
+          "label": "Daytime layer",
+          "title": "The independent daytime layer",
+          "note": "A separate voile follows the assessed bay route. Clear floor space is shown inside the bay, with no seat or furniture intersecting the cloth."
+        },
+        {
+          "id": "evening",
+          "label": "Evening coverage",
+          "title": "The agreed evening envelope",
+          "note": "Lined curtains close around the bay. Apparent changes in the drawn top and hem reflect perspective through a horizontal-plan route, not a sloping moving heading. Hardware bends require supplier assessment."
+        }
+      ],
+      "limitations": "No seat lies in the illustrated route. Exact sharp corners, bend radii, motor loads and stack dimensions are not specified."
+    }
+  }
+]

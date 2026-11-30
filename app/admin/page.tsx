@@ -81,6 +81,10 @@ export default function AdminHomePage() {
           </div>
 
           <div className="mt-10 grid gap-6 md:grid-cols-2">
+            <Link href="/admin/journal" className="rounded-[28px] border border-white/20 p-6">
+              <h2 className="text-2xl font-semibold">Apex Media Studio</h2>
+              <p className="mt-3 text-sm leading-6 text-white/70">Editorial research, approval, branded creative proofs and publishing plans.</p>
+            </Link>
             <Link
               href="/admin/atelier"
               className="group rounded-[28px] border border-[#f5d38a]/30 bg-[#f5d38a]/10 p-6 transition hover:bg-[#f5d38a]/15"
