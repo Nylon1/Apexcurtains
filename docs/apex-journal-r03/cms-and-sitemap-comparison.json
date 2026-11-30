@@ -1,0 +1,57 @@
+[
+  {
+    "edition": "R02",
+    "path": "/sitemap-advice.xml",
+    "status": 200,
+    "bodyType": "application/xml; charset=utf-8"
+  },
+  {
+    "edition": "R02",
+    "path": "/advice",
+    "status": 200,
+    "bodyType": "text/html; charset=utf-8"
+  },
+  {
+    "edition": "R02",
+    "path": "/gallery",
+    "status": 200,
+    "bodyType": "text/html; charset=utf-8"
+  },
+  {
+    "edition": "R03",
+    "path": "/sitemap-advice.xml",
+    "status": 200,
+    "newArticleURLs": 20,
+    "bodyType": "application/xml; charset=utf-8"
+  },
+  {
+    "edition": "R03",
+    "path": "/advice",
+    "status": 200,
+    "bodyType": "text/html; charset=utf-8"
+  },
+  {
+    "edition": "R03",
+    "path": "/gallery",
+    "status": 200,
+    "bodyType": "text/html; charset=utf-8"
+  },
+  {
+    "edition": "production",
+    "path": "/sitemap-advice.xml",
+    "status": 200,
+    "bodyType": "application/xml; charset=utf-8"
+  },
+  {
+    "edition": "production",
+    "path": "/advice",
+    "status": 200,
+    "bodyType": "text/html; charset=utf-8"
+  },
+  {
+    "edition": "production",
+    "path": "/gallery",
+    "status": 200,
+    "bodyType": "text/html; charset=utf-8"
+  }
+]

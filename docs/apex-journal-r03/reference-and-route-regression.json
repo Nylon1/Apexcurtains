@@ -1,0 +1,122 @@
+{
+  "articles": [
+    {
+      "id": "AJ-0001",
+      "status": 200
+    },
+    {
+      "id": "AJ-0002",
+      "status": 200
+    },
+    {
+      "id": "AJ-0003",
+      "status": 200
+    },
+    {
+      "id": "AJ-0004",
+      "status": 200
+    },
+    {
+      "id": "AJ-0005",
+      "status": 200
+    }
+  ],
+  "packages": [
+    {
+      "id": "AJ-0001",
+      "edition": "R01",
+      "status": 200
+    },
+    {
+      "id": "AJ-0001",
+      "edition": "R02",
+      "status": 200
+    },
+    {
+      "id": "AJ-0002",
+      "edition": "R01",
+      "status": 200
+    },
+    {
+      "id": "AJ-0002",
+      "edition": "R02",
+      "status": 200
+    },
+    {
+      "id": "AJ-0003",
+      "edition": "R01",
+      "status": 200
+    },
+    {
+      "id": "AJ-0003",
+      "edition": "R02",
+      "status": 200
+    },
+    {
+      "id": "AJ-0004",
+      "edition": "R01",
+      "status": 200
+    },
+    {
+      "id": "AJ-0004",
+      "edition": "R02",
+      "status": 200
+    },
+    {
+      "id": "AJ-0005",
+      "edition": "R01",
+      "status": 200
+    },
+    {
+      "id": "AJ-0005",
+      "edition": "R02",
+      "status": 200
+    }
+  ],
+  "links": [
+    {
+      "url": "/",
+      "status": 200
+    },
+    {
+      "url": "/gallery",
+      "status": 200
+    },
+    {
+      "url": "/reviews",
+      "status": 200
+    },
+    {
+      "url": "/contact",
+      "status": 200
+    },
+    {
+      "url": "/get-curtain-quote",
+      "status": 200
+    },
+    {
+      "url": "/architectural-curtain-project-planner",
+      "status": 200
+    },
+    {
+      "url": "/window-types",
+      "status": 200
+    },
+    {
+      "url": "/professionals",
+      "status": 200
+    },
+    {
+      "url": "/services",
+      "status": 200
+    },
+    {
+      "url": "/curtain-care-and-styling",
+      "status": 200
+    }
+  ],
+  "localSitemap": {
+    "status": 503,
+    "note": "Local CMS unavailable. Existing sitemap fails closed; hosted R02, R03 and production checks are recorded separately."
+  }
+}
