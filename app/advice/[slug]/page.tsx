@@ -48,7 +48,7 @@ const getPostBySlug=cache(async (slug: string) => {
   const edition=storyBySlug(slug);
   if(edition&&websiteReviewAllowed()){
     const row=reviewJournalRows().find(r=>r.slug===slug)!;
-    return {...row,title:row.title||"",meta_title:`${row.title} | Apex Curtains`,meta_description:row.excerpt||"",related_service:edition.specialist.slice(1),published:true,id:Number(row.id),image:row.image_url||"",category:row.category||"",excerpt:row.excerpt||"",content:row.content||"",featured:false,journal:parseJournalRow(row)};
+    return {...row,title:row.title||"",meta_title:`${row.title} | Apex Journal`,meta_description:row.excerpt||"",related_service:edition.specialist.slice(1),published:true,id:Number(row.id),image:row.image_url||"",category:row.category||"",excerpt:row.excerpt||"",content:row.content||"",featured:false,journal:parseJournalRow(row)};
   }
   const supabase=await createClient();
   const {data,error}=await supabase.from("advice_posts").select("*").eq("slug",slug).eq("published",true).maybeSingle();

@@ -3,6 +3,14 @@
   color: #203b33;
   padding: 3rem 0 5rem;
 }
+.public-presentation main.ed-page {
+  padding-top: calc(68px + 2rem);
+}
+@media (max-width:850px) {
+  .public-presentation main.ed-page {
+    padding-top: calc(68px + 1.3rem);
+  }
+}
 @layer base {
   .public-presentation main.ed-page {
     background-color: #f7f3eb !important;
