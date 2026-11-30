@@ -1,8 +1,10 @@
 # Apex Media Studio R02 review
 
-R02, 29 November 2026. [Draft PR #62](https://github.com/Nylon1/Apexcurtains/pull/62). Review candidate only. Production, business storage and social accounts remain unchanged.
+R02, 30 November 2026. [Draft PR #62](https://github.com/Nylon1/Apexcurtains/pull/62). Review candidate only. Production, business storage and social accounts remain unchanged.
 
 Five enhanced reference stories and 125 social creative proofs are ready for review. The collection continues to use the existing Advice routes and the existing private Media Studio architecture. The remaining 20 launch articles are briefs, not newly published pages.
+
+[Open the protected editorial preview](https://apexcurtains-43nc-9xscvon92-hamzas-projects-4ef62f35.vercel.app/advice/the-art-of-dressing-architectural-windows?_vercel_share=5riH0acbfrTBOCfTYTXeafUAFZPuAG05) | [Open Media Studio](https://apexcurtains-43nc-9xscvon92-hamzas-projects-4ef62f35.vercel.app/admin/journal/demo?_vercel_share=5riH0acbfrTBOCfTYTXeafUAFZPuAG05)
 
 ## Review the articles
 
