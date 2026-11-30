@@ -1,0 +1,544 @@
+{
+  "date": "2026-11-30T06:44:32.319Z",
+  "articles": [
+    {
+      "slug": "styling-curtains-for-curved-windows",
+      "url": "https://www.apexcurtains.com/advice/styling-curtains-for-curved-windows",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/curved-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "best-curtains-for-apex-windows-styles-that-actually-work",
+      "url": "https://www.apexcurtains.com/advice/best-curtains-for-apex-windows-styles-that-actually-work",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/projects/portfolio/jesmond-2.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "dressing-triangular-windows-in-a-living-space",
+      "url": "https://www.apexcurtains.com/advice/dressing-triangular-windows-in-a-living-space",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/journal/r03/triangular-hero.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "styling-curtains-in-a-room-with-angled-glazing",
+      "url": "https://www.apexcurtains.com/advice/styling-curtains-in-a-room-with-angled-glazing",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/journal/r03/angled-hero.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "styling-curtains-for-panoramic-windows",
+      "url": "https://www.apexcurtains.com/advice/styling-curtains-for-panoramic-windows",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/panoramic-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "dressing-double-height-windows",
+      "url": "https://www.apexcurtains.com/advice/dressing-double-height-windows",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/projects/tall-dining-room-curtains.jpg",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "dressing-arched-windows-with-curtains",
+      "url": "https://www.apexcurtains.com/advice/dressing-arched-windows-with-curtains",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/arched-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "dressing-a-glazed-gable-as-part-of-the-whole-room",
+      "url": "https://www.apexcurtains.com/advice/dressing-a-glazed-gable-as-part-of-the-whole-room",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/projects/portfolio/pinch-pleat-curtains-oxford-oxford.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "styling-curtains-for-trapezoidal-windows",
+      "url": "https://www.apexcurtains.com/advice/styling-curtains-for-trapezoidal-windows",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/trapezoidal-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "dressing-a-circular-window-with-curtains",
+      "url": "https://www.apexcurtains.com/advice/dressing-a-circular-window-with-curtains",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/circular-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "curtain-styling-in-a-sawtooth-roof-conversion",
+      "url": "https://www.apexcurtains.com/advice/curtain-styling-in-a-sawtooth-roof-conversion",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/sawtooth-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "styling-curtains-below-a-half-moon-fanlight",
+      "url": "https://www.apexcurtains.com/advice/styling-curtains-below-a-half-moon-fanlight",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/half-moon-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "dressing-a-polygonal-window-with-a-calm-curtain-line",
+      "url": "https://www.apexcurtains.com/advice/dressing-a-polygonal-window-with-a-calm-curtain-line",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/polygonal-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "styling-curtains-below-clerestory-windows",
+      "url": "https://www.apexcurtains.com/advice/styling-curtains-below-clerestory-windows",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/clerestory-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "dressing-mezzanine-windows-from-two-levels",
+      "url": "https://www.apexcurtains.com/advice/dressing-mezzanine-windows-from-two-levels",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/mezzanine-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "curtain-styling-for-courtyard-facing-rooms",
+      "url": "https://www.apexcurtains.com/advice/curtain-styling-for-courtyard-facing-rooms",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/courtyard-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "styling-penthouse-curtains-for-views-and-evening-use",
+      "url": "https://www.apexcurtains.com/advice/styling-penthouse-curtains-for-views-and-evening-use",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/penthouse-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "softening-industrial-windows-with-curtains",
+      "url": "https://www.apexcurtains.com/advice/softening-industrial-windows-with-curtains",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/industrial-conversion-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "dressing-split-level-rooms-with-curtains",
+      "url": "https://www.apexcurtains.com/advice/dressing-split-level-rooms-with-curtains",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/split-level-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "styling-orangery-curtains-with-an-exposed-roof-lantern",
+      "url": "https://www.apexcurtains.com/advice/styling-orangery-curtains-with-an-exposed-roof-lantern",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/orangery-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "curtain-styling-in-a-glass-box-extension",
+      "url": "https://www.apexcurtains.com/advice/curtain-styling-in-a-glass-box-extension",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/glass-box-extension-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "styling-curtains-around-an-oversized-pivot-door",
+      "url": "https://www.apexcurtains.com/advice/styling-curtains-around-an-oversized-pivot-door",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/pivot-door-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "styling-curtains-beside-retractable-glass-walls",
+      "url": "https://www.apexcurtains.com/advice/styling-curtains-beside-retractable-glass-walls",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/retractable-glass-wall-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "dressing-a-bow-window-with-a-window-seat",
+      "url": "https://www.apexcurtains.com/advice/dressing-a-bow-window-with-a-window-seat",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/bow-concept.webp",
+      "openGraphImageStatus": 200
+    },
+    {
+      "slug": "styling-curtains-for-an-oversized-bay-window",
+      "url": "https://www.apexcurtains.com/advice/styling-curtains-for-an-oversized-bay-window",
+      "status": 200,
+      "canonical": true,
+      "title": true,
+      "articleSchema": true,
+      "breadcrumbSchema": true,
+      "noPresentationToken": true,
+      "noNoindex": true,
+      "crawlableChapters": 8,
+      "openGraphImage": "https://www.apexcurtains.com/architectural-windows/oversized-bay-concept.webp",
+      "openGraphImageStatus": 200
+    }
+  ],
+  "other": [
+    {
+      "path": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "/sitemap-advice.xml",
+      "status": 200,
+      "journalLinks": 25
+    },
+    {
+      "path": "/sitemap-pages.xml",
+      "status": 200,
+      "landingIncluded": true
+    },
+    {
+      "path": "/advice",
+      "status": 200
+    },
+    {
+      "path": "/advice/the-art-of-dressing-architectural-windows",
+      "status": 200
+    },
+    {
+      "path": "/gallery",
+      "status": 200
+    },
+    {
+      "path": "/api/journal",
+      "status": 404
+    },
+    {
+      "path": "/window-types",
+      "status": 200
+    }
+  ],
+  "specialistLinks": [
+    {
+      "path": "/trapezoidal-window-curtains",
+      "status": 200,
+      "slug": "styling-curtains-for-trapezoidal-windows",
+      "articleLinked": true
+    },
+    {
+      "path": "/apex-curtains",
+      "status": 200,
+      "slug": "best-curtains-for-apex-windows-styles-that-actually-work",
+      "articleLinked": true
+    },
+    {
+      "path": "/circular-window-curtains",
+      "status": 200,
+      "slug": "dressing-a-circular-window-with-curtains",
+      "articleLinked": true
+    },
+    {
+      "path": "/curved-window-curtains",
+      "status": 200,
+      "slug": "styling-curtains-for-curved-windows",
+      "articleLinked": true
+    },
+    {
+      "path": "/sawtooth-window-curtains",
+      "status": 200,
+      "slug": "curtain-styling-in-a-sawtooth-roof-conversion",
+      "articleLinked": true
+    },
+    {
+      "path": "/half-moon-window-curtains",
+      "status": 200,
+      "slug": "styling-curtains-below-a-half-moon-fanlight",
+      "articleLinked": true
+    },
+    {
+      "path": "/oversized-pivot-door-curtains",
+      "status": 200,
+      "slug": "styling-curtains-around-an-oversized-pivot-door",
+      "articleLinked": true
+    },
+    {
+      "path": "/triangular-window-curtains",
+      "status": 200,
+      "slug": "dressing-triangular-windows-in-a-living-space",
+      "articleLinked": true
+    },
+    {
+      "path": "/panoramic-window-curtains",
+      "status": 200,
+      "slug": "styling-curtains-for-panoramic-windows",
+      "articleLinked": true
+    },
+    {
+      "path": "/retractable-glass-wall-curtains",
+      "status": 200,
+      "slug": "styling-curtains-beside-retractable-glass-walls",
+      "articleLinked": true
+    },
+    {
+      "path": "/arched-window-curtains",
+      "status": 200,
+      "slug": "dressing-arched-windows-with-curtains",
+      "articleLinked": true
+    },
+    {
+      "path": "/angled-window-curtains",
+      "status": 200,
+      "slug": "styling-curtains-in-a-room-with-angled-glazing",
+      "articleLinked": true
+    },
+    {
+      "path": "/mezzanine-window-curtains",
+      "status": 200,
+      "slug": "dressing-mezzanine-windows-from-two-levels",
+      "articleLinked": true
+    },
+    {
+      "path": "/courtyard-glazing-curtains",
+      "status": 200,
+      "slug": "curtain-styling-for-courtyard-facing-rooms",
+      "articleLinked": true
+    },
+    {
+      "path": "/penthouse-window-curtains",
+      "status": 200,
+      "slug": "styling-penthouse-curtains-for-views-and-evening-use",
+      "articleLinked": true
+    },
+    {
+      "path": "/oversized-bay-window-curtains",
+      "status": 200,
+      "slug": "styling-curtains-for-an-oversized-bay-window",
+      "articleLinked": true
+    },
+    {
+      "path": "/bow-window-curtains",
+      "status": 200,
+      "slug": "dressing-a-bow-window-with-a-window-seat",
+      "articleLinked": true
+    },
+    {
+      "path": "/industrial-conversion-window-curtains",
+      "status": 200,
+      "slug": "softening-industrial-windows-with-curtains",
+      "articleLinked": true
+    },
+    {
+      "path": "/glass-box-extension-curtains",
+      "status": 200,
+      "slug": "curtain-styling-in-a-glass-box-extension",
+      "articleLinked": true
+    },
+    {
+      "path": "/polygonal-window-curtains",
+      "status": 200,
+      "slug": "dressing-a-polygonal-window-with-a-calm-curtain-line",
+      "articleLinked": true
+    },
+    {
+      "path": "/clerestory-window-curtains",
+      "status": 200,
+      "slug": "styling-curtains-below-clerestory-windows",
+      "articleLinked": true
+    },
+    {
+      "path": "/orangery-window-curtains",
+      "status": 200,
+      "slug": "styling-orangery-curtains-with-an-exposed-roof-lantern",
+      "articleLinked": true
+    },
+    {
+      "path": "/split-level-window-curtains",
+      "status": 200,
+      "slug": "dressing-split-level-rooms-with-curtains",
+      "articleLinked": true
+    },
+    {
+      "path": "/gable-end-curtains",
+      "status": 200,
+      "slug": "dressing-a-glazed-gable-as-part-of-the-whole-room",
+      "articleLinked": true
+    },
+    {
+      "path": "/tall-window-curtains",
+      "status": 200,
+      "slug": "dressing-double-height-windows",
+      "articleLinked": true
+    }
+  ],
+  "verifiedAt": "2026-11-30T06:56:39.066Z"
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "phase": "released",
+    "name": "home",
+    "route": "/",
+    "run": 1,
+    "date": "2026-11-30T06:52:24.513Z",
+    "lcp": 2273.38,
+    "cls": 0,
+    "performance": 89,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "curved-service",
+    "route": "/curved-window-curtains",
+    "run": 1,
+    "date": "2026-11-30T06:52:42.365Z",
+    "lcp": 2427.8125,
+    "cls": 0,
+    "performance": 88,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "journal",
+    "route": "/advice/the-art-of-dressing-architectural-windows",
+    "run": 1,
+    "date": "2026-11-30T06:52:59.255Z",
+    "lcp": 2468.391,
+    "cls": 0,
+    "performance": 95,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "curved-article",
+    "route": "/advice/styling-curtains-for-curved-windows",
+    "run": 1,
+    "date": "2026-11-30T06:53:17.319Z",
+    "lcp": 2489.765,
+    "cls": 0,
+    "performance": 94,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "home",
+    "route": "/",
+    "run": 2,
+    "date": "2026-11-30T06:53:34.724Z",
+    "lcp": 2274.441,
+    "cls": 0,
+    "performance": 96,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "curved-service",
+    "route": "/curved-window-curtains",
+    "run": 2,
+    "date": "2026-11-30T06:53:51.704Z",
+    "lcp": 2417.5225,
+    "cls": 0.00006289641001640267,
+    "performance": 88,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "journal",
+    "route": "/advice/the-art-of-dressing-architectural-windows",
+    "run": 2,
+    "date": "2026-11-30T06:54:08.368Z",
+    "lcp": 2495.834,
+    "cls": 0,
+    "performance": 89,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "curved-article",
+    "route": "/advice/styling-curtains-for-curved-windows",
+    "run": 2,
+    "date": "2026-11-30T06:54:26.366Z",
+    "lcp": 2853.8545,
+    "cls": 0,
+    "performance": 90,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "home",
+    "route": "/",
+    "run": 3,
+    "date": "2026-11-30T06:54:43.825Z",
+    "lcp": 2274.2039999999997,
+    "cls": 0.0001087267940389555,
+    "performance": 96,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "curved-service",
+    "route": "/curved-window-curtains",
+    "run": 3,
+    "date": "2026-11-30T06:55:00.752Z",
+    "lcp": 2414.4405,
+    "cls": 0,
+    "performance": 96,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "journal",
+    "route": "/advice/the-art-of-dressing-architectural-windows",
+    "run": 3,
+    "date": "2026-11-30T06:55:17.432Z",
+    "lcp": 2837.948,
+    "cls": 0,
+    "performance": 91,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "released",
+    "name": "curved-article",
+    "route": "/advice/styling-curtains-for-curved-windows",
+    "run": 3,
+    "date": "2026-11-30T06:55:35.432Z",
+    "lcp": 2769.4615,
+    "cls": 0,
+    "performance": 92,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  }
+]

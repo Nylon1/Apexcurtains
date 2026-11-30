@@ -1,0 +1,36 @@
+[
+  {
+    "name": "baseline",
+    "violations": [
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "html": [
+          "<a class=\"front-craft-link\" href=\"/oversized-curtain-manufacturing\">"
+        ],
+        "targets": [
+          [
+            "article:nth-child(2) > .front-craft-link"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "released",
+    "violations": [
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "html": [
+          "<a class=\"front-craft-link\" href=\"/oversized-curtain-manufacturing\">"
+        ],
+        "targets": [
+          [
+            "article:nth-child(2) > .front-craft-link"
+          ]
+        ]
+      }
+    ]
+  }
+]

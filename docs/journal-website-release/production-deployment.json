@@ -1,0 +1,21 @@
+{
+  "id": "dpl_8g4SJgj6MQ5bDxNSRXEu8331q9gP",
+  "state": "READY",
+  "target": "production",
+  "mergeCommit": "582da2c718b62689f3ca48733e100c0fa3f09e63",
+  "url": "https://www.apexcurtains.com",
+  "aliases": [
+    "www.apexcurtains.com",
+    "apexcurtains-43nc.vercel.app",
+    "apexcurtains.com",
+    "apexcurtains.co.uk",
+    "www.apexcurtains.co.uk",
+    "apexcurtains-43nc-hamzas-projects-4ef62f35.vercel.app",
+    "apexcurtains-43nc-git-main-hamzas-projects-4ef62f35.vercel.app"
+  ],
+  "baselineDeployment": "dpl_H5aNdfUgQhaS16cMDuByUPRXNC3X",
+  "baselineTag": "apex-journal-pre-release-2026-11-30",
+  "pr": 63,
+  "studioPr": 62,
+  "studioPrRemainsDraft": true
+}

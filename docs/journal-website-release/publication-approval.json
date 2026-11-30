@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-30",
+  "source": "Explicit user response to the release performance exception question",
+  "answer": "Approve this release exception and publish",
+  "scope": "Website-only publication of the 25 approved Apex Journal articles through the Advice CMS, PR #63",
+  "runtimeCandidate": "34970ebcb07394a9f541587f2c42b5708fbc81dd",
+  "releaseHead": "48280570aeafb7367ccf8f36396e08359c17c282",
+  "disclosedLcpSeconds": {
+    "homepage": 3.17,
+    "curvedService": 3.12,
+    "journalLanding": 3.29,
+    "articleRange": [2.96, 3.18]
+  },
+  "performanceTargetRetainedMs": 2500,
+  "failedGateRetained": true,
+  "furtherRegressionsAuthorised": false,
+  "mediaStudioActivationAuthorised": false,
+  "socialConnectionsAuthorised": false,
+  "externalPublishingAuthorised": false,
+  "technicalReviewerPreviouslyNamedByUser": "Hamza Malik",
+  "imageUseApproval": "All images have approval for use",
+  "productionVerificationRequired": true
+}

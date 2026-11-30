@@ -82,9 +82,9 @@ const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42
   // Planner required fields and trade conditionals remain intact.
   responseMode='fail';const guidedCount=leads.length;
   await p.goto(base+'/architectural-curtain-project-planner?type=trade',{waitUntil:'networkidle'});
-  await click('Continue');assert.equal(await p.evaluate(()=>document.activeElement.name),'property');
+  await click('Continue');await p.waitForFunction(()=>document.activeElement.name==='property');assert.equal(await p.evaluate(()=>document.activeElement.name),'property');
   await p.locator('[name=property]').selectOption('House');await p.locator('[name=shape]').selectOption('Apex or gable');await p.locator('[name=postcode]').fill('SW1A 1AA');
-  await click('Continue');assert.equal(await p.evaluate(()=>document.activeElement.name),'company');
+  await click('Continue');await p.waitForFunction(()=>document.activeElement.name==='company');assert.equal(await p.evaluate(()=>document.activeElement.name),'company');
   await p.locator('[name=company]').fill('Example Workroom');await p.locator('[name=tradeScope]').selectOption('Scope to discuss');
   await p.getByRole('checkbox').check();await check('planner-project');await shot('planner-project');await click('Continue');
   await p.locator('[name=installation]').selectOption('To be agreed');await p.locator('[name=operation]').selectOption('Motorised');await p.locator('[name=controls]').fill('Remote control, details to discuss');

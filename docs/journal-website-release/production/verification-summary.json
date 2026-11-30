@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-30T06:57:23.134Z",
+  "articleAndCollectionViews": 52,
+  "articleAndCollectionViolations": [],
+  "brokenImages": [],
+  "overflow": [],
+  "browserErrors": [],
+  "consultationShapesVerified": 25,
+  "noJavaScriptArticles": 25,
+  "desktopAndMobileJournalNavigation": true,
+  "desktopAndMobileGallerySearchAndFilters": true,
+  "serverSideWindowFiltersVerified": true,
+  "knownBaselineHomepageAccessibilityFinding": "Desktop link-in-text-block on the existing Specialist manufacturing link. Reproduced on both the retained pre-release deployment and release. No new Journal accessibility findings.",
+  "qaHarness": "Waited for form navigation and requestAnimationFrame focus before asserting. Production application code was unchanged by these QA adjustments."
+}

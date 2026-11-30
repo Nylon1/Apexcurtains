@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-30T06:49:11.501Z",
+  "views": [
+    {
+      "path": "/",
+      "device": "desktop",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "targets": [
+            [
+              "article:nth-child(2) > .front-craft-link"
+            ]
+          ]
+        }
+      ],
+      "baselineFinding": true
+    },
+    {
+      "path": "/gallery",
+      "device": "desktop",
+      "overflow": false,
+      "violations": [],
+      "baselineFinding": false
+    },
+    {
+      "path": "/get-curtain-quote",
+      "device": "desktop",
+      "overflow": false,
+      "violations": [],
+      "baselineFinding": false
+    },
+    {
+      "path": "/architectural-curtain-project-planner",
+      "device": "desktop",
+      "overflow": false,
+      "violations": [],
+      "baselineFinding": false
+    },
+    {
+      "path": "/",
+      "device": "mobile",
+      "overflow": false,
+      "violations": [],
+      "baselineFinding": false
+    },
+    {
+      "path": "/gallery",
+      "device": "mobile",
+      "overflow": false,
+      "violations": [],
+      "baselineFinding": false
+    },
+    {
+      "path": "/get-curtain-quote",
+      "device": "mobile",
+      "overflow": false,
+      "violations": [],
+      "baselineFinding": false
+    },
+    {
+      "path": "/architectural-curtain-project-planner",
+      "device": "mobile",
+      "overflow": false,
+      "violations": [],
+      "baselineFinding": false
+    }
+  ],
+  "plannerShapes": [
+    {
+      "slug": "best-curtains-for-apex-windows-styles-that-actually-work",
+      "shape": "apex",
+      "selected": "Apex or gable"
+    },
+    {
+      "slug": "styling-curtains-for-curved-windows",
+      "shape": "curved",
+      "selected": "Curved or bay"
+    },
+    {
+      "slug": "dressing-double-height-windows",
+      "shape": "double-height",
+      "selected": "Double-height"
+    },
+    {
+      "slug": "styling-curtains-for-panoramic-windows",
+      "shape": "panoramic",
+      "selected": "Panoramic"
+    },
+    {
+      "slug": "dressing-arched-windows-with-curtains",
+      "shape": "arched",
+      "selected": "Arched"
+    },
+    {
+      "slug": "dressing-triangular-windows-in-a-living-space",
+      "shape": "triangular",
+      "selected": "Triangular"
+    },
+    {
+      "slug": "styling-curtains-in-a-room-with-angled-glazing",
+      "shape": "angled",
+      "selected": "Single slope or angled"
+    },
+    {
+      "slug": "dressing-a-glazed-gable-as-part-of-the-whole-room",
+      "shape": "gable",
+      "selected": "Apex or gable"
+    },
+    {
+      "slug": "styling-curtains-for-trapezoidal-windows",
+      "shape": "trapezoidal",
+      "selected": "Trapezoidal"
+    },
+    {
+      "slug": "dressing-a-circular-window-with-curtains",
+      "shape": "circular",
+      "selected": "Circular"
+    },
+    {
+      "slug": "styling-curtains-below-a-half-moon-fanlight",
+      "shape": "half-moon",
+      "selected": "Half-moon"
+    },
+    {
+      "slug": "dressing-a-polygonal-window-with-a-calm-curtain-line",
+      "shape": "polygonal",
+      "selected": "Polygonal"
+    },
+    {
+      "slug": "curtain-styling-in-a-sawtooth-roof-conversion",
+      "shape": "sawtooth",
+      "selected": "Sawtooth"
+    },
+    {
+      "slug": "dressing-mezzanine-windows-from-two-levels",
+      "shape": "mezzanine",
+      "selected": "Mezzanine"
+    },
+    {
+      "slug": "styling-curtains-below-clerestory-windows",
+      "shape": "clerestory",
+      "selected": "Clerestory"
+    },
+    {
+      "slug": "softening-industrial-windows-with-curtains",
+      "shape": "industrial-conversion",
+      "selected": "Industrial conversion"
+    },
+    {
+      "slug": "styling-penthouse-curtains-for-views-and-evening-use",
+      "shape": "penthouse",
+      "selected": "Penthouse"
+    },
+    {
+      "slug": "dressing-split-level-rooms-with-curtains",
+      "shape": "split-level",
+      "selected": "Split-level"
+    },
+    {
+      "slug": "curtain-styling-for-courtyard-facing-rooms",
+      "shape": "courtyard",
+      "selected": "Courtyard glazing"
+    },
+    {
+      "slug": "styling-orangery-curtains-with-an-exposed-roof-lantern",
+      "shape": "orangery",
+      "selected": "Orangery"
+    },
+    {
+      "slug": "curtain-styling-in-a-glass-box-extension",
+      "shape": "glass-box-extension",
+      "selected": "Glass box extension"
+    },
+    {
+      "slug": "styling-curtains-beside-retractable-glass-walls",
+      "shape": "retractable-glass-wall",
+      "selected": "Retractable glass walls"
+    },
+    {
+      "slug": "styling-curtains-around-an-oversized-pivot-door",
+      "shape": "pivot-door",
+      "selected": "Oversized pivot-door glazing"
+    },
+    {
+      "slug": "dressing-a-bow-window-with-a-window-seat",
+      "shape": "bow",
+      "selected": "Bow"
+    },
+    {
+      "slug": "styling-curtains-for-an-oversized-bay-window",
+      "shape": "oversized-bay",
+      "selected": "Oversized bay"
+    }
+  ],
+  "interactions": [
+    "Desktop window filter returns the Curved story after navigation completes",
+    {
+      "device": "desktop",
+      "homepageJournalNavigation": true
+    },
+    {
+      "device": "desktop",
+      "gallerySearch": true,
+      "motorisedFilterCount": 2
+    },
+    {
+      "device": "mobile",
+      "homepageJournalNavigation": true
+    },
+    {
+      "device": "mobile",
+      "gallerySearch": true,
+      "motorisedFilterCount": 2
+    }
+  ]
+}

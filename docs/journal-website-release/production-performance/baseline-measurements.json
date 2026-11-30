@@ -1,0 +1,128 @@
+[
+  {
+    "phase": "baseline",
+    "name": "home",
+    "route": "/",
+    "run": 1,
+    "date": "2026-11-30T06:34:24.088Z",
+    "lcp": 2438.007,
+    "cls": 0,
+    "performance": 90,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "baseline",
+    "name": "curved-service",
+    "route": "/curved-window-curtains",
+    "run": 1,
+    "date": "2026-11-30T06:34:41.501Z",
+    "lcp": 2451.806,
+    "cls": 0,
+    "performance": 96,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "baseline",
+    "name": "home",
+    "route": "/",
+    "run": 2,
+    "date": "2026-11-30T06:34:58.322Z",
+    "lcp": 2507.886,
+    "cls": 0,
+    "performance": 85,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "baseline",
+    "name": "curved-service",
+    "route": "/curved-window-curtains",
+    "run": 2,
+    "date": "2026-11-30T06:35:15.508Z",
+    "lcp": 2569.885,
+    "cls": 0,
+    "performance": 95,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "baseline",
+    "name": "home",
+    "route": "/",
+    "run": 3,
+    "date": "2026-11-30T06:35:32.320Z",
+    "lcp": 2269.158,
+    "cls": 0,
+    "performance": 95,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "phase": "baseline",
+    "name": "curved-service",
+    "route": "/curved-window-curtains",
+    "run": 3,
+    "date": "2026-11-30T06:35:49.514Z",
+    "lcp": 2422.99,
+    "cls": 0,
+    "performance": 88,
+    "accessibility": 100,
+    "seo": 100,
+    "version": "13.6.0",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  }
+]

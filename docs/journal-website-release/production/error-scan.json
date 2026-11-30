@@ -1,0 +1,9 @@
+{
+  "deployment": "dpl_8g4SJgj6MQ5bDxNSRXEu8331q9gP",
+  "environment": "production",
+  "levels": ["error", "fatal"],
+  "from": "2026-11-30T06:36:39.410Z",
+  "to": "2026-11-30T06:56:39.410Z",
+  "matchingLogs": 0,
+  "limitation": "A scoped runtime log scan during verification, not a guarantee of future error-free operation."
+}
