@@ -1,0 +1,72 @@
+name: Journal website release performance
+on:
+  pull_request:
+    paths:
+      - "app/**"
+      - "components/**"
+      - "lib/**"
+      - "public/**"
+      - "scripts/journal-website*"
+      - "docs/journal-website-release/cms-rows.json"
+      - ".github/workflows/journal-website-performance.yml"
+permissions:
+  contents: read
+jobs:
+  journal-mobile-gate:
+    if: github.head_ref == 'codex/apex-journal-website-release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ci-placeholder-key
+      SUPABASE_SERVICE_ROLE_KEY: ci-placeholder-service-role-key
+      BASELINE_SHA: b37b28ef4b697f6baed9bcb8f8dc2000244443c5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: baseline
+          ref: b37b28ef4b697f6baed9bcb8f8dc2000244443c5
+      - uses: actions/checkout@v4
+        with:
+          path: candidate
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build the production baseline
+        working-directory: baseline
+        run: npm ci && npm run build
+      - name: Build website candidate
+        working-directory: candidate
+        env:
+          JOURNAL_WEBSITE_PREVIEW: "1"
+        run: npm ci && npm run build
+      - name: Prepare identical Lighthouse tooling
+        run: |
+          npm install --prefix "$RUNNER_TEMP/lighthouse" --no-package-lock --no-save lighthouse@13.6.0
+          google-chrome --version
+      - name: Start isolated servers
+        run: |
+          (cd baseline && npm run start -- --port 3023) > "$RUNNER_TEMP/baseline.log" 2>&1 &
+          (cd candidate && JOURNAL_WEBSITE_PREVIEW=1 npm run start -- --port 3024) > "$RUNNER_TEMP/candidate.log" 2>&1 &
+          for port in 3023 3024; do
+            for attempt in {1..30}; do
+              if curl --fail --silent "http://localhost:$port/" > /dev/null; then break; fi
+              sleep 1
+            done
+          done
+      - name: Repeated unchanged mobile gate and all-article screening
+        working-directory: candidate
+        env:
+          LIGHTHOUSE_CLI: ${{ runner.temp }}/lighthouse/node_modules/lighthouse/cli/index.js
+          PERFORMANCE_OUTPUT: ${{ runner.temp }}/journal-performance
+          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha }}
+          CHROME_PATH: /usr/bin/google-chrome
+        run: node scripts/journal-website-performance.mjs
+      - name: Retain every measurement and full trace
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: journal-website-performance
+          path: ${{ runner.temp }}/journal-performance
+          retention-days: 30

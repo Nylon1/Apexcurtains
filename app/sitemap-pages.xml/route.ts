@@ -12,6 +12,7 @@ export const dynamic = "force-static";
 
 export async function GET() {
   const urls = [
+    { loc: `${baseUrl}/advice/the-art-of-dressing-architectural-windows`, changefreq: "weekly", priority: "0.85" },
     ...[...architecturalPages, ...phaseTwoPages].map(page => ({ loc: `${baseUrl}${page.route}`, changefreq: "monthly", priority: "0.80" })),
     { loc: `${baseUrl}/curved-window-curtains`, changefreq: "monthly", priority: "0.80" },
     { loc: `${baseUrl}/curtain-care-and-styling`, changefreq: "monthly", priority: "0.80" },

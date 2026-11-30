@@ -50,6 +50,11 @@ const categoryOptions = [
   "Installation",
   "General",
   "Comparisons",
+  "Styling & dressing",
+  "Architecture & interiors",
+  "Materials & colour",
+  "Light & privacy",
+  "Everyday living",
 ];
 
 const relatedServiceOptions = [

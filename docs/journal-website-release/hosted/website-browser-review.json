@@ -1,0 +1,781 @@
+{
+  "base": "https://apexcurtains-43nc-o91792r1i-hamzas-projects-4ef62f35.vercel.app",
+  "checkedAt": "2026-11-30T06:26:44.528Z",
+  "pages": [
+    {
+      "id": 7,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 19,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 20,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 21,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 22,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 23,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 24,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 25,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 26,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 27,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 28,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 29,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 30,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 31,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 32,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 33,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 34,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 35,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 36,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 37,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 38,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 39,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 40,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 41,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 42,
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "journal",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 7,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 19,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 20,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 21,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 22,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 23,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 24,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 25,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 26,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 27,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 28,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 29,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 30,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 31,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 32,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 33,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 34,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 35,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 36,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 37,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 38,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 39,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 40,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 41,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": 42,
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "journal",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "best-curtains-for-apex-windows-styles-that-actually-work",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0001&source=direct&window=apex"
+    },
+    {
+      "slug": "styling-curtains-for-curved-windows",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0002&source=direct&window=curved"
+    },
+    {
+      "slug": "dressing-double-height-windows",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0003&source=direct&window=double-height"
+    },
+    {
+      "slug": "styling-curtains-for-panoramic-windows",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0004&source=direct&window=panoramic"
+    },
+    {
+      "slug": "dressing-arched-windows-with-curtains",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0005&source=direct&window=arched"
+    },
+    {
+      "slug": "dressing-triangular-windows-in-a-living-space",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0006&source=direct&window=triangular"
+    },
+    {
+      "slug": "styling-curtains-in-a-room-with-angled-glazing",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0007&source=direct&window=angled"
+    },
+    {
+      "slug": "dressing-a-glazed-gable-as-part-of-the-whole-room",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0008&source=direct&window=gable"
+    },
+    {
+      "slug": "styling-curtains-for-trapezoidal-windows",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0009&source=direct&window=trapezoidal"
+    },
+    {
+      "slug": "dressing-a-circular-window-with-curtains",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0010&source=direct&window=circular"
+    },
+    {
+      "slug": "styling-curtains-below-a-half-moon-fanlight",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0011&source=direct&window=half-moon"
+    },
+    {
+      "slug": "dressing-a-polygonal-window-with-a-calm-curtain-line",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0012&source=direct&window=polygonal"
+    },
+    {
+      "slug": "curtain-styling-in-a-sawtooth-roof-conversion",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0013&source=direct&window=sawtooth"
+    },
+    {
+      "slug": "dressing-mezzanine-windows-from-two-levels",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0014&source=direct&window=mezzanine"
+    },
+    {
+      "slug": "styling-curtains-below-clerestory-windows",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0015&source=direct&window=clerestory"
+    },
+    {
+      "slug": "softening-industrial-windows-with-curtains",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0016&source=direct&window=industrial-conversion"
+    },
+    {
+      "slug": "styling-penthouse-curtains-for-views-and-evening-use",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0017&source=direct&window=penthouse"
+    },
+    {
+      "slug": "dressing-split-level-rooms-with-curtains",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0018&source=direct&window=split-level"
+    },
+    {
+      "slug": "curtain-styling-for-courtyard-facing-rooms",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0019&source=direct&window=courtyard"
+    },
+    {
+      "slug": "styling-orangery-curtains-with-an-exposed-roof-lantern",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0020&source=direct&window=orangery"
+    },
+    {
+      "slug": "curtain-styling-in-a-glass-box-extension",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0021&source=direct&window=glass-box-extension"
+    },
+    {
+      "slug": "styling-curtains-beside-retractable-glass-walls",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0022&source=direct&window=retractable-glass-wall"
+    },
+    {
+      "slug": "styling-curtains-around-an-oversized-pivot-door",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0023&source=direct&window=pivot-door"
+    },
+    {
+      "slug": "dressing-a-bow-window-with-a-window-seat",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0024&source=direct&window=bow"
+    },
+    {
+      "slug": "styling-curtains-for-an-oversized-bay-window",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0025&source=direct&window=oversized-bay"
+    },
+    {
+      "device": "desktop",
+      "serverFilter": true
+    },
+    {
+      "slug": "best-curtains-for-apex-windows-styles-that-actually-work",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0001&source=direct&window=apex"
+    },
+    {
+      "slug": "styling-curtains-for-curved-windows",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0002&source=direct&window=curved"
+    },
+    {
+      "slug": "dressing-double-height-windows",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0003&source=direct&window=double-height"
+    },
+    {
+      "slug": "styling-curtains-for-panoramic-windows",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0004&source=direct&window=panoramic"
+    },
+    {
+      "slug": "dressing-arched-windows-with-curtains",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0005&source=direct&window=arched"
+    },
+    {
+      "slug": "dressing-triangular-windows-in-a-living-space",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0006&source=direct&window=triangular"
+    },
+    {
+      "slug": "styling-curtains-in-a-room-with-angled-glazing",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0007&source=direct&window=angled"
+    },
+    {
+      "slug": "dressing-a-glazed-gable-as-part-of-the-whole-room",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0008&source=direct&window=gable"
+    },
+    {
+      "slug": "styling-curtains-for-trapezoidal-windows",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0009&source=direct&window=trapezoidal"
+    },
+    {
+      "slug": "dressing-a-circular-window-with-curtains",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0010&source=direct&window=circular"
+    },
+    {
+      "slug": "styling-curtains-below-a-half-moon-fanlight",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0011&source=direct&window=half-moon"
+    },
+    {
+      "slug": "dressing-a-polygonal-window-with-a-calm-curtain-line",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0012&source=direct&window=polygonal"
+    },
+    {
+      "slug": "curtain-styling-in-a-sawtooth-roof-conversion",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0013&source=direct&window=sawtooth"
+    },
+    {
+      "slug": "dressing-mezzanine-windows-from-two-levels",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0014&source=direct&window=mezzanine"
+    },
+    {
+      "slug": "styling-curtains-below-clerestory-windows",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0015&source=direct&window=clerestory"
+    },
+    {
+      "slug": "softening-industrial-windows-with-curtains",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0016&source=direct&window=industrial-conversion"
+    },
+    {
+      "slug": "styling-penthouse-curtains-for-views-and-evening-use",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0017&source=direct&window=penthouse"
+    },
+    {
+      "slug": "dressing-split-level-rooms-with-curtains",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0018&source=direct&window=split-level"
+    },
+    {
+      "slug": "curtain-styling-for-courtyard-facing-rooms",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0019&source=direct&window=courtyard"
+    },
+    {
+      "slug": "styling-orangery-curtains-with-an-exposed-roof-lantern",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0020&source=direct&window=orangery"
+    },
+    {
+      "slug": "curtain-styling-in-a-glass-box-extension",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0021&source=direct&window=glass-box-extension"
+    },
+    {
+      "slug": "styling-curtains-beside-retractable-glass-walls",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0022&source=direct&window=retractable-glass-wall"
+    },
+    {
+      "slug": "styling-curtains-around-an-oversized-pivot-door",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0023&source=direct&window=pivot-door"
+    },
+    {
+      "slug": "dressing-a-bow-window-with-a-window-seat",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0024&source=direct&window=bow"
+    },
+    {
+      "slug": "styling-curtains-for-an-oversized-bay-window",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0025&source=direct&window=oversized-bay"
+    },
+    {
+      "device": "mobile",
+      "serverFilter": true
+    },
+    {
+      "slug": "best-curtains-for-apex-windows-styles-that-actually-work",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-for-curved-windows",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-double-height-windows",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-for-panoramic-windows",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-arched-windows-with-curtains",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-triangular-windows-in-a-living-space",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-in-a-room-with-angled-glazing",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-a-glazed-gable-as-part-of-the-whole-room",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-for-trapezoidal-windows",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-a-circular-window-with-curtains",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-below-a-half-moon-fanlight",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-a-polygonal-window-with-a-calm-curtain-line",
+      "noJavaScript": true
+    },
+    {
+      "slug": "curtain-styling-in-a-sawtooth-roof-conversion",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-mezzanine-windows-from-two-levels",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-below-clerestory-windows",
+      "noJavaScript": true
+    },
+    {
+      "slug": "softening-industrial-windows-with-curtains",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-penthouse-curtains-for-views-and-evening-use",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-split-level-rooms-with-curtains",
+      "noJavaScript": true
+    },
+    {
+      "slug": "curtain-styling-for-courtyard-facing-rooms",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-orangery-curtains-with-an-exposed-roof-lantern",
+      "noJavaScript": true
+    },
+    {
+      "slug": "curtain-styling-in-a-glass-box-extension",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-beside-retractable-glass-walls",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-around-an-oversized-pivot-door",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-a-bow-window-with-a-window-seat",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-for-an-oversized-bay-window",
+      "noJavaScript": true
+    }
+  ],
+  "errors": []
+}

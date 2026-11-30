@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import GuidesPreview from "@/components/homepage/GuidesPreview";
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   ArrowLeft,
@@ -144,9 +144,10 @@ const categories = [
 
 type Props = {
   posts: AdvicePost[];
+  collectionFeature?: ReactNode;
 };
 
-export default function AdvicePageClient({ posts }: Props) {
+export default function AdvicePageClient({ posts, collectionFeature }: Props) {
   const [activeCategory, setActiveCategory] = useState("All");
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
@@ -263,6 +264,7 @@ export default function AdvicePageClient({ posts }: Props) {
         </nav>
       </section>
 
+      {collectionFeature}
       {[
         { title: "Selected reading", articles: featuredPosts },
         { title: "Advice library", articles: libraryPosts },

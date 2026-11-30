@@ -7,6 +7,7 @@ import {
 } from "@/lib/visualiser/room-design";
 import { resolveLook } from "@/lib/visualiser/catalogue";
 import "./visualiser.css";
+import { DressingGateway } from "@/components/advice/dressing/DressingConnections";
 
 export const metadata: Metadata = {
   title: "Apex Curtain Room Visualiser | Explore Oslo Colours",
@@ -111,6 +112,7 @@ export default async function Page({
           </nav>
         </div>
       </section>
+      <DressingGateway />
     </main>
   );
 }

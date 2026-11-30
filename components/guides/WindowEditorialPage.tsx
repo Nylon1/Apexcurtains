@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { WindowStory } from "@/lib/window-stories";
 import { SITE_URL } from "@/lib/seo-metadata";
 import { SERVICE_AREAS } from "@/lib/service-area";
+import {DressingReadLink} from "@/components/advice/dressing/DressingConnections";
 
 export default function WindowEditorialPage({
   story,
@@ -215,6 +216,7 @@ export default function WindowEditorialPage({
           </details>
         ))}
       </section>
+      {story.path==="/triangular-window-curtains"&&<DressingReadLink windowId="triangular"/>}
       <section className="editorial-cta">
         <p className="editorial-eyebrow">Your room, thoughtfully dressed</p>
         <h2>

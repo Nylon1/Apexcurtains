@@ -1,0 +1,405 @@
+{
+  "checkedAt": "2026-11-30T06:27:51.957Z",
+  "fullPageAxe": [
+    {
+      "path": "/",
+      "status": 200,
+      "violations": []
+    },
+    {
+      "path": "/advice/the-art-of-dressing-architectural-windows",
+      "status": 200,
+      "violations": []
+    },
+    {
+      "path": "/advice/styling-curtains-for-curved-windows",
+      "status": 200,
+      "violations": []
+    },
+    {
+      "path": "/curved-window-curtains",
+      "status": 200,
+      "violations": []
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "violations": []
+    },
+    {
+      "path": "/architectural-curtain-project-planner",
+      "status": 200,
+      "violations": []
+    }
+  ],
+  "links": [
+    {
+      "path": "/gallery/jesmond",
+      "status": 200
+    },
+    {
+      "path": "/advice/the-art-of-dressing-architectural-windows",
+      "status": 200
+    },
+    {
+      "path": "/curtain-care-and-styling",
+      "status": 200
+    },
+    {
+      "path": "/curtain-fabrics",
+      "status": 200
+    },
+    {
+      "path": "/curtain-headings",
+      "status": 200
+    },
+    {
+      "path": "/apex-curtains",
+      "status": 200
+    },
+    {
+      "path": "/curtain-linings",
+      "status": 200
+    },
+    {
+      "path": "/room-visualiser?room=double-pinch-gable&colour=linen",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0001&source=direct&window=apex",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-curtains-for-curved-windows",
+      "status": 200
+    },
+    {
+      "path": "/advice/dressing-double-height-windows",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-curtains-for-panoramic-windows",
+      "status": 200
+    },
+    {
+      "path": "/advice/dressing-arched-windows-with-curtains",
+      "status": 200
+    },
+    {
+      "path": "/gallery/hemel-hempstead",
+      "status": 200
+    },
+    {
+      "path": "/curved-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/curtain-tiebacks",
+      "status": 200
+    },
+    {
+      "path": "/curtain-colours-and-tones",
+      "status": 200
+    },
+    {
+      "path": "/room-visualiser",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0002&source=direct&window=curved",
+      "status": 200
+    },
+    {
+      "path": "/gallery/double-height-dining-room",
+      "status": 200
+    },
+    {
+      "path": "/advice/best-curtains-for-apex-windows-styles-that-actually-work",
+      "status": 200
+    },
+    {
+      "path": "/gallery/twilight",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0003&source=direct&window=double-height",
+      "status": 200
+    },
+    {
+      "path": "/gallery/coventry-cottage-wave-pleat-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0004&source=direct&window=panoramic",
+      "status": 200
+    },
+    {
+      "path": "/advice",
+      "status": 200
+    },
+    {
+      "path": "/gallery/pinch-pleat-curtains-oxford-oxford",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0005&source=direct&window=arched",
+      "status": 200
+    },
+    {
+      "path": "/advice/should-apex-window-curtains-go-to-the-floor",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0006&source=direct&window=triangular",
+      "status": 200
+    },
+    {
+      "path": "/tall-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-curtains-in-a-room-with-angled-glazing",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-curtains-for-trapezoidal-windows",
+      "status": 200
+    },
+    {
+      "path": "/gallery/rickmansworth",
+      "status": 200
+    },
+    {
+      "path": "/panoramic-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0007&source=direct&window=angled",
+      "status": 200
+    },
+    {
+      "path": "/advice/dressing-triangular-windows-in-a-living-space",
+      "status": 200
+    },
+    {
+      "path": "/triangular-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/arched-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0008&source=direct&window=gable",
+      "status": 200
+    },
+    {
+      "path": "/advice/curtain-styling-in-a-sawtooth-roof-conversion",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0009&source=direct&window=trapezoidal",
+      "status": 200
+    },
+    {
+      "path": "/advice/dressing-a-polygonal-window-with-a-calm-curtain-line",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0010&source=direct&window=circular",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-curtains-below-a-half-moon-fanlight",
+      "status": 200
+    },
+    {
+      "path": "/angled-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/gable-end-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0011&source=direct&window=half-moon",
+      "status": 200
+    },
+    {
+      "path": "/advice/dressing-a-circular-window-with-curtains",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-curtains-below-clerestory-windows",
+      "status": 200
+    },
+    {
+      "path": "/trapezoidal-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0012&source=direct&window=polygonal",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-curtains-for-an-oversized-bay-window",
+      "status": 200
+    },
+    {
+      "path": "/circular-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0013&source=direct&window=sawtooth",
+      "status": 200
+    },
+    {
+      "path": "/advice/softening-industrial-windows-with-curtains",
+      "status": 200
+    },
+    {
+      "path": "/half-moon-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-orangery-curtains-with-an-exposed-roof-lantern",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0014&source=direct&window=mezzanine",
+      "status": 200
+    },
+    {
+      "path": "/advice/dressing-split-level-rooms-with-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0015&source=direct&window=clerestory",
+      "status": 200
+    },
+    {
+      "path": "/polygonal-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/advice/dressing-mezzanine-windows-from-two-levels",
+      "status": 200
+    },
+    {
+      "path": "/sawtooth-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0016&source=direct&window=industrial-conversion",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-penthouse-curtains-for-views-and-evening-use",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0017&source=direct&window=penthouse",
+      "status": 200
+    },
+    {
+      "path": "/mezzanine-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-curtains-beside-retractable-glass-walls",
+      "status": 200
+    },
+    {
+      "path": "/advice/styling-curtains-around-an-oversized-pivot-door",
+      "status": 200
+    },
+    {
+      "path": "/clerestory-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0018&source=direct&window=split-level",
+      "status": 200
+    },
+    {
+      "path": "/advice/curtain-styling-in-a-glass-box-extension",
+      "status": 200
+    },
+    {
+      "path": "/industrial-conversion-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0019&source=direct&window=courtyard",
+      "status": 200
+    },
+    {
+      "path": "/penthouse-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0020&source=direct&window=orangery",
+      "status": 200
+    },
+    {
+      "path": "/advice/curtain-styling-for-courtyard-facing-rooms",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0021&source=direct&window=glass-box-extension",
+      "status": 200
+    },
+    {
+      "path": "/split-level-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0022&source=direct&window=retractable-glass-wall",
+      "status": 200
+    },
+    {
+      "path": "/courtyard-glazing-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0023&source=direct&window=pivot-door",
+      "status": 200
+    },
+    {
+      "path": "/orangery-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0024&source=direct&window=bow",
+      "status": 200
+    },
+    {
+      "path": "/glass-box-extension-curtains",
+      "status": 200
+    },
+    {
+      "path": "/architectural-curtain-project-planner?journal=AJ-0025&source=direct&window=oversized-bay",
+      "status": 200
+    },
+    {
+      "path": "/retractable-glass-wall-curtains",
+      "status": 200
+    },
+    {
+      "path": "/advice/dressing-a-bow-window-with-a-window-seat",
+      "status": 200
+    },
+    {
+      "path": "/oversized-pivot-door-curtains",
+      "status": 200
+    },
+    {
+      "path": "/bow-window-curtains",
+      "status": 200
+    },
+    {
+      "path": "/oversized-bay-window-curtains",
+      "status": 200
+    }
+  ]
+}
