@@ -2,7 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { buildTopicRegister, launchOrder } from "../lib/journal/topics";
 import { windowCatalogue } from "../lib/architectural-windows/catalogue";
 import {
-  journalStories,
+  referenceStories as journalStories,
   journalSources,
   storyMarkdown,
 } from "../lib/journal/content";

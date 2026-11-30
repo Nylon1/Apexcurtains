@@ -1,0 +1,109 @@
+{
+  "edition": "R03",
+  "generatedAt": "2026-11-30T00:58:01.579Z",
+  "proofs": 500,
+  "concepts": 5,
+  "formats": 5,
+  "articles": [
+    {
+      "id": "AJ-0006",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0007",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0008",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0009",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0010",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0011",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0012",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0013",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0014",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0015",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0016",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0017",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0018",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0019",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0020",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0021",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0022",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0023",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0024",
+      "proofs": 25,
+      "approved": false
+    },
+    {
+      "id": "AJ-0025",
+      "proofs": 25,
+      "approved": false
+    }
+  ]
+}

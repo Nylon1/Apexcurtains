@@ -33,7 +33,7 @@ export function DressingGateway() {
       <p>Materials in the room</p>
       <h2>{COLLECTION_TITLE}</h2>
       <nav aria-label="Curtain dressing articles">
-        {journalStories.map((s) => (
+        {journalStories.slice(0,5).map((s) => (
           <Link key={s.id} href={articlePath(s)}>
             {s.title}
           </Link>
@@ -48,7 +48,7 @@ export function DressingCollectionPromo() {
       <p>Apex Journal / A collection</p>
       <h2>{COLLECTION_TITLE}</h2>
       <p>
-        Shape, scale, cloth and the way a room is lived in. Explore five visual
+        Shape, scale, cloth and the way a room is lived in. Explore twenty-five visual
         stories for architectural glazing.
       </p>
       <Link href={COLLECTION_URL}>Discover the collection</Link>

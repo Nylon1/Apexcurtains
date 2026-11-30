@@ -2,17 +2,8 @@ import { z } from "zod";
 import { journalStories } from "./content";
 import { windowCatalogue } from "@/lib/architectural-windows/catalogue";
 
-export const channels = [
-  "facebook",
-  "instagram",
-  "pinterest",
-  "linkedin",
-  "x",
-  "google-business",
-  "tiktok",
-  "youtube",
-] as const;
-export type Channel = (typeof channels)[number];
+import {channels,type Channel} from "./channels";
+export {channels,type Channel} from "./channels";
 export const formats = {
   portrait: { name: "Portrait post", width: 1080, height: 1350 },
   square: { name: "Square post", width: 1080, height: 1080 },

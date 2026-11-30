@@ -1,0 +1,386 @@
+{
+  "edition": "R03",
+  "status": "Draft, not publication approval or a search-demand forecast",
+  "articles": [
+    {
+      "id": "AJ-0006",
+      "window": "triangular",
+      "title": "Dressing a triangular window without losing its outline",
+      "proposedSlug": "dressing-triangular-windows-in-a-living-space",
+      "readerTask": "Compose one triangular feature beside ordinary furniture and compare shaped framing with full rectangular closure.",
+      "differentiation": "The apex reference concerns a symmetrical gable and exposed upper triangle; this article concerns a single diagonal and deliberate rectangular coverage.",
+      "limits": "Level route above high corner is conditional on headroom and support. No sloping travel or motor capability is inferred.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0007",
+      "window": "angled",
+      "title": "Styling curtains in a room with angled glazing",
+      "proposedSlug": "styling-curtains-in-a-room-with-angled-glazing",
+      "readerTask": "Make an asymmetric roof room feel composed through colour, furniture and deliberate closure.",
+      "differentiation": "The existing angled guide explains technical solutions; this editorial tests the visual effect of unequal wall coverage and room coordination.",
+      "limits": "No universal mounting offset, slope operation or night-privacy performance is promised.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0008",
+      "window": "gable",
+      "title": "Dressing a glazed gable as part of the whole room",
+      "proposedSlug": "dressing-a-glazed-gable-as-part-of-the-whole-room",
+      "readerTask": "Coordinate a broad gable, garden access and a separately changing lower evening layer.",
+      "differentiation": "The apex reference studies the pointed silhouette; this story prioritises the whole living elevation, threshold and independent lower-door use.",
+      "limits": "Upper triangle stays exposed in every concept. No full-gable closure, sloping travel or night blackout is implied.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0009",
+      "window": "trapezoidal",
+      "title": "Styling curtains for trapezoidal windows",
+      "proposedSlug": "styling-curtains-for-trapezoidal-windows",
+      "readerTask": "Choose the visual effect of full rectangular closure over unequal jambs.",
+      "differentiation": "The technical trapezoidal guide sets out configurations; this article concentrates on the evening rectangle, pattern and asymmetric wall colour.",
+      "limits": "The high level route is illustrative and conditional. No generic support, motor, slope or recess approval is supplied.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0010",
+      "window": "circular",
+      "title": "Dressing a circular window with curtains",
+      "proposedSlug": "dressing-a-circular-window-with-curtains",
+      "readerTask": "Compose a circular opening within a rectangular curtain envelope and decide when its outline should remain visible.",
+      "differentiation": "The circular authority page explains feasible configurations; this story explores reveal, furniture scale and daytime versus evening composition.",
+      "limits": "No circular carrier travel, motorisation of a vertical circle, ventilation outcome or privacy guarantee is inferred.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0011",
+      "window": "half-moon",
+      "title": "Styling curtains below a half-moon fanlight",
+      "proposedSlug": "styling-curtains-below-a-half-moon-fanlight",
+      "readerTask": "Choose the interior effect and privacy consequences of leaving a semicircular upper light exposed.",
+      "differentiation": "The arched reference shows level full-height cover above the crown; this article deliberately studies a lower layer beneath a fanlight.",
+      "limits": "Upper fanlight is uncovered in all studies. No semicircular motorised travel or full-window darkness is implied.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0012",
+      "window": "polygonal",
+      "title": "Dressing a polygonal window with a calm curtain line",
+      "proposedSlug": "dressing-a-polygonal-window-with-a-calm-curtain-line",
+      "readerTask": "Compose a flat multi-sided opening and compare its outline with a simpler rectangular cover.",
+      "differentiation": "This article separates a flat polygon from a faceted bay and concentrates on visual legibility rather than repeating the technical configuration guide.",
+      "limits": "No perimeter-travelling curtain, sharp hardware corner or motorised vertical polygon is proposed.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0013",
+      "window": "sawtooth",
+      "title": "Curtain styling in a sawtooth-roof conversion",
+      "proposedSlug": "curtain-styling-in-a-sawtooth-roof-conversion",
+      "readerTask": "Create a softer occupied zone while distinguishing vertical curtain coverage from rooflight light control.",
+      "differentiation": "The technical sawtooth guide considers the building interfaces; this story concerns the lower room's visual rhythm, layers and daily use.",
+      "limits": "No roof curtain system, sloping rooflight travel, acoustic rating or whole-room darkness is shown or promised.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0014",
+      "window": "mezzanine",
+      "title": "Dressing mezzanine windows from two levels",
+      "proposedSlug": "dressing-mezzanine-windows-from-two-levels",
+      "readerTask": "Review curtain scale, upper-level privacy and daily operation from a mezzanine rather than only from below.",
+      "differentiation": "The double-height reference concerns room scale; this article focuses on the occupied gallery's near view, floor interface and different sightlines.",
+      "limits": "The fabric never crosses a floor or balustrade in the study. No customer high-level access or generic motor capacity is proposed.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0015",
+      "window": "clerestory",
+      "title": "Styling curtains below clerestory windows",
+      "proposedSlug": "styling-curtains-below-clerestory-windows",
+      "readerTask": "Decide whether a lower curtain layer can serve daily use while deliberately leaving the clerestory exposed.",
+      "differentiation": "The technical clerestory guide assesses upper-level solutions; this article concentrates on the visual and practical choice to separate the upper and lower envelopes.",
+      "limits": "No treatment of the high strip is illustrated. Lower lining cannot guarantee darkness, glare control or privacy at the upper glazing.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0016",
+      "window": "industrial-conversion",
+      "title": "Softening industrial windows with curtains",
+      "proposedSlug": "softening-industrial-windows-with-curtains",
+      "readerTask": "Retain industrial character while introducing cloth, layered views and a more considered occupied area.",
+      "differentiation": "The authority guide addresses industrial building constraints; the editorial addresses material hierarchy, window-grid rhythm and interior coordination.",
+      "limits": "No acoustic, thermal, fire or fixing performance is implied by the concept or material reference.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0017",
+      "window": "penthouse",
+      "title": "Styling penthouse curtains for views and evening use",
+      "proposedSlug": "styling-penthouse-curtains-for-views-and-evening-use",
+      "readerTask": "Compose a skyline-facing living area while separating principal-window coverage from terrace-door use.",
+      "differentiation": "The panoramic reference concentrates on the broad outlook; this story adds terrace circulation, high-level external sightlines and an explicitly uncovered door.",
+      "limits": "The terrace door stays exposed in every comparison. No full-facade privacy, building access or motor capability is assumed.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0018",
+      "window": "split-level",
+      "title": "Dressing split-level rooms with curtains",
+      "proposedSlug": "dressing-split-level-rooms-with-curtains",
+      "readerTask": "Connect a split-level interior visually while keeping curtain drop and movement related to the correct finished floor.",
+      "differentiation": "The mezzanine story concerns an upper occupied gallery; this article concerns lower steps, separate hem datums and the impossibility of one moving panel changing length.",
+      "limits": "No panel crosses a step in the study. No diagonal hem, shared drop or customer hardware adjustment is proposed.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0019",
+      "window": "courtyard",
+      "title": "Curtain styling for courtyard-facing rooms",
+      "proposedSlug": "curtain-styling-for-courtyard-facing-rooms",
+      "readerTask": "Coordinate the visual connection and privacy between occupied rooms across a courtyard.",
+      "differentiation": "The technical guide covers the glazing arrangement; this article studies reciprocal sightlines, the lining seen from another room and separate room uses.",
+      "limits": "No guaranteed sheer privacy, full-courtyard coverage or moisture-resistant fabric performance is claimed.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0020",
+      "window": "orangery",
+      "title": "Styling orangery curtains with an exposed roof lantern",
+      "proposedSlug": "styling-orangery-curtains-with-an-exposed-roof-lantern",
+      "readerTask": "Compose curtains around an orangery's vertical perimeter while keeping roof-lantern light separate.",
+      "differentiation": "The orangery authority page addresses the construction; this editorial uses piers, furniture and independent perimeter sections to organise daily living.",
+      "limits": "The lantern is uncovered in all studies. No roof curtain, whole-room blackout, generic fixing or thermal rating is proposed.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0021",
+      "window": "glass-box-extension",
+      "title": "Curtain styling in a glass-box extension",
+      "proposedSlug": "curtain-styling-in-a-glass-box-extension",
+      "readerTask": "Give one occupied elevation a supported soft edge while naming the roof and return left exposed.",
+      "differentiation": "The technical glass-box guide assesses support interfaces; this editorial focuses on material continuity with the original house and the actual curtain envelope.",
+      "limits": "No fixing to glass, roof curtain, unsupported corner or whole-box thermal/privacy result is implied.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0022",
+      "window": "retractable-glass-wall",
+      "title": "Styling curtains beside retractable glass walls",
+      "proposedSlug": "styling-curtains-beside-retractable-glass-walls",
+      "readerTask": "Coordinate two different open positions and an understandable daily routine around moving glass.",
+      "differentiation": "The technical guide considers the glazing mechanism; this article explains the customer sequence, resting cloth and evening room without claiming a tested interlock.",
+      "limits": "Glass remains closed in all concepts. No validated panel-parking layout, shared pocket or automated coordination is implied.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0023",
+      "window": "pivot-door",
+      "title": "Styling curtains around an oversized pivot door",
+      "proposedSlug": "styling-curtains-around-an-oversized-pivot-door",
+      "readerTask": "Understand the whole pivot sweep, choose a clear resting arrangement and make the closed curtain belong to the room.",
+      "differentiation": "The authority guide assesses pivot interfaces; this editorial connects the movement envelope with fullness, furniture and an understandable everyday routine.",
+      "limits": "All concepts show a closed leaf. They do not validate setback, opening range, motorisation or an automatic interlock.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0024",
+      "window": "bow",
+      "title": "Dressing a bow window with a window seat",
+      "proposedSlug": "dressing-a-bow-window-with-a-window-seat",
+      "readerTask": "Choose whether a bow's built-in seat remains inside or behind the curtain enclosure, with a consistent moving hem.",
+      "differentiation": "The curved reference follows a continuous horizontal sweep; this story tests a straight-mouth alternative around a projecting bow and a real window-seat conflict.",
+      "limits": "The illustrated route is straight across the mouth. No variable hem, cloth through joinery or seat-height change during travel is allowed.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    },
+    {
+      "id": "AJ-0025",
+      "window": "oversized-bay",
+      "title": "Styling curtains for an oversized bay window",
+      "proposedSlug": "styling-curtains-for-an-oversized-bay-window",
+      "readerTask": "Compose a deep three-sided bay through its return views, separate stacks and clear occupied floor.",
+      "differentiation": "The bow article focuses on a seat and straight-mouth alternative; this story follows a faceted deep bay in horizontal plan and examines return-side composition.",
+      "limits": "No seat lies in the illustrated route. Exact sharp corners, bend radii, motor loads and stack dimensions are not specified.",
+      "primarySourceIds": [
+        "ks",
+        "cs",
+        "shuttle",
+        "fes",
+        "pt"
+      ],
+      "engineering": "Individual assessment and supplier confirmation. No dimensions, fixing capacities, motor clearances or performance values are specified.",
+      "rights": "Not confirmed for publication or social reuse.",
+      "approval": "Technical, editorial, search-intent and authorised publication reviews remain outstanding."
+    }
+  ]
+}

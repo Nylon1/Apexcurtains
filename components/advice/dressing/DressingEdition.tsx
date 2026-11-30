@@ -265,7 +265,7 @@ export default function DressingEdition({
             ))}
           </ul>
           <p>
-            Research checked 29 November 2026. No universal fullness ratio,
+            Research checked {story.researchDate||"29 November 2026"}. No universal fullness ratio,
             fixing capacity, track radius, motor clearance or performance
             guarantee is specified here.
           </p>
@@ -277,6 +277,8 @@ export default function DressingEdition({
           <h2>Continue the collection.</h2>
           {journalStories
             .filter((s) => s.id !== story.id)
+            .filter((s)=>!story.relatedArticles||story.relatedArticles.includes(s.id))
+            .slice(0,4)
             .map((s) => (
               <Link href={articlePath(s)} key={s.id}>
                 {s.title}

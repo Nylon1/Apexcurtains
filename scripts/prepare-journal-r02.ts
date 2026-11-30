@@ -1,7 +1,7 @@
 import {readFile,writeFile,mkdir,stat} from "node:fs/promises";
 import {createHash} from "node:crypto";
 import sharp from "sharp";
-import {journalStories,storyMarkdown,journalSources} from "../lib/journal/content";
+import {referenceStories as journalStories,storyMarkdown,journalSources} from "../lib/journal/content";
 import {journalVisuals,fabricReference} from "../lib/journal/visuals";
 import {creativeConcepts} from "../lib/journal/creative-concepts";
 import {formats,channels} from "../lib/journal/model";

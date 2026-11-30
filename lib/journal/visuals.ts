@@ -1,4 +1,5 @@
 import oslo from "@/lib/oslo-fabrics.json";
+import {launchRecords} from "./launch";
 
 export type EditorialMedia = {
   src: string;
@@ -242,3 +243,7 @@ journalVisuals["AJ-0002"].study = "/journal/r02/curved-study.webp";
 journalVisuals["AJ-0003"].study = "/journal/r02/double-height-study.webp";
 journalVisuals["AJ-0004"].study = "/journal/r02/panoramic-study.webp";
 journalVisuals["AJ-0005"].study = "/journal/r02/arched-study.webp";
+for(const entry of launchRecords){
+ const {detailRef,roomRef,...direction}=entry.visual;
+ journalVisuals[entry.id]={...direction,texture:direction.texture.toLowerCase(),lessons:direction.lessons as [string,string,string],dressingSteps:direction.dressingSteps as [string,string,string],detail:journalVisuals[detailRef].detail,room:journalVisuals[roomRef].room,study:`/journal/r03/${entry.windowId}-study${entry.windowId==="sawtooth"||entry.windowId==="bow"?"-v2":""}.webp`};
+}

@@ -1,5 +1,6 @@
-import { channels } from "./model";
-const articleIds = ["AJ-0001", "AJ-0002", "AJ-0003", "AJ-0004", "AJ-0005"];
+import { channels } from "./channels";
+// Keep enquiry validation small. The article fixture agreement is checked in test:journal.
+const articleIds = Array.from({length:25},(_,i)=>`AJ-${String(i+1).padStart(4,"0")}`);
 export function journalContext(article: unknown, source: unknown) {
   if (typeof article !== "string" || !articleIds.includes(article))
     return undefined;

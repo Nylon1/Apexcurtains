@@ -1,6 +1,7 @@
 import type { JournalStory } from "@/lib/journal/content";
 import Image from "next/image";
 import { journalVisuals } from "@/lib/journal/visuals";
+import JournalArrangement,{launchGeometryKinds} from "./JournalArrangement";
 
 function Room({
   kind,
@@ -11,6 +12,7 @@ function Room({
   mode: string;
   colour: string;
 }) {
+  if(launchGeometryKinds.has(kind))return <JournalArrangement kind={kind} mode={mode} colour={colour}/>;
   const id = `study-${kind}-${mode}`;
   const tall = kind === "double-height";
   const curve = kind === "curved";

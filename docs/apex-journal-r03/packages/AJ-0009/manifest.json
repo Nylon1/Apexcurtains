@@ -1,0 +1,120 @@
+{
+  "article": "AJ-0009",
+  "hero": {
+    "src": "/architectural-windows/trapezoidal-concept.webp",
+    "width": 1536,
+    "height": 1024,
+    "kind": "concept",
+    "alt": "Illustrative trapezoidal interior with curtains; not an Apex installation",
+    "caption": "AI-generated architectural concept. Not an Apex installation.",
+    "concept": "trapezoidal"
+  },
+  "detail": {
+    "src": "/projects/portfolio/hemel-hempstead-5.webp",
+    "width": 1500,
+    "height": 2000,
+    "alt": "Gathered heading, even curtain folds and a matching fabric tieback at Hemel Hempstead",
+    "caption": "Hemel Hempstead. Genuine Apex heading and tieback detail at a sloping window. A material reference, not evidence of another window geometry.",
+    "kind": "genuine",
+    "href": "/gallery/hemel-hempstead",
+    "focus": [
+      0.58,
+      0.4
+    ]
+  },
+  "material": {
+    "src": "/atelier-images/fabric-swatch-still-life.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": "Illustrative arrangement of neutral, olive and ink textile swatches with sewing scissors",
+    "caption": "Illustrative textile still life. Not identified product samples or a photograph of an Apex installation.",
+    "kind": "concept"
+  },
+  "fabric": {
+    "name": "Parchment",
+    "reference": "7154/022",
+    "image": "/fabrics/oslo/parchment.jpg",
+    "source": "https://www.prestigious.co.uk/fabrics-detail/oslo-fjord/oslo-oslo-fjord/oslo-parchment/",
+    "imageSource": "https://www.prestigious.co.uk/wp-content/uploads/product_images/thumbs/7154-022%20oslo%20parchment.jpg"
+  },
+  "study": {
+    "src": "/journal/r03/trapezoidal-study.webp",
+    "kind": "AI-generated concept",
+    "sha256": "17a3524ac9fa29f4a6240e08c94cbebfe78167d5bd33e764bed14b6b8986536e",
+    "bytes": 185070,
+    "coverage": [
+      {
+        "id": "open",
+        "label": "Open arrangement",
+        "title": "The open view and resting cloth",
+        "note": "A high level track frames a four-sided trapezoid with unequal jambs. Suitable headroom and structural support above the high corner are assumptions, not supplied dimensions."
+      },
+      {
+        "id": "day",
+        "label": "Daytime layer",
+        "title": "The independent daytime layer",
+        "note": "A rectangular voile filters the complete outlined glazing and some adjacent wall. The curtain does not run down the sloping head."
+      },
+      {
+        "id": "evening",
+        "label": "Evening coverage",
+        "title": "The agreed evening envelope",
+        "note": "A rectangular lined curtain covers the trapezoid and additional wall above the low jamb. No shaped travelling heading is illustrated."
+      }
+    ],
+    "limitations": "The high level route is illustrative and conditional. No generic support, motor, slope or recess approval is supplied."
+  },
+  "edition": "R03",
+  "concepts": {
+    "cover": {
+      "name": "Luxury editorial cover",
+      "purpose": "An immersive photograph and a strong editorial invitation."
+    },
+    "education": {
+      "name": "Educational visual poster",
+      "purpose": "Three useful decisions, supported by a large window photograph."
+    },
+    "comparison": {
+      "name": "Curtain styling comparison",
+      "purpose": "The same architectural setting, open and closed, with explicit coverage limits."
+    },
+    "detail": {
+      "name": "Architectural and fabric detail study",
+      "purpose": "A real curtain detail and a labelled supplier texture reference."
+    },
+    "question": {
+      "name": "Question-led discovery",
+      "purpose": "A specific reader question, a clear image and a reason to read."
+    }
+  },
+  "formats": {
+    "portrait": {
+      "name": "Portrait post",
+      "width": 1080,
+      "height": 1350
+    },
+    "square": {
+      "name": "Square post",
+      "width": 1080,
+      "height": 1080
+    },
+    "story": {
+      "name": "Story and vertical title card",
+      "width": 1080,
+      "height": 1920
+    },
+    "pin": {
+      "name": "Pinterest pin",
+      "width": 1000,
+      "height": 1500
+    },
+    "landscape": {
+      "name": "Landscape link preview",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "status": "Review proofs only. No technical, editorial, media-rights or publication approval recorded.",
+  "publication": "Disabled. No CMS write, business storage activation or social connection.",
+  "scope": "Existing genuine project evidence is referenced, never relabelled as this window category. Supplier swatches do not identify installed fabric. Story JPEGs are still cards, not videos."
+}

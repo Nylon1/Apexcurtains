@@ -3,7 +3,7 @@ import { createClient } from "@supabase/supabase-js";
 import { cache } from "react";
 import { journalStories } from "./content";
 import { reviewDemoAllowed } from "./server";
-// Read only publication flags for the five review references. Never return an
+// Read only publication flags for the review collection. Never return an
 // unpublished body to a public renderer. This preserves CMS unpublish controls.
 export const suppressedJournalSlugs = cache(async () => {
   const db = createClient(

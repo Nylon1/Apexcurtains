@@ -31,6 +31,7 @@ import {
 import {
   journalStories,
   journalSources,
+  journalEdition,
   COLLECTION_URL,
 } from "@/lib/journal/content";
 import {
@@ -74,7 +75,7 @@ const panels = [
   "Insights",
   "Knowledge",
 ] as const;
-const storeKey = "apex-journal-reference-r02";
+const storeKey = "apex-journal-reference-r03";
 function errorText(e: unknown) {
   return e instanceof Error ? e.message : "The action could not be completed.";
 }
@@ -368,7 +369,7 @@ export default function JournalStudio({
         <strong>{demo ? "Review sandbox" : "Private staff workspace"}</strong>
         <p>
           {demo
-            ? "Uses five public-source reference drafts and local browser storage. Review actions are simulated. Do not enter customer details, secrets or real permissions here."
+            ? "Uses 25 public-source review drafts and local browser storage. Review actions are simulated. Do not enter customer details, secrets or real permissions here."
             : "Named editor, technical and publisher roles apply. Production CMS and social publication are disabled in this release candidate."}
         </p>
         {demo && (
@@ -1066,7 +1067,7 @@ function DraftEditor({
             </p>
           ))}
         </details>
-        <Link href={COLLECTION_URL}>Open the five-story review edition ↗</Link>
+        <Link href={COLLECTION_URL}>Open the 25-story review edition ↗</Link>
       </aside>
     </div>
   );
@@ -1087,7 +1088,8 @@ function Creative({
     [renderedKey, setRenderedKey] = useState("");
   const canvas = useRef<HTMLCanvasElement>(null);
   const pack = story ? creativeSocialPackage(story, channel, concept) : undefined;
-  const creativeKey = `${draft.id}:${draft.version}:R02:${concept}:${format}`,
+  const edition=story?journalEdition(draft.articleRef):"R03";
+  const creativeKey = `${draft.id}:${draft.version}:${edition}:${concept}:${format}`,
     captionKey = `${draft.id}:${draft.version}:${concept}:${channel}`;
   const caption = captionEdits[captionKey] ?? pack?.caption ?? "",
     rendered = renderedKey === creativeKey;
@@ -1167,7 +1169,7 @@ function Creative({
               try {
                 downloadBlob(
                   await posterBlob(canvas.current!),
-                  `${draft.articleRef}-R02-${concept}-${format}-REVIEW.jpg`,
+                  `${draft.articleRef}-${edition}-${concept}-${format}-REVIEW.jpg`,
                 );
               } catch (e) {
                 notify(errorText(e));
@@ -1219,7 +1221,7 @@ function Creative({
                   status: "review-proof",
                   rightsConfirmed: draft.rightsConfirmed,
                 },
-                `${draft.articleRef}-R02-${concept}-${channel}-REVIEW.json`,
+                `${draft.articleRef}-${edition}-${concept}-${channel}-REVIEW.json`,
               )
             }
           >
@@ -1229,7 +1231,7 @@ function Creative({
             onClick={() =>
               downloadJSON(
                 channels.map((c) => creativeSocialPackage(story, c, concept)),
-                `${draft.articleRef}-R02-${concept}-eight-channel-proofs.json`,
+                `${draft.articleRef}-${edition}-${concept}-eight-channel-proofs.json`,
               )
             }
           >
@@ -1248,12 +1250,12 @@ function Creative({
           )}
           <a
             className="js-download"
-            href={`/api/journal/package/${draft.articleRef}?edition=R02&concept=${concept}`}
+            href={`/api/journal/package/${draft.articleRef}?edition=${edition}&concept=${concept}`}
           >
             Download this concept in five formats
           </a>
           <p className="js-small">
-            The ZIP is the fixed reference edition, not this draft’s later
+            The ZIP is the fixed review edition, not this draft’s later
             edits. It contains this concept’s five exact-size JPEGs, eight
             channel briefs, the article text and provenance notes.
           </p>

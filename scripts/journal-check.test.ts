@@ -18,7 +18,7 @@ import {
 import { referenceDrafts, draftInput } from "../lib/journal/seed";
 import { buildTopicRegister } from "../lib/journal/topics";
 import {
-  journalStories,
+  referenceStories as journalStories,
   storyMarkdown,
   withJournalEditions,
   journalCmsTakesPrecedence,

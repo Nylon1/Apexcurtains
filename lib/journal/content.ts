@@ -3,6 +3,7 @@ import curved from "./story-curved.json";
 import tall from "./story-double-height.json";
 import panoramic from "./story-panoramic.json";
 import arched from "./story-arched.json";
+import {launchStories} from "./launch";
 import type { AdvicePost } from "@/lib/advice-posts";
 import { forestSource } from "@/lib/architectural-windows/technical";
 
@@ -34,14 +35,18 @@ export type JournalStory = {
   relatedAdvice: string[];
   socialHook: string;
   posterTitle: string;
+  relatedArticles?: string[];
+  researchDate?: string;
+  research?: {readerTask:string;differentFrom:string;limits:string};
 };
-export const journalStories = [
+export const referenceStories = [
   apex,
   curved,
   tall,
   panoramic,
   arched,
 ] as JournalStory[];
+export const journalStories=[...referenceStories,...launchStories];
 export const COLLECTION_SLUG = "the-art-of-dressing-architectural-windows";
 export const COLLECTION_URL = `/advice/${COLLECTION_SLUG}`;
 export const COLLECTION_TITLE = "The Art of Dressing Architectural Windows";
@@ -81,6 +86,10 @@ export function storyBySlug(slug: string) {
 }
 export function storyById(id: string) {
   return journalStories.find((s) => s.id === id);
+}
+export function journalEdition(id:string){
+  if(!storyById(id))throw new Error("Unknown Journal article.");
+  return referenceStories.some(s=>s.id===id)?"R02":"R03";
 }
 export function storyMarkdown(s: JournalStory) {
   return s.sections
@@ -143,7 +152,7 @@ export function withJournalEditions<
       category: "Collection",
       published: true,
       excerpt:
-        "Five considered approaches to shape, scale, light and the way a room is lived in.",
+        "Twenty-five considered approaches to shape, scale, light and the way a room is lived in.",
       content: "",
       image_url: apex.hero.src,
     },

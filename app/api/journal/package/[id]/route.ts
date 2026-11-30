@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { creativeConcepts } from "@/lib/journal/creative-concepts";
+import {storyById,journalEdition} from "@/lib/journal/content";
 import {
   requireJournal,
   reviewDemoAllowed,
@@ -14,27 +15,30 @@ export async function GET(
   try {
     if (!reviewDemoAllowed()) await requireJournal();
     const { id } = await params;
-    if (!/^AJ-000[1-5]$/.test(id))
+    if (!storyById(id))
       return Response.json(
         { error: "Reference package not found." },
         { status: 404 },
       );
     const query = new URL(_req.url).searchParams;
-    const r02 = query.get("edition") === "R02",
+    const edition=query.get("edition")||"R01";
+    if(!["R01","R02","R03"].includes(edition))return Response.json({error:"Review edition not found."},{status:404});
+    if((edition==="R01"&&journalEdition(id)!=="R02")||(edition!=="R01"&&journalEdition(id)!==edition))return Response.json({error:"Article is not in this review edition."},{status:404});
+    const r02 = edition === "R02",
       concept = query.get("concept") || "cover";
-    if (r02 && !Object.hasOwn(creativeConcepts, concept))
+    if (edition!=="R01" && !Object.hasOwn(creativeConcepts, concept))
       return Response.json(
         { error: "Creative concept not found." },
         { status: 404 },
       );
-    const filename = r02 ? `${id}-${concept}-R02.zip` : `${id}-REVIEW.zip`;
+    const filename = edition!=="R01" ? `${id}-${concept}-${edition}.zip` : `${id}-REVIEW.zip`;
     let bytes: Buffer;
     try {
       bytes = await readFile(
         path.join(
           process.cwd(),
           "docs",
-          r02 ? "apex-journal-r02" : "apex-journal-review",
+          edition==="R03"?"apex-journal-r03":r02 ? "apex-journal-r02" : "apex-journal-review",
           "packages",
           filename,
         ),

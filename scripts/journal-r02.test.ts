@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
 import {createHash} from "node:crypto";
 import sharp from "sharp";
-import {journalStories} from "../lib/journal/content";
+import {referenceStories as journalStories} from "../lib/journal/content";
 import {journalVisuals,fabricReference} from "../lib/journal/visuals";
 import {formats,channels} from "../lib/journal/model";
 import {creativeSocialPackage} from "../lib/journal/creative-social";
@@ -31,7 +31,7 @@ test("R02 reference packages exist for each concept without replacing the R01 AP
  const api=await readFile("app/api/journal/package/[id]/route.ts","utf8");assert.ok(api.includes('Object.hasOwn(creativeConcepts'));assert.ok(api.includes('requireJournal'));assert.ok(api.includes('"Cache-Control": "private, no-store"'));assert.ok(api.includes('-REVIEW.zip'));
 });
 test("operational overview uses loaded evidence and gives R02 fresh unapproved revisions",()=>{
- const d=referenceDrafts(),s=editorialOverview(d,buildTopicRegister(),[],[]);assert.equal(s.research,20);assert.equal(s.awaitingReview,5);assert.equal(s.approved,0);assert.equal(s.slots,0);assert.equal(s.evidence,0);assert.ok(d.every(d=>d.revision===2&&d.reviews.length===0&&!d.rightsConfirmed));
+ const d=referenceDrafts().slice(0,5),s=editorialOverview(d,buildTopicRegister(),[],[]);assert.equal(s.research,20);assert.equal(s.awaitingReview,5);assert.equal(s.approved,0);assert.equal(s.slots,0);assert.equal(s.evidence,0);assert.ok(d.every(d=>d.revision===2&&d.reviews.length===0&&!d.rightsConfirmed));
  const empty=editorialOverview([],buildTopicRegister(),[],[]);assert.equal(empty.research,25);assert.equal(empty.drafts,0);assert.equal(empty.next,undefined);
 });
 test("each concept exports captions and alt text for its actual imagery",()=>{

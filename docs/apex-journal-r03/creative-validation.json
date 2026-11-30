@@ -1,0 +1,5007 @@
+{
+  "edition": "R03",
+  "generatedAt": "2026-11-30T00:58:01.579Z",
+  "count": 500,
+  "items": [
+    {
+      "article": "AJ-0006",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0006-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 236945,
+      "sha256": "190ab4002287d5f627b65627a2de0dc50baab9aac9e19aa953c9ea8d5fe115b2"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0006-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 201107,
+      "sha256": "b8de0245a54ab75501c7f530f34b68c9cf840e63ba4a767b16c6ad27ae6fe4d8"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0006-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 304611,
+      "sha256": "33ccea870e7ee7860d7bacfb8d14081406ed58613f3c3f21601c3184d12bdd4c"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0006-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 238865,
+      "sha256": "354d20f3162becee9a726d425aedbede14cb04ecfcd1e7a05d233087bcf077e6"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0006-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 136769,
+      "sha256": "15af0ca3476df11d4e15682760456d90e32a1158fc797c7be6a3a07e9c86217d"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0006-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 224589,
+      "sha256": "29865365f17d0566ce6d97496af9fbb312033c980a6012b8568d7b915cc6054e"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0006-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 205277,
+      "sha256": "4ebd5cbac77ad96789d3a46c133690a4b85afaac339ed4838dcda19ee59b407a"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0006-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 328857,
+      "sha256": "d33ec219d3d057d6919a8c39e05203462c8828a66f31aa7ebc2834e71ced747a"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0006-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 263545,
+      "sha256": "352e7a7bfafced53528b0240f8912a61603dd5d2615717943cdf52c9cf9421dc"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0006-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 128053,
+      "sha256": "85cfafc1b27cc9f4d8946e7ee3d5e67e4194db07b903b972efff447a0e47ba5e"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0006-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 203446,
+      "sha256": "d208ad8020edcd55832a491625a3e36f7f324e9a491bdd135d9af4cd70515a76"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0006-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 203591,
+      "sha256": "9b2d5faf1448f5563accfc94e817fbe03d8aae3dfc7de8214aceb5db79736465"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0006-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 311122,
+      "sha256": "c3106d02a60733bf9ed3e9b6c5a8e6fedf9f4572e2ee23921a67f28414315269"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0006-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 232486,
+      "sha256": "8bb88f45cecee9ff5b8f8981cf76c6a19366930137ba8280c6f79a6cc4f8d408"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0006-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 124525,
+      "sha256": "1529c4191a571864164105098909bcd0c0676afc99c7a989b1469997ec014574"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0006-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 265527,
+      "sha256": "b6ad3d99e0040306e2b255d9f550097558ccedc72bbdcd0e1c271a67414a5b5a"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0006-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 206683,
+      "sha256": "4dc4575d409fbd8c50c630ec1807c50a28cff55210dbe72efdf86b986720686e"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0006-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 381484,
+      "sha256": "aa68eafe441880c7925fe82f450676e3e2a0dbff8147fa06882a0802fb5907cd"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0006-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 280993,
+      "sha256": "2d6c7b8d471e85e069f7894a31e9fdbf7c6ced0f87f2135e70106b935bf09046"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0006-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 142522,
+      "sha256": "68fd111588dac02866b734835a784bc020c8a0adccb9c1a45d66627c6c01b61a"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0006-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 280379,
+      "sha256": "31662339f15a8b9e772dff8aec83e1b1e7a6fd706862f816bd5f4c7c6ed4f291"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0006-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 226527,
+      "sha256": "f8c28ca7ed2c3bf389a7b7806f870e1fad35b7917f4570a4b9e5d83a5390adab"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0006-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 338501,
+      "sha256": "1fcc3375fefaebb90132189e11cd47ec66ae9eff5104cebae6f824a811f388ad"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0006-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 276117,
+      "sha256": "0d24f5823a6eadb239c661e52e15297556fe06d23690ed86370e980a2099cda5"
+    },
+    {
+      "article": "AJ-0006",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0006-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 141334,
+      "sha256": "212e3c52cb17173e427ebac6a3673b72976e675cca84244bf50832962b9ae8a9"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0007-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 267827,
+      "sha256": "97a3fde965613e39f636b3fc911581718ecffb6b8f9356b989e05f848066b110"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0007-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 234615,
+      "sha256": "75d04a62333dc10318e5b7c8b01af08ddecad34a237f7677947f735cb420c9fe"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0007-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 339641,
+      "sha256": "4ca97db9be8319761736357318cce165b082a331d61a2de05f7573ef403f7a0c"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0007-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 283357,
+      "sha256": "b3e76a6a3af44cc46b07c9ee39e6c19cd5281d0e0c838f9f4dfbc532cd65be71"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0007-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 151293,
+      "sha256": "702c588f3a47d98188b3c58d59cfa3d05a55617434d732daa6260884d68e4b09"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0007-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 242933,
+      "sha256": "e3b5e4ff0ee3e509cfcd0f4eae27373841bff2bb016443bb9f4ea51a48968587"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0007-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 222933,
+      "sha256": "933d5466f11f5c32580b7ce4f5890e830773bc093570d4bd04aaf286b872cd0f"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0007-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 368673,
+      "sha256": "851704106e6cfa6b417c451f7523724c3d386e481afb0b827c851bf9deee6e24"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0007-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 264503,
+      "sha256": "73617caee512e0caa94b4f81a89cf8d0c7a7549f10fdec5d156300d261865c63"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0007-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 133908,
+      "sha256": "73455dbff880e9d809a9454da08e32cd14ac320c3a0888c651a8d9e7e5fb50ba"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0007-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 192907,
+      "sha256": "cef852ac2d682d82a8ce2dd1798031a914fe0e9d18bbdd3a084bbb665e24fbd0"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0007-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 219041,
+      "sha256": "8deb280074062eb237d21077b19d48b2d83d6c98082604bd75713bbfadb93745"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0007-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 328351,
+      "sha256": "260684afdc0e5b2388ff2524e3543d1ad32c6738e9ec6643d36f319aaadc9bcd"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0007-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 228460,
+      "sha256": "9309dfac2a847cb9882fc15d7299c158a0117ed9a4317434694cff634b907138"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0007-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 131441,
+      "sha256": "ce591f1272ab907f1014686540080ba7aeb10e922ab6f6552cabc40cec8fa8bd"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0007-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 268200,
+      "sha256": "0528c4527fa9e933b3fb69c1160ca924dd01ad19d1bd3c3fe1c666b18230098b"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0007-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 208686,
+      "sha256": "dbce91c62b959b62f9de8c8d997ffae850650eacc638e90151d5a393c4a795de"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0007-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 385018,
+      "sha256": "04a5f65138f105ae1fefe108c7afc7dce6b8aeace055d8adb0513303a185c042"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0007-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 283373,
+      "sha256": "720d166c57733fd67ee4483ec0c17e890f64cb2cf7d293985889919ae31732b6"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0007-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 143594,
+      "sha256": "87288ed3f42fdd674c2dc9d36a7018b57706b18bc48b3322aef345b060b89a74"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0007-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 311198,
+      "sha256": "f4674ce92b505bfd89b0e2a208003f81ef463519f1844524fe869244bd096512"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0007-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 242932,
+      "sha256": "7767b80c4d4235a4c9c8c30f00a36fd34fd09c2054c5651b165f7119c07343ef"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0007-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 406812,
+      "sha256": "e1d38dfbfcaf00e465c94405137f42d054fbd2fa806c1e6c1bdaa1e296b9ea14"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0007-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 317708,
+      "sha256": "20709d0fe4316196998dc19cafec2f0bb23d45abccf76eba16927110bf062fd0"
+    },
+    {
+      "article": "AJ-0007",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0007-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 150245,
+      "sha256": "e4d3d84f268ba258dfcbcf73c49d69cf1298f60e5bbcbe9b5a364e70a5cb4113"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0008-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 267950,
+      "sha256": "81ad61d27f4b5e0c51f716872be0fbb5c448739d186abb03206116384f1ec87a"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0008-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 201395,
+      "sha256": "40d0eb6f3b0eed562259b935ce0eac58058be88de032dc70f66d1a7518ffaada"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0008-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 392813,
+      "sha256": "fa246b3b71eb016c028492f3ab736fe17ce4a1a788587d4479d4d1b204c53695"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0008-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 302856,
+      "sha256": "1c0e3bc066bc327e27a4575c547f317150d58c90e15c27f6e08150bfa0b05269"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0008-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 160129,
+      "sha256": "85df82dc72abd01ac868b474b41d78c5ea48df73a230d2cafc9a2a4801bc168a"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0008-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 268886,
+      "sha256": "6413977a65dff5ae514ca181687201236aa17d057088ffd3b2faa63d6a4cd6b9"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0008-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 248343,
+      "sha256": "a503f384d8bd52c602766d795ac19d94c8ce10063ad9839141df062c381c6348"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0008-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 410000,
+      "sha256": "3e378f91a1b55c8bfc28708965140c22e5272e32b377c7c63320d5ecd0d16a30"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0008-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 286150,
+      "sha256": "7cd7c4e92015e3f2314dce8f31ca96abdc6529dd9893019e3d3a1732a7693f9c"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0008-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 147020,
+      "sha256": "6bdd3684b81e92874a4bcec8f0d0a5e7c8d64ffcb9294e14378fdc10d634d89e"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0008-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 214560,
+      "sha256": "08ff722f7331841c7f15cedcc8dd9e141e57af11dc6450fd515af48b60579ab3"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0008-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 252836,
+      "sha256": "3f8b8529f5ebfac5492a294aface4aeaf4bbe9e11a64ef8e76cd453fb7f25993"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0008-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 382239,
+      "sha256": "31ae6bec4624d4e99cc5c2f3beb436b4d68d63a55e6323ee7d445bb3ba91816d"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0008-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 262547,
+      "sha256": "6c99d947434389c206cbac78f4139d3360b269413d857592e39d47f0c76c5937"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0008-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 146556,
+      "sha256": "36e665b5fb8b010ffa97bef4c687fff85d17eb174189a2d8a49c4888c3e13616"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0008-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 223622,
+      "sha256": "fa74334e85edea65c201af2c2d53f27675410c9be1c292663238763d5cd672e1"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0008-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 176208,
+      "sha256": "e90af3adc5603727629e31645cb77b788961d25ef55b6809f05f1b3f8d9292ec"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0008-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 331099,
+      "sha256": "03959a53587a0219ed39c267a09f9e2765b2680ddf94b102aaa34ebb56c634f6"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0008-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 238194,
+      "sha256": "0c688d067f47d7e90a92b2e96bb7cec0dbaa76ff3f16500a7c7daacc37833e39"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0008-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 125257,
+      "sha256": "29774d0599151c76c51e9387395d3767a579953d4c6f5eaa218f570e1bf0e7c2"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0008-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 286688,
+      "sha256": "da1af38f77fc1c8bc09c9d77d20a5f51e9235fd3b318c77925bdd2bbb8f038eb"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0008-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 227529,
+      "sha256": "804b97b91b064a93cab7b1da5fcdc05ea44568af35ce2fbcd17fb2f69562694b"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0008-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 400051,
+      "sha256": "cb2d7a99a8a171a58842da2fd920f1ed0ebc722b44d28bab7817c62b8c9972e3"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0008-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 316564,
+      "sha256": "2815009a59d5288c97a4ee04b9d31e34d51515d936d3fdf5d87fae340afafa8c"
+    },
+    {
+      "article": "AJ-0008",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0008-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 151867,
+      "sha256": "f9525f270b003e1bab8a6c7a5f531e9b2487f7c484492accf8a499c49a03e739"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0009-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 302357,
+      "sha256": "87cc4b248e58429eb3bf5c31b42546a83d5483a0fae22c944caf0f16e935a2cb"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0009-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 242351,
+      "sha256": "15e6c958747ca1a4316020b30351e34951ab3ac7a1def496136337c6d05d4568"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0009-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 439208,
+      "sha256": "bb29c36becf0c928e769068bb7cba535a7f58b2778e2ed4d228afb94ca8ea5e9"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0009-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 314064,
+      "sha256": "2f625b0dbd4a6bff2776d97a1e866889517a6cf141924c519476cf9c1515be7e"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0009-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 163952,
+      "sha256": "e1bc9fcc88aa53259f5fd4e158891baf666f66f516e453a84f6cf67ecabbbba7"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0009-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 236403,
+      "sha256": "201aa52f65e4138943501f7233924ca3a9700aa91f5ab4fa22e19fb532663a84"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0009-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 216436,
+      "sha256": "a848680eb540eede75d7e001ce8d23da663700db12012a7801ac8f0fd0d34c14"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0009-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 349931,
+      "sha256": "3ecb354ddec12306208c76ce0e5ed9e46b7959a1f985b0f3bc0e87db8c95621c"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0009-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 251833,
+      "sha256": "6bc6b66f44c300e59eebf83b93a2ab237b98036e4ef243fa16962dc913aebf56"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0009-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 131759,
+      "sha256": "97e74e5859bd3775a99ba4311539eb34325e68d2dcabfd0597f3432d193f0cfe"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0009-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 207280,
+      "sha256": "faa36985ae6b963dcce4349735aed5b8c921a961f5e6bfb9a66be04e6ca00822"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0009-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 205003,
+      "sha256": "0be98d5312bdb5fdfca8ae91942eff3500b7a474f4d676dcdf8f6ed0eec12371"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0009-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 313670,
+      "sha256": "90ff81b7d88f6de415bd579299f9ffdc9c54aa5e5465df4f900f9bf13782ec52"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0009-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 237245,
+      "sha256": "165c68b02d00ee726062f17cde531a51e2b30dbb71de9cfbf68b9877a79f5507"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0009-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 126419,
+      "sha256": "40ee15a269f1388f2e1eec7574ed9ad27eb65778911dd9b8544e02ca30c38bff"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0009-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 269443,
+      "sha256": "16588792530f6455c3df28fe0c8350b1400b0b2229ba2e007f67057b90b1c2a5"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0009-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 209690,
+      "sha256": "1c41beb3395fbc44b7ee98224c3acb460aa985646f3f53dac7994d24f46c6ffb"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0009-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 387330,
+      "sha256": "41faf5a660352851840e115a63e0c73d7013f3602866a23fd9c7abed05975cea"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0009-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 285025,
+      "sha256": "4fd34dac311133d95edad8657b43091fb4fc7986c5a17dd34d30d230549447df"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0009-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 142209,
+      "sha256": "f18ef7e44ea15c486a167e81722d7247dea792fd808cf6cc145629851447eeac"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0009-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 314487,
+      "sha256": "8063eccd307cbab1f7bd0eecd7404ad0f5a193b6bf9cced647d38738144fb455"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0009-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 229578,
+      "sha256": "bef98a36e0d890f70a41a97fe1e5251ef0c8b3fd5c7a1d8ec375f48507f181e3"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0009-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 454682,
+      "sha256": "a196b42084a39a5b9f8b29340555f0f96adfd70fb483fc89b569417ad7569c11"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0009-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 349468,
+      "sha256": "f167d0393da1ae64fa1568f83f4209e48d6435a8446f41efdfc1cb3fb90930f1"
+    },
+    {
+      "article": "AJ-0009",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0009-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 158065,
+      "sha256": "48342fb29ca75d962c190a2746885298f146f77b9f2acec9b105d3911cf3f12b"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0010-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 260483,
+      "sha256": "7ecc2163f276428f5520d4991ffa248f62986855481efdcf876da97c59fad53c"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0010-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 208121,
+      "sha256": "c97cc4dd4fef34d8ce40e89f30a0cf0d1041cb8116def760ee5724e8554b931a"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0010-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 384247,
+      "sha256": "1d6e85b9ce0f0255bad993a7ebb72b5250c7435b8174ab3644e07f5ca1cdf0db"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0010-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 281205,
+      "sha256": "9d1cd66ee8e50e863b892898f62161f2d41829cfbcdaaa1a4c3fb01be0a2ea73"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0010-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 143941,
+      "sha256": "8c9f6f87fa4eaf0ddf6a0e7b0e058d4fc231bb2b1464792b515570b8c99e77ef"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0010-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 246644,
+      "sha256": "18d2f3a9e4eb1596faf87b88616acd42d7bf75d0f07cd2c1d6f3ba94a0f43729"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0010-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 195037,
+      "sha256": "f27bc4e1bcbf2459ae01a08dc8f18ed4aed7a0302690702c941d2fa056bac697"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0010-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 366373,
+      "sha256": "ed3f462c2ec2d747a40aa016faca6c897215391681ab94b8818dbc2495320416"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0010-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 258984,
+      "sha256": "9edd03173c4ca6a5b4dcd6177c29b245d2c1e6e6a6b8df90bcd276148312a293"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0010-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 137257,
+      "sha256": "4fc978bd141cf9921668d2a1ff6b15ce3039637e7b8d887cb78e69ae87254b5e"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0010-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 194951,
+      "sha256": "436ec66910f1ef5e03460350b33f4fa8c40032fc30e1faffe1b87f2e198bcad3"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0010-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 217013,
+      "sha256": "ad9599f77ffa336e673357eb1efb5f120eaad9fb3e3277875ac0b124759a6fc7"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0010-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 330165,
+      "sha256": "10b8eea4e9490775058b5a0b7d13dfe23754dc4b6538720533df96253e178373"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0010-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 230449,
+      "sha256": "19501d4ba9ebe4f000e5eda8a1f648f98fd431b0593630c2bbd40b2f5b11e073"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0010-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 132463,
+      "sha256": "85e137c1eea7a5888f0702a43547f4ccd49a64077cb84415863c8ab4e93b2a36"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0010-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 213836,
+      "sha256": "6a16165e7fa3060fb8dcda544e595cdc3a02893ac75e6b86a6d85dbedaba7a3a"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0010-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 169389,
+      "sha256": "e88ccb23b8137f9dbc35e14b9b88f7a1a971041186edbec4e3431fc255b9b870"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0010-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 320061,
+      "sha256": "e19e326b113f1ae6351cb188e7eacbb2dae17e0ced8e296228f743ca4a2d1c45"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0010-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 228768,
+      "sha256": "e1e5204d10610590a3a20eeb7f05538e9bdd951b8251a463bd6612e79d824429"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0010-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 123269,
+      "sha256": "f436aad1302207a23d616e0eec959d1e9fa283680ccd51cb09aab029388291e2"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0010-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 281393,
+      "sha256": "5a7a00e599c992472c7ab1d5d54d775c18022b43785bdec9ca147028df05f2a6"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0010-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 228289,
+      "sha256": "1ff1fc552bb8f5d4fa4e4ceb7209dc4af141f0aee24518961d43dc57bb7d6412"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0010-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 400031,
+      "sha256": "0dca57fbe126fb6bbf4e719a96e53dc11ef120cdddc702ca8f7c780382edfabe"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0010-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 307343,
+      "sha256": "e44c7c3f4a15d8050a8d3c00f9e534e059796b38f300c8ad351f61fcc5c946a2"
+    },
+    {
+      "article": "AJ-0010",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0010-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 141737,
+      "sha256": "84d13bbdd832b627633654cefa51180f5a5ea287b439800a1564f7fe04eb1584"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0011-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 273488,
+      "sha256": "3b1f71afaaa05582363537ffc9a0763a83186ab52ed1a7bd76fd64cd9e0408d2"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0011-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 231424,
+      "sha256": "6fc4558f5ba0d7ac8af06b072f99c20418c6f78dbb464b8cf90ae2b69af380b7"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0011-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 395930,
+      "sha256": "e122c4cd2e4534926501d8bd505bc04ed8ca06f06689e9c16adf801b14b889e2"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0011-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 291499,
+      "sha256": "4aa1719fcb3603a5c6ff130f50a32510b10b7e0025dc53a2d29e3a0b395ce78b"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0011-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 141821,
+      "sha256": "2c2dfd1b7355d36b628b9d018622b92f5128b6845595c45cd412c2be8b7f5097"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0011-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 249112,
+      "sha256": "270fb2cd884efeac670af57f198fda95aabc00f6c7733de16021c0b086e68953"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0011-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 230448,
+      "sha256": "5f37da569287f5bdbd969883579a120ff3aba8241bfea60a5dcb501989358ae8"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0011-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 383915,
+      "sha256": "07d910e6ab899d4947784ad2ef9e3b315866a26d20fcf8c1e6d2c736efa48be8"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0011-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 301416,
+      "sha256": "91897ec1b9ae2d2c2768760c49e7b95896db1e6d89697ce776c87839fb89c0a8"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0011-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 138250,
+      "sha256": "815dbc2a0f4aaa394312d90cd6bd8ad5efc9e738e91100be988032eff6305283"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0011-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 225026,
+      "sha256": "5242f9e5651a11452eb6887511125be693f29fb1deba2dcd0fd0ae95f683a17a"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0011-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 229963,
+      "sha256": "8fe92a7d09197c1ff8e7e23cc53b4b43274db8365d4e380665666f350f247b54"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0011-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 353534,
+      "sha256": "9b1788d882aa83c737878893b8ba053ae71ca19a5fd3a9cc99cc3c1ff7c88603"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0011-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 263926,
+      "sha256": "49ba7bab0850afcd84bf5eea116c63845409c2c8eddf94e64fb33a247a5d3709"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0011-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 136036,
+      "sha256": "8fa042441f59673b8ee9c3b06c7e6ff852371bd511a4c9a7265efb446149d64b"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0011-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 222960,
+      "sha256": "86d196bde903b96caeb4234d00168742abf66a265aec0305d42e2742a731842b"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0011-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 175893,
+      "sha256": "216c52d4e0d48a8cb4e0e02c6290293efa6f2367b4d9072c3054df6cb7803bc1"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0011-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 329746,
+      "sha256": "6b34a7596b9ae928b8bb47129f24cef406e65849bc9d3917b9ddfc3df361f405"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0011-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 237486,
+      "sha256": "e95218890467405130127e1cc8d7614f1c2db45220528776a7b3aca29cf38142"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0011-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 126176,
+      "sha256": "4e5911f4efcf35afd564db73d1430cd9efdf54e3f315f7004ff40a8ca51b7659"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0011-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 297118,
+      "sha256": "c3e3b42250e5941e09bf6dcbcbec21fa7d3f34fb38b1eb2568b0f25a53472880"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0011-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 236670,
+      "sha256": "48fc61763546680ebc61f93773a845d8cbbf0c7845406e7227b8e2cbbf279972"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0011-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 411444,
+      "sha256": "465122ffad998297e8ec20c1c801ece75d3f1d71ef15171e5fed87ac32c0b76b"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0011-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 317034,
+      "sha256": "bf6e340c7192cd2ba5d75f6c9133debbec163efb648228bb78be025a1be7e410"
+    },
+    {
+      "article": "AJ-0011",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0011-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 145909,
+      "sha256": "2e50fcb0e971e72f501f4810fde4722a411d6ae61921d988cde8914517dc7019"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0012-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 296113,
+      "sha256": "646e33d07d6d01be6182fed8b3132fc4f2353b0e50c7a8168756449d2382d08b"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0012-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 228170,
+      "sha256": "f0d4d4b45334d6a806a432c205a5eb62f4c4f4126bae9b8fe4a66a3ccb33993d"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0012-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 434360,
+      "sha256": "53a88a8bbca0bc74601a1074935901e489e7fa69213cbc3a4609bd76ea340cd1"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0012-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 313213,
+      "sha256": "b2398ab67a63296727f6fc1abd1983ac80f2f2088d38dc21e107131b036e1a4b"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0012-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 149509,
+      "sha256": "8037dfd1bdadaa240aaf6d692a923c5299bae4b4351b2e08222362b22f871942"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0012-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 252273,
+      "sha256": "61df73ac0fa929e9069c5d80053b16100c01d282fe32183b860cd7e4835bb577"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0012-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 233571,
+      "sha256": "066e5c56ca8e34ca78435cdc3a9f22ccee00929475ab6d6c350f6ad12969fe0a"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0012-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 386044,
+      "sha256": "941ffa197aa4024a8c9b6fefb6f41c6fd64c1b456c2a4d8063594159351bd147"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0012-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 300304,
+      "sha256": "3028048a12ca20b9cde081c1d553001e66b34ab1678f605df3f2913c9b539088"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0012-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 140282,
+      "sha256": "852845c908558df6957fd601240a5ce87fc6fd7c19a5e0a950a3a5659b5607a0"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0012-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 219370,
+      "sha256": "290b7a518b25a5ff1f682118a482680e358dbaead40ad5378f1f444ae2781f51"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0012-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 222007,
+      "sha256": "8d2cc6c77aa0c23cb80b1f370442b88959c15deedd9b104c223eeb1482e3aacb"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0012-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 340491,
+      "sha256": "d10472e8a3b0b3bd49ba1bf1cb43432adc47f528bd13b536d28c376b92f4f024"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0012-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 255740,
+      "sha256": "c248c850d6ac188a1d343c44c8ba587c7debfd130285457d64c9e80d659cf6f2"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0012-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 133113,
+      "sha256": "914d003714d05f6a335b395fc6a3b2c1b1aa2cf2acab558d79def886d38d1c7d"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0012-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 271936,
+      "sha256": "cc7cd6fdadd60e9b9c28fb0b9fdfdd2dd1867fa5369d61484be43313ac007e92"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0012-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 211373,
+      "sha256": "5d39ddb0632e3ee35ee4fd96104b0a5a831eff26830d7425c3285cf617850c7f"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0012-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 389424,
+      "sha256": "ba583c893da2b523a615a7e24b192987e6fa19135c1a8e0ff9a389bdc46f9370"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0012-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 287819,
+      "sha256": "2aa3802c7ecaa3e8a28971e7bfbdfda600e766ef08c030bd901a8806a6ab4c92"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0012-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 144194,
+      "sha256": "45b621312dc12c015de593e5e87b22dbe25cd2cd10cf597bad100c231197261b"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0012-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 296042,
+      "sha256": "4531f002f5220321b61ef61fe61a525da3a781c548234d5f0ef38e4e04b44740"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0012-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 227969,
+      "sha256": "8c5cd4c5d072657de53931ff1700999b80d481c35c2962536f676db8adfb81ab"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0012-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 439977,
+      "sha256": "ecd420cc485db28dddc24043322e3ae840c2dc9c569fecf14152088b99913124"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0012-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 302541,
+      "sha256": "96816235a8bb9b35f2ddde6a76610bab4c63f191e360d8096ea70fc632c97345"
+    },
+    {
+      "article": "AJ-0012",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0012-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 148907,
+      "sha256": "bfacd613c416189498c334f6d6622aeb2399b2e5bc01a161effa3ba0c602887d"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0013-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 347252,
+      "sha256": "4caea02fd5f68d2cbc0e2879335219ffa16f97731d26bc4421e5824094d511e1"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0013-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 270840,
+      "sha256": "cb25d7d807b702dde5b42e52703a0c165d042693db65c6ba6a94e2b4cccb563e"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0013-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 488643,
+      "sha256": "323ae9df6c65d184eb058839840758ef57f0b2319aff97b57435818bb6eb52e2"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0013-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 360670,
+      "sha256": "33bf252d5ae32782108cb5016af88936a874162056c04ed565b3aad19ff20f35"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0013-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 172390,
+      "sha256": "e75e786f353bb34c565597b12bea792cbac272e0aa66e9e4b1abf52ca7b1d9cf"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0013-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 238044,
+      "sha256": "991036bd239b38bf6d717a7185bc4a7b06a98efb7bcc6b9653518484904b5714"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0013-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 192628,
+      "sha256": "2048c66a35d22c2341354888d4a0833da0954d567261c6a51488c72199684bed"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0013-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 341528,
+      "sha256": "d264765e238e29194ce0e5a0d591868bb86aa872860c331bb5ed66e900887fd0"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0013-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 250555,
+      "sha256": "be8220ac59226be8b9ca7d0e83cee18226c0527400a82bfe651de7019af78ff5"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0013-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 133883,
+      "sha256": "5f7e421916063f8a09780a2f07ac19d3d9364abf47fb230d0c10152bd5615d50"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0013-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 196585,
+      "sha256": "453083f24b5c5c2804267aada3636b335ab84d93550e90b285686a397a605eb4"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0013-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 213551,
+      "sha256": "f9a7c1ca650cf3995816d950bdc9b0d5b75788a8b654fd9ae5fb64af73fa77d3"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0013-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 319395,
+      "sha256": "072395c26e935c000aba1b643026a9cd7f8257fa758e16a921912739ca70b810"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0013-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 229270,
+      "sha256": "99167748076239e3cdb74ab55e550d39e0bc31b92c4cc45a20eb5102adf86edb"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0013-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 134041,
+      "sha256": "120bb894e446c70de3e62328233a952ac5b4d502357a95d0643bd1eed06d6ceb"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0013-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 269922,
+      "sha256": "ea8d6d23bcad2166eabb5b0148724331dc2e4ea6d5014de9554b06f36fb94d03"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0013-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 209918,
+      "sha256": "4414684765abc30f17f214316d5fefd2126a74d9dd618c48b28173ee223cb265"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0013-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 386942,
+      "sha256": "3662f3fbb867547fce1f191067b32baf6188269ff28fac02ab070d775d76ca3b"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0013-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 285386,
+      "sha256": "44f35a280faf18634b86599141009c08468fb724d740e1c5b6bef7319b7c6db8"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0013-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 143132,
+      "sha256": "95bc15039fec96927f49a9e411990932d59761bd9d02cbafbcdbc6b6ed83a42f"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0013-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 375450,
+      "sha256": "9abe2929ef26c470c7342cb9d80e0718ac2d372167aacf8c9de36676f7b72160"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0013-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 281363,
+      "sha256": "9a6e60ff99afd5c98ada07b883056b179253dce6b8f8952523f269629efb5cd5"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0013-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 516363,
+      "sha256": "6fb67632ea140cd78c08d2ba228ac280f40b9bf00cac0e001394d7dc160158d0"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0013-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 397611,
+      "sha256": "02b078a34293c9fb40ed7f867b77965fa5321937cddd789b1cb614510e5214e4"
+    },
+    {
+      "article": "AJ-0013",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0013-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 171780,
+      "sha256": "e94fc978c97f74ed01ed2429a4324bdfebb95bf1efc1dcdba78b82780f93d71d"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0014-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 311041,
+      "sha256": "63ecad3e81c0b4ab19c312c281ed0c44c3b6babe427897cd525352819413cc32"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0014-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 251692,
+      "sha256": "e210ec035baccfe1e2821c10a0342587d2b82b9bf1b09b81562efdcf37101932"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0014-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 441339,
+      "sha256": "d9e72d1de36b2a4a15a9ff62eb7066690170902e385010efaba4ba25033d7824"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0014-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 331885,
+      "sha256": "83dcb9316cc2aa2c44c0178025880decf1a7e951d3faef3dceec69ecda6ffc49"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0014-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 151470,
+      "sha256": "38a7429592e96419dccc5a7c291a1677e761e446c859425c40c402332b9215c9"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0014-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 249359,
+      "sha256": "868d984753a7d16d3c74048fb05829a8e4656fd8a29fbc89becd2965924a5d0f"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0014-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 200203,
+      "sha256": "841d3f0486ca90b50672e4c6c5bdbcc132fd10d45659904cf1eebc1560630c77"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0014-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 368678,
+      "sha256": "a336e66f7da938a7a69fe19ca355fa1ac60e3e3562ed207b846a78b2eedd0541"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0014-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 258866,
+      "sha256": "569f084637278e4e33b9d8f470f5f7ad137e682a09d128ba72f0dacd5c92aea6"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0014-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 138575,
+      "sha256": "34d558fa043c47777f5f167aa8f1de9efab26467c97a8e5f4ef183898b871bec"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0014-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 197299,
+      "sha256": "b089075759509ea4ac9d4365427691c5a5687153d856e27fa67c97fcc03602ee"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0014-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 219695,
+      "sha256": "0b11b96c97462ab8aaea6a1533d1d29fd610cb13f34b532a8650e92153c49f09"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0014-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 328065,
+      "sha256": "893c244c8e65b307548ff7b2e3d4ac8004e03d7cd8794ef700909f13c046a3f3"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0014-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 231977,
+      "sha256": "8eb7e281f77a68d9767729f4a0d3bb9a4cd911dfb4590d5bb0a6c012aa8bedbd"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0014-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 133617,
+      "sha256": "45741b4811a7fb135b0ebf96779cfb1fd762a7be09b7764d61bd000c07afbff3"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0014-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 221854,
+      "sha256": "7f4910e967a6a2a111e44f188c5d3ecf19b14835dc668990370581a39e7b6819"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0014-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 174935,
+      "sha256": "490889ad4ebb4ca0c0d9dedadae15e9c62c240ad61892f3e0673d7aa85f7cb3c"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0014-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 328471,
+      "sha256": "0c20d1873931ec6ed4de2e44cd01d0bc8bfaaaf3cf3acf7c9b67392716bd664c"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0014-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 236411,
+      "sha256": "91e0c16cda94aabcba1813a2d149270ece9623b70e8f70aa0ceb6a81948aad39"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0014-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 125502,
+      "sha256": "daadca422f169b53f510cca98698fb8cbe86972225193b09278c39889bffabfe"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0014-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 330385,
+      "sha256": "301ea79441d696b1177c4a52421a19e57fb925e87b02fc78317b0a1e85f35c3f"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0014-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 250345,
+      "sha256": "193567af7bf7c372c90757aca62243cf57ba0ca507c04e7587ddf79ecbba60b6"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0014-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 448742,
+      "sha256": "e5ec9b567e265d4e8cb9829755e53e68730d1596ebea7e0037900d0d4ff2abd0"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0014-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 349468,
+      "sha256": "23c5eb81a4ac8b9b94f43c71493471c5457971b12e52ec6e3679249ad3ed6380"
+    },
+    {
+      "article": "AJ-0014",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0014-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 155517,
+      "sha256": "638ba8d275fb60baf98a32945162a45bac61a71fe288492101489730cf18c875"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0015-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 296673,
+      "sha256": "4923e8194a140a4d2bf9a5ad924ba4c7c0f529a7be1ea6640ec905604b413fcd"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0015-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 237793,
+      "sha256": "3502366096760675d9ad0150489f59e8aba98bedfd0dafb5a625cb58f4912cf8"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0015-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 439039,
+      "sha256": "3ffc1427f35e932764404e14ca12d7b66c82e25c8396632943a1f928e2daa1d6"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0015-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 316248,
+      "sha256": "d772452629ee06e9d6c0cde9d276af7d25f996cc14efbc26e88dd7ea82e129c1"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0015-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 154730,
+      "sha256": "c876930f366c739f01b5b91843fee2f857e43e81c4709813d95c0ed0942dab6c"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0015-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 256667,
+      "sha256": "803d6489138e03a90b20888b00a27ac8d1ebaf8ff6cb96d8129abf3114b0261d"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0015-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 236721,
+      "sha256": "ae5279060a5b61efc4c1026820c66857efc7b970ccaba4b09e75e141e76cb3df"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0015-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 393199,
+      "sha256": "38c9d39a03f3d0d3762dbf0aaa8420128e62c63386a70a679b00ceba56b0a99d"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0015-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 276839,
+      "sha256": "d8b677f1fdb1d492e3ac226b05cd239e29d484a0af307ac8b7e86d421ee45c90"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0015-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 141639,
+      "sha256": "4fa09d7ee1bb7893b5d04e6958718651e992c75ef986010e99e33d171d4892d6"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0015-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 231947,
+      "sha256": "5db7c46189f9d6cdc7f6d7cc32c23431edbf4c6c7106ca117698a321e07c55b2"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0015-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 238451,
+      "sha256": "232a815e6815683d18a6ed0bad506fc42b77f34ce8b2ffba63b43cd9f016cb2e"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0015-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 363609,
+      "sha256": "1d0d173f31cf7c1d212805c03a4f620541c974b1724b1db98289bf6651a82674"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0015-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 271017,
+      "sha256": "4249b7d3b29eaa7cdaab803de1e3c35ff2fdfd39310e88c7f49262f8ddfa5cca"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0015-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 138408,
+      "sha256": "eeeeb264625a360655b2c3eefe5699dd6a3be0bd16f33871f429d1d1be72f8f8"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0015-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 262595,
+      "sha256": "599431d1dd50e4a27b7941584c913769e910c2abb9b1b91a2c7faaa9ac7d8c90"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0015-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 204597,
+      "sha256": "673f69b550d434bf336fec8a4939d12e0f2e3199bf07c1ede7e2fb66f7d36508"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0015-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 378766,
+      "sha256": "ba5588d5b5f37868965e02c9544e801f4f15c7509376d27bd9554c814393069a"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0015-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 278303,
+      "sha256": "2633a50fbe9f69e4d9efc584a75fff200208181a10597eaa60e4b5d6f0639d7a"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0015-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 139686,
+      "sha256": "d265a4c313256c3b0a9261751e6200e439d85ccafcdf3ef404ef4124e227ff33"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0015-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 314833,
+      "sha256": "9aa80377a4bb227603d215ec84d09f44a21fb65c28b9f5b2aee0122da559deb7"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0015-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 250054,
+      "sha256": "04507aba269027d3c8f826b535c0a165f724f817671ed23b24966c4d42220e3f"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0015-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 461778,
+      "sha256": "31f14f27713492baed395f4066c8187f489fb23958e15adf6c18cd0f68d4caf8"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0015-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 346434,
+      "sha256": "bf09f5ddc50f2521714353ce287712d3d76164bbc63c768c0f591c4d9042b598"
+    },
+    {
+      "article": "AJ-0015",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0015-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 153661,
+      "sha256": "51bdceb1b7ca6d8262dda7ddd3ae2032fc985b36b654f04f4460b9af70eed0a0"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0016-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 363839,
+      "sha256": "9bc0fd3737dac379b9db44baa1b81b46747432a7925a33909e55e6dacd168643"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0016-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 299568,
+      "sha256": "92bfba188f39e9b6261c7b6d77757169dad6dcc3d0037d9a6b34ef634d51ac4c"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0016-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 500982,
+      "sha256": "2d0af928662047cf20ce62085f5d883a29c67fca7421cfe2e7cfc96ad60b867f"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0016-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 371641,
+      "sha256": "d5211108b73d812b5c4347a8d87fff4b8af7aa28b2fc9842cb4dce2fb7047caf"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0016-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 163102,
+      "sha256": "645392ec67826897258bda7fa578edee1c1f6802d29fe885f5bd85b9cfd99e7c"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0016-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 275548,
+      "sha256": "b7961062f2a294e826cce041e62fbe8d1f9b1318c0008a36c41a5278e560f356"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0016-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 219741,
+      "sha256": "be38f53d9680d7f028da39e922b0248b2c7a9afdae6a173bc9df8e41fb165616"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0016-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 424082,
+      "sha256": "356ce40d9cf6ce59d88ea1887a23bbaef203245bb989df6ffc2d44ee5e612890"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0016-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 299812,
+      "sha256": "f87cc8dafcfd8ac1397006b2b32e71be9773f110c669cfaa88ecebcf8f0263f3"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0016-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 149014,
+      "sha256": "5cd29dc0bbfac1ac01419f1776e42161dfa10f5965b7d9199d25daf971e6808e"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0016-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 214324,
+      "sha256": "726b11d3a717646d6399b251ff2bb58f484509e0d6233e68bcf03f80b7634bd2"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0016-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 252138,
+      "sha256": "5bf8f7729ef7fd71a7b55ac48758612f4516dd0acf3d8a800d921ddc481a3d81"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0016-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 377120,
+      "sha256": "71609abc2daa8c82c8f82a82f4babfc09a10db5c71bc15babba8645f92cadb7b"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0016-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 260096,
+      "sha256": "1dad5ff6095798183c54a63d4bbba57db1f8873f33f7d38bfa5e62a71b5881c6"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0016-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 145536,
+      "sha256": "cd0bb7eef49fa492679fd24e426f9632fe9c3d533f693cac2b70755bd11cff17"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0016-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 262363,
+      "sha256": "ff220092a82bf68af64cb73a03d2eb83182b6f03b3552625032281338d841fb1"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0016-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 204934,
+      "sha256": "ab36c0996cb7db1776ad950a2b448c1ee94b6b3ddecea0e027c65d4d1dfc34e3"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0016-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 379028,
+      "sha256": "45ddfb58b76e9f06140f1bbea34358e11edf6950b32ee9c75d17d5b588dabf2c"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0016-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 278675,
+      "sha256": "b652d3dd28a44f43733726be9667c589d5634e3ceab7417ff19ac660dc8d0c36"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0016-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 140771,
+      "sha256": "df3dc131ddbd4abfdc0aedce91c2304a72cbb9dc89e978ebd4706c0af974ca72"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0016-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 369944,
+      "sha256": "d026cf9421cdf26ca378b3a1d63535f237994a78cfe256448490983eb0020d6a"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0016-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 253835,
+      "sha256": "cc006bcb7be032c41755203c9534f9e769c849c5cf3fa237d776696ee9bd6f7f"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0016-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 515743,
+      "sha256": "5f5ffecb329faeccb04b3a38496003c24d53c95dfc82e317eda77dbb18e0e5e6"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0016-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 405851,
+      "sha256": "814389b31f2341bc34b069f05162715a65ada233ca0f02abe3b8d55e0f2f4280"
+    },
+    {
+      "article": "AJ-0016",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0016-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 172993,
+      "sha256": "01a065dc581f5400c58464cc30808bb34b701181c87fdc98b7e9cde8f993debe"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0017-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 282983,
+      "sha256": "fc3fea6fb6b9d1298712a39fd0ef0266304a07c905671de6b3fa9f58d13a8acf"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0017-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 210048,
+      "sha256": "817091dabc5e4fc65ae4cde423d920b1e26af5abd28a9c18c306b4bdd3a7bc71"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0017-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 432223,
+      "sha256": "45a5b072c366725a4829abb8a5539ee3f3ef19cdf95f0ddc3dff001235085b0d"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0017-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 308853,
+      "sha256": "b5b19bb99135db3ffbcf619a36a3b9b2bb4deabf52410bbed9346073b67a8bfb"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0017-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 159273,
+      "sha256": "0a68cbebba452acb8ad28feaa3492adad3360ff4d43732476f3ae1d5b84722dc"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0017-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 228115,
+      "sha256": "c45644e28b789d463b123c4e7aea7032ccdabbaf7d8d55405914c323b866d838"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0017-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 177456,
+      "sha256": "00484a1f21134787ee8433a8f0a93a5733b81e301a4878d743c966100a7906b5"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0017-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 322716,
+      "sha256": "006762425a5a32b8f00bbc8b5347cb9ec07c1ce218949bc68c8b6d094a6562c5"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0017-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 235410,
+      "sha256": "2cb62704cd555044183a49043f119cc80aefc27a76c56e00da4f3dd877acfab6"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0017-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 128259,
+      "sha256": "5ff5ff1a5514aa9ada6be7998d8f246b3449cf787b0934dc7e239b5753ec2879"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0017-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 183106,
+      "sha256": "da2b50e755322f5d675c12bf392cdccb6339ebfa334355dd4360d3baecb28310"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0017-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 199016,
+      "sha256": "6aa2abb1b7ced8641dab9d294727f12f2f3e4b21386f688f1eec303abaea48d4"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0017-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 298981,
+      "sha256": "7311b7c57ba3a90fa551c56c20dd4f438e56409d093e344a803084c6c50450d6"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0017-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 211855,
+      "sha256": "e12c3cb6caf8daf4dc21954d2696ad68b20545f434919ab2ba8dd26ef8b0fa19"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0017-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 124940,
+      "sha256": "c0424ba9db3e98e978e32c652671c35922c5ddc073cb9db4e9f9d936379de401"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0017-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 272794,
+      "sha256": "f004a353b48757091b021750dbc767dfa99c69d8dd4d7d8e79cd08cce7cd6bc6"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0017-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 211988,
+      "sha256": "653dafcaddfd7afe49ba4deb24b06c96b144f60ba156e98beece92e0c8d1b804"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0017-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 390920,
+      "sha256": "9f979154c6deeb0ac9e8276c9e507cc0fda9f7ccf573671cb570b256c6851d1b"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0017-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 288012,
+      "sha256": "d5d0f1b679b7ec65550f0b60be1ad7d05c9049c928b31d2a418cd222ea8cf7b3"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0017-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 144673,
+      "sha256": "88b0c83b540814417c3ffba3951573bec52d234ee6040e87b9d4885b6a669063"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0017-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 311156,
+      "sha256": "ba21b774f99d3315bb104f501ba4c6320c3e104259a5e76eeadff56e3e2a1e6e"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0017-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 251058,
+      "sha256": "35d6dab7134805b8f311ca41086899a41e84e46d5b0c56156b76fe4e22b27eec"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0017-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 457288,
+      "sha256": "d2554d75cc6fe571c034ec04c2752f3384e11c6bf25abfc1277c95ea7365a872"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0017-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 344396,
+      "sha256": "2d5b87b4c4f0ac052d694169deb10fce30561e5af4ddb7e759f131b831f7639a"
+    },
+    {
+      "article": "AJ-0017",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0017-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 150504,
+      "sha256": "1ebf9ca8056277deb5714b8ab4cc2c63f58e3a32a0e980d7d6b11c4c9cf2471a"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0018-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 295456,
+      "sha256": "6fc828d5d7118314f7318f88576878485c2ef881386f3152ad932908cba9a0aa"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0018-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 242675,
+      "sha256": "dfadc7054a7fabec72571534ecdf97465e4ce8417ae3dadfdc5a9e6c910ba183"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0018-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 408191,
+      "sha256": "5bf0dc072b57c0f7ea216c7da3ce759b56417acaf703fd21f430d6d4d1bcfc16"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0018-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 302438,
+      "sha256": "3208c56bb0194a2828cbb8399e7154a5d5ab39d8b01084f051c764aee788c036"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0018-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 146000,
+      "sha256": "2de20a8850caa8eeca0f71ac5785155eba25ed82e8d713644ec87296ccc547c5"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0018-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 250186,
+      "sha256": "e83d635674a330af19aa0b8d03aeb7e1fa496b4ef6c7fbceb241b2fe3ff822d0"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0018-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 230725,
+      "sha256": "a0f87a4c54977b1e1c9f9134f9d1d60e7033225ae3cc7dbafa21b5fd71cba783"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0018-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 378624,
+      "sha256": "07e8024ec9e6f0758b95d3f5d7a6beb868cd44978fa486e2eb3b9533b0b4b2d6"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0018-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 270688,
+      "sha256": "2fabfa7c3aca3ef52eafb5fbdf7103a96fc9814a9e64d7c2569d19e0b9d724c4"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0018-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 138144,
+      "sha256": "956040c1fdad8176876de9dbeb2f2efd4194a06cb2b4b4c1ee37888b8d490521"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0018-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 197056,
+      "sha256": "4d1f5e5f34501bce096b55408a9a6201ea97ae4d06ef5894f75eecec88036870"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0018-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 226688,
+      "sha256": "a43a4cdfad0bf247d65c9e751106e18f0911d458197728fcd33f1169272dd4ec"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0018-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 341587,
+      "sha256": "d47e3c98dce878046523292f0d025ef7032d54afd93b2238489f09a6c1f4abe8"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0018-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 236172,
+      "sha256": "b33a6a5dc1deb1d7cafc83d38331d7d676ce364d97711dd3cdb563fd0d515e04"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0018-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 133549,
+      "sha256": "0063cc096631e6e210c4b12f9abdd1c89c7c1b44d1fad04e81a9e55ffcff0322"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0018-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 223839,
+      "sha256": "2e3d8b905bcfc2beaf404f1337a68ef0cd2e596c2a487b22d41cdc78ea42fb54"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0018-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 176278,
+      "sha256": "0fa3211681f0aeb0efb52b39823bff16553074b31a2d82f608743498295ad493"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0018-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 331670,
+      "sha256": "02ede033571b1479f3b7a05af2ac4d653cd51eec59e4152e6abddee5d67ce2a7"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0018-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 238700,
+      "sha256": "297ffe2170edab79d17f896674c57507e90416cb75d42e8e9ecbdf031071aae8"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0018-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 125832,
+      "sha256": "145c95289f8edcbbf7a4b7512d1841a24346570a2f56f20c5a7f0eb3cef85ab7"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0018-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 309901,
+      "sha256": "4f8920d549aead3b65cfd8e813e0b47a015c301dad09ed2c675ad8111e4281a3"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0018-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 243930,
+      "sha256": "6561a4e77cfefb3689d6d8d8bda8fed85fc17b32ef003f8246b18578d1e8fa25"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0018-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 424237,
+      "sha256": "0ecd7ed1b1eab6a822dd36d7e5c55e56c78b7cc1b4611b8bf0c483fb027381c0"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0018-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 328430,
+      "sha256": "d415d7221efb625883938f34d6a4786d557ce5e32ec514d42df0ed04d13e15ce"
+    },
+    {
+      "article": "AJ-0018",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0018-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 149048,
+      "sha256": "881755defd6ec419b699f1504ac7c22adb34ab1f47cd35535671343133d370a9"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0019-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 342346,
+      "sha256": "660cab6b97f2a539cf4774356411951c9ea55b60881d5f05ccee0f4e4e3d0e70"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0019-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 273524,
+      "sha256": "a135a506974947ea54de1d8229b2e6591b90ff77f7356a5a2babcaf153711e70"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0019-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 490508,
+      "sha256": "bf6604aed3ccbc4e5d61fcc15347095d70983435990e63073893ed94ce796218"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0019-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 361551,
+      "sha256": "98e20ebd6585b4917e231b2c16d2b0b28f30886037cdd0cdf5090ea641f7b02d"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0019-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 169916,
+      "sha256": "4a1668c69a506370795506d6bad60a98ab7d6f854f9e9ff4e3b37f71f661cbc4"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0019-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 256776,
+      "sha256": "26ceef89dfa044b3dc533aeb8dd8979a8a36ee8a78a7655cdce5af8c74ec14b9"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0019-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 204738,
+      "sha256": "c11270ae4b833321c9cf64333bd401ed56e63081d274d6f7016168c96d6b63ac"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0019-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 385080,
+      "sha256": "929da9aeb978fcd82ee093d76d908b28a109e1fd2c6e0f188597f0108d14e802"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0019-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 276904,
+      "sha256": "f676ec27d79c4966bc8c2252f546fa297d484235a3ed468b189400815bdf388c"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0019-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 140558,
+      "sha256": "2870387e002d03d153e1b8254beaf69db4adaba0537c1d9a699bb17bdc7a5b3f"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0019-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 199438,
+      "sha256": "aaa6f57eccc28b8ebe375c525ae6194d1703f084b0eafc2e550feeb7a34d741e"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0019-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 222757,
+      "sha256": "8b304064cf048dda58b9ab65d2227abcc1d27b301eff6fd2137d2b5132e4aa13"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0019-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 338545,
+      "sha256": "1621f4e89f5093fc3b15012cc7a7c6a6985268e0710b89f73654379f6069504c"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0019-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 237080,
+      "sha256": "2c30030ca9f53532352a6b5553049bf6d5699ab0b194e261927f24712d20a84c"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0019-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 135273,
+      "sha256": "763a6623aa31269df50b1904714eed6962cff1585e3ae3900d75d484d9bc12e2"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0019-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 272114,
+      "sha256": "bda2e85f5e276c63ab562c36fa757004688d0322b8488d932ac797dd13a1d7c1"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0019-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 211384,
+      "sha256": "b6dde3ae43277a3a57e74b116804191fd47a02adb9375246cde96d5d7ebea417"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0019-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 374827,
+      "sha256": "2ce854899f9c6a610b83953567afab1e024099b9549eafbe063ca90e68a30df8"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0019-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 276138,
+      "sha256": "d5bec4cb22a2a0ccfd3bc11dd5db5380227096f5b4cc7e22149aed4742d61558"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0019-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 143818,
+      "sha256": "0dc53594a69720ca699e0adde0d0748552d6aa7b3fbdfb967d42a27d8dfd0dc7"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0019-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 373393,
+      "sha256": "06c56b3775fe831e1d3020ac26f0075c97a60fe76719b1a650a8487e6ec7fa5d"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0019-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 274705,
+      "sha256": "494c50ba2dc29f95ed73740b5f0a168e12e74470490e588a7508f4c760a20dfb"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0019-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 512670,
+      "sha256": "f0d49baac22f08ade14c36ad95b5006f1ac387a8f405a16a2b90d51e74f9136f"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0019-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 392921,
+      "sha256": "4023982671db069eb09ca74926a378e4fc4f768298fd78a1bb7fd06ac509a6a2"
+    },
+    {
+      "article": "AJ-0019",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0019-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 166192,
+      "sha256": "56eba7c34ccf2734d1251d88f7b6786516bd1338488a08bf4c92a5e2a737e293"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0020-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 351590,
+      "sha256": "ff4ac5d65248501e114c3b869cf865b12fcb8f643055b4b7d7d61ddb60494e06"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0020-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 280449,
+      "sha256": "ab82fba8647a4bd85473293bd9d274c351e0f128e267a45540778e163d3f6949"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0020-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 465727,
+      "sha256": "2026af6c5106193e694c0cff695898c4b16b5e77692a5d4c4224e4b92aef10cb"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0020-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 354554,
+      "sha256": "707aad981b6e03285ce68844ad3689556dd575baae81857c362664e6d4127406"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0020-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 153192,
+      "sha256": "7b16a1cf7db025eb4cb2a42d94668668cba8006842742407e3cb9f4450726319"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0020-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 278720,
+      "sha256": "81f53b931a70b92cad7d05ebe5e336e75595d6622cb438fe0291422b8c200c63"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0020-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 221604,
+      "sha256": "5ad7a03cb6fa100fff61fd10518877eabe84bfb880034c9a351a5af34473d035"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0020-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 425182,
+      "sha256": "c2b7c1509a08f45cf4d86426139e520748b289d40e9c4a881cb7c64c818c3dee"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0020-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 294947,
+      "sha256": "e12075b6fa8445f2ea65d8ff41ab801021a27283d9d50faf7d60fe71fa710085"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0020-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 151499,
+      "sha256": "8b5ff53bf396b6cc05d3f7c9e3ab0bbf669917d8c7cc5a596d51f0524a79209b"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0020-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 226492,
+      "sha256": "e7a0168281e7c47c4620ccc566cead600abe172572779a7818c0501691320d69"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0020-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 256897,
+      "sha256": "2181296806389e69a9176181dfbccbd5e9e206ed9e415ad2ef8cf215c6b3d905"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0020-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 392949,
+      "sha256": "ea4f151c84addf7b00442c2c08a7bdc582c1c4c5200b88c38918d9e4bcb61923"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0020-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 271849,
+      "sha256": "bdd52abbd1127820be6bcaa031d00b9248441c0739319ff3e5561e6b089d503d"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0020-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 151614,
+      "sha256": "6fd224b1392bd68904820e0d3c74688f02f80d731b0e9102d953d1f1273cedf0"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0020-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 226598,
+      "sha256": "7a0840debd3e14f47a41c1c5177517a54a92ecea34b7efba48260e698738316c"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0020-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 178047,
+      "sha256": "505ddb096fbd44d1b3726cbef5b616a965689978635476636b87e502d1ff96aa"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0020-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 334430,
+      "sha256": "d193e2b25671f21c55a8520edd32a26c40de62cef7989248b40b07c521957f4d"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0020-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 240687,
+      "sha256": "2c25a241bc7d9d897bf2ba7eb9c1aec7514af8c0ea91600fe27a226a7e0fe0ed"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0020-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 127187,
+      "sha256": "6e1952390f8e8052dcae4dbf6a8458cdf6fcd0da506cd4dc9b79b67b7c08d6ec"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0020-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 371703,
+      "sha256": "49a588f581ac65fe2695cb2c63ca06f389a6fe2be5514bdacc21e36255984b12"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0020-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 283017,
+      "sha256": "cf7b5e5bae2a0cce2d7e275deb31325eb9e52e37830bb207540ae754fbe8fdcb"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0020-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 477559,
+      "sha256": "2d791e002214c77a3e8cfcea63181701d6d52d484cc9fd3bb8db14f0aabe9246"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0020-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 377069,
+      "sha256": "88969d0436d5dd77bc70b1c0403efe6e6f58cb52da109a284a80640eebd0e708"
+    },
+    {
+      "article": "AJ-0020",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0020-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 172018,
+      "sha256": "854bb2e38fe7e4d8c4500e97ca748124c1a43b64a3e0dea5c6beaa1e53732d11"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0021-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 391586,
+      "sha256": "d9384ab37358a4326c7b7552dfe62a58fc45ee9f12a7e9a43a27822a532a6392"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0021-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 327899,
+      "sha256": "79aae1217d22cd59ebe1682316d95efad9316d085c7f7c76cc6dfda04ec9de93"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0021-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 533847,
+      "sha256": "7a7cc4346c6905f002b4845bb780145310b34ccd2b1779804068e7c1658c976a"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0021-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 400089,
+      "sha256": "9f2029326da2fa6f917fbb56888df89cec97663667f2230cae76f93dfe45515b"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0021-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 180715,
+      "sha256": "e30c54c4e7f859caef8e12f5c1fd50949798c515df61424aec5782679ff6ba66"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0021-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 276696,
+      "sha256": "02395442a9a487158219a4da9ab73a119dd87da65621c875b31c2c57583e7918"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0021-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 221406,
+      "sha256": "6c91e881ad8e923ed416d76040203710c8720c901217f3c265af0af53593fc16"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0021-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 428604,
+      "sha256": "e315baeddb7326cb81313adc77821b2907e21d77debef692ad56f9fc3a50c82b"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0021-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 302067,
+      "sha256": "4c54f8b206850717ea0b1565ff31d79784f18de64c3e9059eeec0d22b3a8b24b"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0021-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 147445,
+      "sha256": "5c5250d9a41b22582f33124a6ede8def270210a28cbc791951c8aec4730b4422"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0021-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 223284,
+      "sha256": "284d9bf7b04cbcc6f7402366ad12c796b6ccd790557b216a576b30310a4eda4a"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0021-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 261934,
+      "sha256": "bdc95b4a8b179593e40b9c6d91ee4224503d2fea8406b444f67a0f58e86c1c3b"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0021-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 393970,
+      "sha256": "b16086c602e93f9f6951f452915f1b4c82cfd5b95c63ddeb0b4123642f834394"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0021-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 270724,
+      "sha256": "29b63c588a9157376e8aabf173cad17d7fcbd40775f21f8bf05aa383b279e991"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0021-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 150339,
+      "sha256": "fdbb0147a536aae0f3112bd33f4bf901599f474039ff53d549cf3a9b313fbbfd"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0021-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 262901,
+      "sha256": "ea26452686d6e12c9d5a59cfdc12a23048f5d38ca4fea83406822ab20f53bb63"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0021-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 204928,
+      "sha256": "6e20a947bbf9bb54284a85bb8820d99e6491276d08d2b44cc0d1c4989eec12e9"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0021-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 379054,
+      "sha256": "e15a5fc363be8993d87ef5640e281ddafd4be62baf4b0d2afe787136be0fcfa6"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0021-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 278524,
+      "sha256": "25956d9e8a9540cdc2947f08730b00cdec065c160b25224039c56b54ab5cb3e2"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0021-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 141326,
+      "sha256": "9ab7f7dcca04a1a59e943f88640f9b7be2da01714491ae377d4592aed2225c15"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0021-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 397402,
+      "sha256": "03cd298755db5752c63148e3b8ebd411357797012985491b5dff5a5f34662d46"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0021-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 265283,
+      "sha256": "2e1df1ae3707a315f4e38e811986537e4e25d68633734ec797870e31feea571e"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0021-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 547255,
+      "sha256": "8ae5cc87b684f62ed79c3dcd64e8c52572b11b25afeb115101c308d6bf02e9bd"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0021-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 456407,
+      "sha256": "8ea40b6d4f2b37ccbbb009b5c2be00380a594667e3309f93da87469cb3eaeb81"
+    },
+    {
+      "article": "AJ-0021",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0021-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 184424,
+      "sha256": "cb52255acba0dcdf0d4eb5b272bab202a2379996f756c2a239e337d117515b31"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0022-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 363152,
+      "sha256": "28cfd2dcf1f4c2ea31ef19dd7eb55b589ff1d27e605a59c637ef6a23ba151687"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0022-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 298625,
+      "sha256": "71fdfd79294bbc70ab14e15447cdac30ed49e6988c7943530e3f69f937fa8f55"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0022-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 514038,
+      "sha256": "f1146a6fb2af2ff736f095e9177362568db2b0d21da026692e668b3be93e38bd"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0022-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 383052,
+      "sha256": "d5bd3a786514b9cf6e246a7a20eb791056cfcba8a08110b0c9eaa34216307d10"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0022-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 183652,
+      "sha256": "b376a91a0584c20246ca2f61d31e711445a1b8154cb430254a4c3179ca739384"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0022-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 260525,
+      "sha256": "1c82339b688895b8ec6f2ee328b7906940b855c3189b82f7069bc28de2ac536c"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0022-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 207963,
+      "sha256": "816b8328d7f725123b613ad343c44c7664c162c6d51539db4727d07eedf78e2d"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0022-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 394646,
+      "sha256": "b49eb745a26c717c94d009ce4e64c4c27d381d89ec53845da9507027a86c7b87"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0022-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 278969,
+      "sha256": "2b25a6342d7820a70e82e2b851b1b7facda4c8fb9ac4cc25194d4520d4e25e4f"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0022-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 142306,
+      "sha256": "7914ba67c9eebb1343a4136c37b4133411476221db72745023d0b78eb290f874"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0022-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 204328,
+      "sha256": "d64d142399966ee4062316c8619cbdd01b0eacafd24e369ed2adb261373b817e"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0022-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 229164,
+      "sha256": "f352d1d019b6e4ff575a4747bebf460b4a792f1e6f9e7245bb90358f5a923e81"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0022-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 346747,
+      "sha256": "0716226d129ab54fa41d631456bcfbc41e4eccd91a392a5532f2102b339054a9"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0022-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 242421,
+      "sha256": "3cb7a7f0b12c96430cdf5d955098b254af7a94497412970fa9c2f18cff8a8c2d"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0022-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 138305,
+      "sha256": "19d1f713b6308b669d12ee72297b8a0d4517a853a388b131c4e60a7f94da84d2"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0022-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 266762,
+      "sha256": "c278f4333e5f344256a6a13c86545b4306a968bcd58c7b0f6ca0a648bd0cf5b5"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0022-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 207478,
+      "sha256": "aba183bc0a0c2a97242ee6e2368301be4fdb3b5cdb8f073556dd0501eb2fb663"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0022-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 384253,
+      "sha256": "b08170cc03cc50fb0c1ada3c52dd70a02fa9348848a945b4a544050559044d83"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0022-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 282200,
+      "sha256": "ebaa369b543383461755421d79633d0a2273d118816d953315bf1e904152ab2e"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0022-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 141201,
+      "sha256": "16528c7c84c455d1560fb0dee59251f63a1564af952b731ce5ec447e5e5d7287"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0022-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 401830,
+      "sha256": "7ce500dc9096017435ee342d3ee73cfedc410c6a2615b028a6191ff607a53b24"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0022-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 297541,
+      "sha256": "45ee7cba9da62bac8b42fc185c7f20be2e51de07e40d717de6d6500e8e65fb9f"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0022-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 541946,
+      "sha256": "1ce44ce523b8d3c275d641fc6cb31aaafebd9e5563aee1cf8f970ce45f00700e"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0022-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 420286,
+      "sha256": "23e336a9f8e1f782f386c322676484aab3600512ce5d72a656b6223138ef27f9"
+    },
+    {
+      "article": "AJ-0022",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0022-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 179259,
+      "sha256": "058387f5aba44594d84835cd0bf27dd91df24b82855641e9f5b32472f4e22b84"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0023-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 309714,
+      "sha256": "d4904e8efcbd3de5f54f0ca7e784b6cc7cd7fc5050c696cf0ac362e80e0da689"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0023-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 253539,
+      "sha256": "5bd942dff8f20e1db1c840a3e3735f9493d32569b1fa450b4fc066607e9146bd"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0023-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 433565,
+      "sha256": "e62d37a8853eaf1f14737a4690a707ce3b445bde88c943fc357713df8831968a"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0023-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 323993,
+      "sha256": "425c51636686f64f123f9aeec5cedf3c455e4a6bbeedc0fc19925dac7257cb82"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0023-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 160179,
+      "sha256": "eb71b5334b13806b1179b3ab5a60dc34127a4463751683d0997a0aaad3785a9b"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0023-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 240321,
+      "sha256": "6bc4d2a4cef9308be78820e7e18694354d01acbe021ec8f96cf84bdbdc47e604"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0023-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 188147,
+      "sha256": "f93aac8e5a2494f8691ad94ce8a4ce1d85f372c8fee1e6c8302737951e89475a"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0023-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 348598,
+      "sha256": "189d503165b151d274c46af174da2b6a89fe39b77697c704bc0d05d7b4ba7cf2"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0023-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 251363,
+      "sha256": "68ae4507f0301a32dca31edd6c6588eac69c7b9a8dfa8e2c68f7fa86c1973bec"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0023-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 134047,
+      "sha256": "4f1c8e1d3f89f84158b777e09bde78eb947c2b332c2e760a292b34b2f03151bb"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0023-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 188344,
+      "sha256": "d01adadffac892bf3026b793518e646a04ee1c92ecf8cfb9a9bb3e2469929456"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0023-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 207591,
+      "sha256": "94fd7cf02ee3a6b6bebdedf0daa9729ab32b66767d5dfbb922bdf4376c4fa40a"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0023-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 311242,
+      "sha256": "0340dc57a016c647eab2af21120883f11117882edded1cb7b496f970a59e55bb"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0023-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 219729,
+      "sha256": "c53a6b859627632e63bcf86cd79e7726819b8fc18fce126def1bf0843af93763"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0023-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 127436,
+      "sha256": "3d1fdc46049e06c6d85b736d9d2577614d4ce7c301c9dd67d7df48a598f3f184"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0023-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 222522,
+      "sha256": "d7f922ca4ff65cb1256c0e8d6e3d7da22a392ca58dd1e4879239e8befd98c79f"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0023-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 179066,
+      "sha256": "d4959f7fc7342983a7fe85bd9045fe71c0a3cc63a05a6fff76b2ebafdab4344d"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0023-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 320166,
+      "sha256": "21c3f1d149b2b3d3a86b6caaa529f45c034d5778eb122cf4d09f31322817a37d"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0023-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 230753,
+      "sha256": "79434640c11260275fdb16923e791a2853dd40a81cdeba0419183a2e8830f098"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0023-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 129534,
+      "sha256": "62c4c131a7a2662e743a4f4b4cf493141e54b8639a534dd159c077ea36b2cf10"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0023-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 325712,
+      "sha256": "3d17469c78602271c25663c2fe37c3781ceca5d1ada7b814979f55adb0f97db9"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0023-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 251081,
+      "sha256": "9c39ed5bdc81856f5eced687d256f1d067d5efd9ffb25ad181886a20e622cbb2"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0023-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 441981,
+      "sha256": "b41a14c1afc44fbc8eeb8f6fde47a6b67c0bb50f558aa6865846301058ed3fc6"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0023-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 344184,
+      "sha256": "5a4cc62a4caf28dfceb689ac73a6d6aa8d89253a3bf0bbca6caf69bda3bc2575"
+    },
+    {
+      "article": "AJ-0023",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0023-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 155308,
+      "sha256": "39edcbad285140022aea59556441075716d6f37d7e1f665699a619d43ae61979"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0024-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 305252,
+      "sha256": "5784a938a23d26c165861103ab1f934d1164f9f5ce1193704bd52d01ce064d0b"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0024-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 251270,
+      "sha256": "7ca47a6072ca9a892cbfd49bfd44d52c2f4dc4568158b0d96cc908ddf2b1ea35"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0024-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 447931,
+      "sha256": "720cace62fbe8118c5468a0d34afbb278a404c67faa6eae82eaf7ea4d6e75f69"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0024-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 326700,
+      "sha256": "383567413a6231ac246f14d6eaa6fe620075cbf1240d868e23b18767cbaf1cb2"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0024-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 162904,
+      "sha256": "3be4347ee50e32f8702493a7d7018792efea98aa8c40957792738e97069ccdcf"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0024-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 237164,
+      "sha256": "f537413b7ec45fdc996dd50f2c538c929d9ae9acbc22db6775a836694e171f7c"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0024-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 186029,
+      "sha256": "8dd03aec2cd8a1df545938f12fb3360026db4f9b27872b18a1d407029f8d2082"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0024-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 342482,
+      "sha256": "321e4d0bf2e8196ab3970e39ee7bbaec537d9c6ae69650e41fb4fb986675f98f"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0024-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 242585,
+      "sha256": "d6d58a63b27247873b23306c898d2714e3331d5283546e5dfd4299e91b7aed19"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0024-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 133001,
+      "sha256": "1d638e8c9f6aadbe9d97778d4440241c2f4d18a118b8c18603022c34ed159337"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0024-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 187318,
+      "sha256": "bcce55cd14cf5418c82a68adbea99e735323b0a0f0a625f6345c5aa973daa036"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0024-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 205951,
+      "sha256": "b6e3915a8f505aae373576cc627117640e3fe8d1e67b87e359f7c955b92e1532"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0024-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 310084,
+      "sha256": "31de8082a7adc285fa1ab65994362753be812f5c799817d1c23b07107e7d8be6"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0024-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 218594,
+      "sha256": "65a105fddf7a7c5e13cfb994effd4e06efdd6349a8eec257ec5c475bef1b14f9"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0024-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 126938,
+      "sha256": "11753ac91cee598a7e2a58dd50af115370ac76527931fa4aa3146e86fc0f2835"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0024-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 270354,
+      "sha256": "3cb74d49daeb32f62e2d2353b82df97f3eb76e386d828d0a1bf3ef67d6dc80fb"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0024-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 210522,
+      "sha256": "0f3c3173e576f0ced2c37b45227f0b9fa14ca8bf84ac752c8daa78b19a110a08"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0024-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 387599,
+      "sha256": "d40189809f4dce17d964a454268facdc13b013d6bf609b26a58be4bfef5edfaf"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0024-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 285987,
+      "sha256": "56f13b33e5c2323625f80c68bf3712aaa9ada5c8432c84ace7c4ef10d3e6a205"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0024-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 143424,
+      "sha256": "6403575717a64a3fbeebbf316389c1b4a1bd0b900928d8ad0cfafebd18c3669e"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0024-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 329212,
+      "sha256": "0ca865a6fd56d873df8e967bb86f6d7650628cc201a4171a6877bb3efcf1c370"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0024-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 260495,
+      "sha256": "37759efee65fef35625997f0b8aebb6ba72d3b5bf39ca96fa7fc4dfadf45022d"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0024-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 471878,
+      "sha256": "3c02b335ad6d33090293670bd47d60906158ee6d8952fa43d85dc79cd66bef07"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0024-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 358820,
+      "sha256": "6a94017a2ec988bbe4074f397da7531de779eda0e5dfaf2a03aef40ccff67c7a"
+    },
+    {
+      "article": "AJ-0024",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0024-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 160153,
+      "sha256": "2c112986f662cb335f98d6990af7849cd7ff64bfd7066fa18a4f57fc6e457511"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "cover",
+      "format": "portrait",
+      "filename": "AJ-0025-R03-cover-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 314412,
+      "sha256": "3e023f903999c7e53be078aa506cebb647cfc9ec211de4260f53a214393cc49b"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "cover",
+      "format": "square",
+      "filename": "AJ-0025-R03-cover-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 266286,
+      "sha256": "bcd7d29f5515d6fc75ff39ca54948a1c2c5fb47b91b6b5a1e42bdfa6e18bf937"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "cover",
+      "format": "story",
+      "filename": "AJ-0025-R03-cover-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 456802,
+      "sha256": "59c0bd16ed977f51a4b64d7336ee432b22f349309043bb378c618cb2df9b33d6"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "cover",
+      "format": "pin",
+      "filename": "AJ-0025-R03-cover-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 331164,
+      "sha256": "35cb8873640fa6b48d120187211c3368136bb556a58a3909f86095aed5195a26"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "cover",
+      "format": "landscape",
+      "filename": "AJ-0025-R03-cover-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 167756,
+      "sha256": "6f7d9d9c029293c5aad8c6ab865830d98c62a51aa4870b7849408e74470e008a"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "education",
+      "format": "portrait",
+      "filename": "AJ-0025-R03-education-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 260068,
+      "sha256": "a1c73ccf6ef95de26af893301de2d92053776ece183d39793365b84cd0d15358"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "education",
+      "format": "square",
+      "filename": "AJ-0025-R03-education-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 204210,
+      "sha256": "894936688cce5a1f712f15d67dccb74c6a3dccee61f607443fb84814552414b0"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "education",
+      "format": "story",
+      "filename": "AJ-0025-R03-education-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 378972,
+      "sha256": "65732bb9c7f2e23f88ede2db8fe205b289cd054d2e604356b8c5ca1bd47ba8e1"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "education",
+      "format": "pin",
+      "filename": "AJ-0025-R03-education-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 269607,
+      "sha256": "20f405cb3108a79bf6a0ff7e0fefd229294dc568258baf27c6e39e65688f10bf"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "education",
+      "format": "landscape",
+      "filename": "AJ-0025-R03-education-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 143536,
+      "sha256": "004a7bc1d5b5164bf42f4c5db0c5915bfac35d6907bc9d3e3d32fdaf093e7697"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "comparison",
+      "format": "portrait",
+      "filename": "AJ-0025-R03-comparison-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 205014,
+      "sha256": "ec4e9ac73e22f29f1833d5e9161de1c2ca6f574b69264e173b330b4725dd23cf"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "comparison",
+      "format": "square",
+      "filename": "AJ-0025-R03-comparison-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 218183,
+      "sha256": "8778d67407a3366cfa6ae57c4f4f93406e4cda040a86ed969dc817e26492dd70"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "comparison",
+      "format": "story",
+      "filename": "AJ-0025-R03-comparison-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 339938,
+      "sha256": "53c1dfbed1835dab496b7d187fbc145282e4882cdc58255cc2ac342dd3180342"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "comparison",
+      "format": "pin",
+      "filename": "AJ-0025-R03-comparison-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 239337,
+      "sha256": "a169a0b91036bce71fac27f3c7c90f5a5486617c4a5e56701f3726af4287a8f8"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "comparison",
+      "format": "landscape",
+      "filename": "AJ-0025-R03-comparison-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 136558,
+      "sha256": "72959f2b42bd56a24433b2e5bedefccaf9d38759c34abf3603cd7308b96fd8e8"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "detail",
+      "format": "portrait",
+      "filename": "AJ-0025-R03-detail-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 263560,
+      "sha256": "7df177be9e4ddeba11531af3c5ea17648f98d898c8b648ff511be8b4597fe9ed"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "detail",
+      "format": "square",
+      "filename": "AJ-0025-R03-detail-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 205134,
+      "sha256": "5d1015440c6d9ab63722ca50b8f7dddea1936bf5fb7fdd2a364d68f27b67f663"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "detail",
+      "format": "story",
+      "filename": "AJ-0025-R03-detail-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 379957,
+      "sha256": "cd614a8e194e3a62daea3a15aa439f13f6a229d312ef38df533e1130699f1223"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "detail",
+      "format": "pin",
+      "filename": "AJ-0025-R03-detail-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 278629,
+      "sha256": "2686f91e98e122ac9975e51338a3c1629f4cd06b3b6b501c9bca9b92facf3caf"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "detail",
+      "format": "landscape",
+      "filename": "AJ-0025-R03-detail-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 142062,
+      "sha256": "13187d867f49da606d0487c86ef6295d209a6260b26e42be534966f6e4cad5fb"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "question",
+      "format": "portrait",
+      "filename": "AJ-0025-R03-question-portrait-REVIEW.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 343567,
+      "sha256": "b0763866d683403e65630dfb3e6c4792c1603fb08f637aba08a20272290d20b5"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "question",
+      "format": "square",
+      "filename": "AJ-0025-R03-question-square-REVIEW.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 267714,
+      "sha256": "5aa8118ddd8650fb1d85a17c05586e54c844b7972d90ae29d657d1c516c98f95"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "question",
+      "format": "story",
+      "filename": "AJ-0025-R03-question-story-REVIEW.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 481813,
+      "sha256": "dd166790b4980772b0c87c320e6cfc18fa7e8badc4b1a8a0b9e98beff56c6612"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "question",
+      "format": "pin",
+      "filename": "AJ-0025-R03-question-pin-REVIEW.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 369623,
+      "sha256": "7a5d4857ff6297dddfab808b6c51ff14ebe5ebf1eb8d54bb92552a91bca6588c"
+    },
+    {
+      "article": "AJ-0025",
+      "concept": "question",
+      "format": "landscape",
+      "filename": "AJ-0025-R03-question-landscape-REVIEW.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 161194,
+      "sha256": "9c18bfcfb663f84249dbcb69ef5bdde24ce4a27f24500a1603253e4ff4381398"
+    }
+  ]
+}

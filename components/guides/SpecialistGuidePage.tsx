@@ -9,6 +9,7 @@ import GuideInteraction from "./GuideInteraction";
 import DetailExplorer from "./DetailExplorer";
 import DetailsNavigation from "./DetailsNavigation";
 import ProfessionalNavigation from "@/components/professionals/ProfessionalNavigation";
+import {DressingReadLink} from "@/components/advice/dressing/DressingConnections";
 import "./details-guides.css";
 
 export function guideMetadata(guide: SpecialistGuide): Metadata {
@@ -307,6 +308,7 @@ export default function SpecialistGuidePage({
           ))}
         </div>
       </section>
+      {guide.path==="/angled-window-curtains"&&<DressingReadLink windowId="angled"/>}
       <section className="editorial-cta">
         <p className="editorial-eyebrow">
           {guide.professional

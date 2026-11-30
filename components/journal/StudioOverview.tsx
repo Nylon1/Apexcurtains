@@ -5,6 +5,7 @@ import { journalStories, articlePath } from "@/lib/journal/content";
 import { channelSpecs } from "@/lib/journal/social";
 import { editorialOverview } from "@/lib/journal/overview";
 import production from "@/lib/journal/creative-inventory.json";
+import launchProduction from "@/lib/journal/r03-creative-inventory.json";
 import type { Draft, QueueItem, Metric } from "@/lib/journal/model";
 import type { Topic } from "@/lib/journal/topics";
 export default function StudioOverview({
@@ -31,7 +32,7 @@ export default function StudioOverview({
     <section className="js-operation">
       <div className="js-operation-lead">
         <div>
-          <p className="js-kicker">R02 / Editorial operations</p>
+            <p className="js-kicker">R03 / Editorial operations</p>
           <h2>A clear view of the work ahead.</h2>
           <p>
             Research, editorial judgment and a deliberate visual standard. This
@@ -48,8 +49,8 @@ export default function StudioOverview({
               <span>drafts awaiting review</span>
             </div>
             <div>
-              <strong>{production.proofs}</strong>
-              <span>generated R02 creative proofs</span>
+              <strong>{production.proofs+launchProduction.proofs}</strong>
+              <span>generated review creative proofs</span>
             </div>
           </div>
         </div>
@@ -68,7 +69,7 @@ export default function StudioOverview({
         <section className="js-pipeline">
           <div className="js-section-label">
             <p className="js-kicker">Editorial pipeline</p>
-            <span>25-reference launch programme</span>
+            <span>25-article launch programme</span>
           </div>
           <h3>From a useful question to a considered story.</h3>
           <div className="js-pipeline-stages">
@@ -150,11 +151,11 @@ export default function StudioOverview({
           <p className="js-kicker">Creative production</p>
           <h3>Five ideas. Five formats. One visual standard.</h3>
           <div className="js-production-total">
-            <strong>{production.proofs}</strong>
+            <strong>{production.proofs+launchProduction.proofs}</strong>
             <p>
-              R02 proof files generated
+              Review proof files generated
               <br />
-              across {production.articles.length} reference articles
+              across {production.articles.length+launchProduction.articles.length} articles
             </p>
           </div>
           <p>
@@ -258,7 +259,7 @@ export default function StudioOverview({
         </dl>
       </section>
       <div className="js-reference-shelf">
-        <h3>The five reference stories</h3>
+        <h3>The {journalStories.length} launch stories</h3>
         {journalStories.map((story) => (
           <Link
             className="js-story-link"
