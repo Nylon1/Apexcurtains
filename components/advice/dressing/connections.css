@@ -1,0 +1,41 @@
+.ed-connection {
+  margin-block: clamp(2.5rem, 5vw, 5rem);
+  padding-block: 2rem;
+  border-block: 1px solid #c4bbae;
+  color: #203b33;
+}
+.ed-connection > p {
+  color: #536057;
+  max-width: 60ch;
+  line-height: 1.7;
+  margin-bottom: 0.8rem;
+}
+.ed-connection h2 {
+  font:
+    400 clamp(1.8rem, 3vw, 3rem)/1.12 var(--font-apex-display),
+    Georgia,
+    serif;
+  max-width: 24ch;
+  margin: 0.8rem 0 1.4rem;
+}
+.ed-connection a {
+  display: inline-block;
+  color: #203b33;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  margin: 0 1.6rem 0.8rem 0;
+  line-height: 1.6;
+  padding-block: 0.35rem;
+}
+.ed-connection nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+.ed-collection-promo {
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: #ece5d9;
+}
+.ed-connection :is(a, summary):focus-visible {
+  outline: 2px solid #795b33;
+  outline-offset: 4px;
+}

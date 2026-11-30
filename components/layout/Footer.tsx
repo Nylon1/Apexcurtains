@@ -10,6 +10,7 @@ const exploreLinks = [
   { label: "Curtain Tracks", href: "/curtain-tracks" },
   { label: "Gallery", href: "/gallery" },
   { label: "Advice", href: "/advice" },
+  { label: "Apex Journal", href: "/advice/the-art-of-dressing-architectural-windows" },
   { label: "Areas", href: "/areas" },
 ];
 

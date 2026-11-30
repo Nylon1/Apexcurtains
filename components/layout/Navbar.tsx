@@ -163,6 +163,7 @@ function Navigation({ pathname }: { pathname: string }) {
                 </div>
               </details>
             ))}
+            <Link href="/advice/the-art-of-dressing-architectural-windows" className="site-nav-journal" prefetch={false} aria-current={current("/advice/the-art-of-dressing-architectural-windows")}>Journal</Link>
           </nav>
           <div className="site-header-actions">
             <a href="tel:08007720367" className="site-header-call">
@@ -197,6 +198,7 @@ function Navigation({ pathname }: { pathname: string }) {
             <summary>Explore Apex pages</summary>
             <Link href="/">Home</Link>
             <Link href="/room-visualiser">Room visualiser</Link>
+            <Link href="/advice/the-art-of-dressing-architectural-windows">Apex Journal</Link>
             {navigationGroups.map((group) => (
               <div key={group.id}>
                 <h2>
@@ -262,6 +264,7 @@ function Navigation({ pathname }: { pathname: string }) {
             </span>
             <ArrowUpRight size={18} aria-hidden="true" />
           </Link>
+          <Link href="/advice/the-art-of-dressing-architectural-windows" onClick={closeMobile} prefetch={false} className="site-mobile-overview" aria-current={current("/advice/the-art-of-dressing-architectural-windows")}>Apex Journal</Link>
           {navigationGroups.map((group) => (
             <details key={group.id} name="apex-mobile-navigation">
               <summary>

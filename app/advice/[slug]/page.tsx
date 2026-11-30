@@ -1,11 +1,18 @@
 import { legacyAdviceDestinations, reviewedAdvice } from "@/lib/advice-editorial";
 import type { Metadata } from "next";
+import {cache} from "react";
 import { notFound, permanentRedirect } from "next/navigation";
 import AdvicePostPageClient from "@/components/advice/AdvicePostPageClient";
 import { createClient } from "@/lib/supabase/server";
+import {storyBySlug} from "@/lib/journal/content";
+import {parseJournalRow,stripJournalPresentation} from "@/lib/journal/cms-format";
+import { journalReferralSource } from "@/lib/journal/attribution";
+import {websiteReviewAllowed,reviewJournalRows} from "@/lib/journal/cms";
+import DressingEdition from "@/components/advice/dressing/DressingEdition";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{utm_source?:string|string[]}>;
 };
 
 type AdvicePostRow = {
@@ -21,6 +28,7 @@ type AdvicePostRow = {
   meta_title?: string | null;
   meta_description?: string | null;
   related_service?: string | null;
+  updated_at?:string|null;
 };
 
 const SITE_URL = "https://www.apexcurtains.com";
@@ -36,27 +44,28 @@ function redirectLegacyAdviceSlug(slug: string) {
   if (destination) permanentRedirect(destination);
 }
 
-async function getPostBySlug(slug: string) {
-  const supabase = await createClient();
-
-  const { data, error } = await supabase
-    .from("advice_posts")
-    .select("*")
-    .eq("slug", slug)
-    .eq("published", true)
-    .single();
-
-  if (error || !data) return null;
-
+const getPostBySlug=cache(async (slug: string) => {
+  const edition=storyBySlug(slug);
+  if(edition&&websiteReviewAllowed()){
+    const row=reviewJournalRows().find(r=>r.slug===slug)!;
+    return {...row,title:row.title||"",meta_title:`${row.title} | Apex Curtains`,meta_description:row.excerpt||"",related_service:edition.specialist.slice(1),published:true,id:Number(row.id),image:row.image_url||"",category:row.category||"",excerpt:row.excerpt||"",content:row.content||"",featured:false,journal:parseJournalRow(row)};
+  }
+  const supabase=await createClient();
+  const {data,error}=await supabase.from("advice_posts").select("*").eq("slug",slug).eq("published",true).maybeSingle();
+  if(error||!data)return null;
+  const journal=edition?parseJournalRow(data):undefined;
   const row = reviewedAdvice(data as AdvicePostRow);
 
   return {
+    journal,
+    created_at:data.created_at as string|undefined,
+    updated_at:data.updated_at as string|undefined,
     id: Number(row.id),
     title: row.title || "",
     slug: row.slug || "",
     category: row.category || "",
     excerpt: row.excerpt || "",
-    content: row.content || "",
+    content: stripJournalPresentation(row.content || ""),
     image: row.image_url || "",
     featured: !!row.featured,
     published: row.published ?? true,
@@ -64,7 +73,7 @@ async function getPostBySlug(slug: string) {
     meta_description: row.meta_description || "",
     related_service: row.related_service || "",
   };
-}
+});
 
 async function getRelatedPosts(currentSlug: string, category: string) {
   const supabase = await createClient();
@@ -147,13 +156,15 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
-export default async function AdvicePostPage({ params }: PageProps) {
+export default async function AdvicePostPage({ params, searchParams }: PageProps) {
   const { slug } = await params;
   redirectLegacyAdviceSlug(slug);
 
   const post = await getPostBySlug(slug);
 
   if (!post) notFound();
+
+  if(post.journal)return <DressingEdition story={post.journal.story} visual={post.journal.visual} publishedAt={post.created_at} modifiedAt={post.updated_at} referralSource={journalReferralSource((await searchParams).utm_source)} />;
 
   const relatedPosts = await getRelatedPosts(post.slug, post.category);
 

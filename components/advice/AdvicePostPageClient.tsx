@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import type { ReactNode } from "react";
 
 type AdvicePost = {
   id: number;
@@ -24,10 +25,13 @@ type AdvicePost = {
 export default function AdvicePostPageClient({
   post,
   relatedPosts,
+  editorial,
 }: {
   post: AdvicePost;
   relatedPosts: AdvicePost[];
+  editorial?: ReactNode;
 }) {
+  if (editorial) return editorial;
   const paragraphs = post.content.trim().split(/\r?\n\s*\r?\n/);
   const breadcrumbSchema = {
     "@context": "https://schema.org",
