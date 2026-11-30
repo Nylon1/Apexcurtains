@@ -1,0 +1,285 @@
+{
+  "gate": "Unchanged target: mobile LCP below 2500 ms. A failed result requires an explicit release exception; baseline failure is not a pass.",
+  "summary": [
+    {
+      "route": "/",
+      "runs": 3,
+      "lcp": 3170.5414,
+      "baseline": 2946.8839500000004,
+      "clsMax": 0.0001087267940389555,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/curved-window-curtains",
+      "runs": 3,
+      "lcp": 3121.2136,
+      "baseline": 2961.6242,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/the-art-of-dressing-architectural-windows",
+      "runs": 3,
+      "lcp": 3289.0605,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-curtains-for-curved-windows",
+      "runs": 3,
+      "lcp": 3069.0707749999997,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/best-curtains-for-apex-windows-styles-that-actually-work",
+      "runs": 1,
+      "lcp": 2958.15835,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/dressing-double-height-windows",
+      "runs": 1,
+      "lcp": 3023.9613500000005,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-curtains-for-panoramic-windows",
+      "runs": 1,
+      "lcp": 3025.079025,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/dressing-arched-windows-with-curtains",
+      "runs": 1,
+      "lcp": 3000.2090749999998,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/dressing-triangular-windows-in-a-living-space",
+      "runs": 1,
+      "lcp": 3012.7961499999997,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-curtains-in-a-room-with-angled-glazing",
+      "runs": 1,
+      "lcp": 3140.5576749999996,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/dressing-a-glazed-gable-as-part-of-the-whole-room",
+      "runs": 1,
+      "lcp": 3008.510725,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-curtains-for-trapezoidal-windows",
+      "runs": 1,
+      "lcp": 3007.527725,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/dressing-a-circular-window-with-curtains",
+      "runs": 1,
+      "lcp": 3019.875525,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-curtains-below-a-half-moon-fanlight",
+      "runs": 1,
+      "lcp": 3009.7591999999995,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/dressing-a-polygonal-window-with-a-calm-curtain-line",
+      "runs": 1,
+      "lcp": 2999.3682000000003,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/curtain-styling-in-a-sawtooth-roof-conversion",
+      "runs": 1,
+      "lcp": 3161.18955,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/dressing-mezzanine-windows-from-two-levels",
+      "runs": 1,
+      "lcp": 3002.8999,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-curtains-below-clerestory-windows",
+      "runs": 1,
+      "lcp": 3052.2884249999997,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/softening-industrial-windows-with-curtains",
+      "runs": 1,
+      "lcp": 3160.08125,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-penthouse-curtains-for-views-and-evening-use",
+      "runs": 1,
+      "lcp": 3001.1232999999997,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/dressing-split-level-rooms-with-curtains",
+      "runs": 1,
+      "lcp": 3016.4678999999996,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/curtain-styling-for-courtyard-facing-rooms",
+      "runs": 1,
+      "lcp": 3178.290875,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-orangery-curtains-with-an-exposed-roof-lantern",
+      "runs": 1,
+      "lcp": 3172.337625,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/curtain-styling-in-a-glass-box-extension",
+      "runs": 1,
+      "lcp": 3166.7891999999993,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-curtains-beside-retractable-glass-walls",
+      "runs": 1,
+      "lcp": 3160.4663499999997,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-curtains-around-an-oversized-pivot-door",
+      "runs": 1,
+      "lcp": 2990.6031999999996,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/dressing-a-bow-window-with-a-window-seat",
+      "runs": 1,
+      "lcp": 3017.793525,
+      "baseline": null,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    },
+    {
+      "route": "/advice/styling-curtains-for-an-oversized-bay-window",
+      "runs": 1,
+      "lcp": 3056.1786,
+      "baseline": null,
+      "clsMax": 0.00006289641001640267,
+      "accessibilityMin": 100,
+      "seoMin": 100,
+      "meets2500": false
+    }
+  ]
+}

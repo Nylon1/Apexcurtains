@@ -23,3 +23,22 @@ A legacy permissive Advice SELECT policy was removed because it exposed unpublis
 The original performance target remains mobile LCP below 2.5 seconds. The website workflow uses Lighthouse 13.6.0 and unchanged mobile simulated throttling, fresh browser profiles and sequential measurements. It compares the current production homepage and Curved service page, repeats the Journal landing and Curved article, and screens all 25 articles. A failed result remains a failure and requires an explicit performance exception before publication. No physical-phone test is claimed without a physical device.
 
 CMS publication and production deployment remain pending until these checks and any required explicit exception are complete. [Planned article URLs](planned-urls.md) are not a record of live publication.
+
+## Release candidate verification
+
+Runtime candidate: `34970ebcb07394a9f541587f2c42b5708fbc81dd` in website-only PR #63. The source programme, PR #62, remains draft and must incorporate this CMS-authoritative renderer before any future merge.
+
+The corrected candidate passed the production build, TypeScript, targeted lint, Journal CMS tests, SEO foundation tests and the repository regression workflow. Browser review covered all 25 articles and the collection on desktop and emulated mobile, their three comparison states, editable consultation prefill, no-JavaScript article rendering and server-side category filtering. Responsive checks covered widths from 320px to 1920px. Full-document automated accessibility checks also covered the homepage, Journal collection, Curved article, Curved service, contact and architectural planner. Automated checks supplement visual review and do not constitute a physical-phone test.
+
+The 24 new Advice records are staged as unpublished drafts. The original apex record remains unchanged. Public API access to drafts is denied; the existing authorised CMS editor retains access. Content hashes match the reviewed source. The guarded publication transaction has been rehearsed with rollback, so no new article was made public by that rehearsal.
+
+## Publication and rollback procedure
+
+1. Retain production baseline deployment `dpl_H5aNdfUgQhaS16cMDuByUPRXNC3X`, commit `b37b28ef4b697f6baed9bcb8f8dc2000244443c5`.
+2. Require successful release checks or a recorded explicit performance exception. A prior programme's exception is not approval for this release.
+3. Merge the website-only PR through the normal GitHub workflow, then wait for its production Vercel deployment to become ready. Do not publish the encoded CMS presentation content before the compatible renderer is deployed.
+4. Execute `publish.sql` once. It atomically verifies the original apex snapshot, the 24 staged content hashes and editorial fields, then updates the existing apex record and publishes the 24 drafts. Stop if any guard detects a concurrent edit.
+5. Verify all 25 public URLs, published CMS hashes, navigation, images, comparison controls, consultation prefill, metadata, structured data and sitemap entries. Check desktop and emulated mobile and retain the production evidence.
+6. If recovery is needed, run `rollback-cms.sql` to restore the original apex snapshot and unpublish the 24 new editions, then restore the retained Vercel baseline. The rollback preserves drafts and guards against overwriting later content changes.
+
+Neither transaction activates Media Studio storage, accounts, schedules or external publishing.

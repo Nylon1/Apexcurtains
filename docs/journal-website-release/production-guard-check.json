@@ -1,0 +1,20 @@
+{
+  "fixtureFlagIgnoredInProduction": true,
+  "results": [
+    {
+      "path": "/advice/styling-curtains-for-curved-windows",
+      "status": 404,
+      "location": null
+    },
+    {
+      "path": "/api/journal",
+      "status": 404,
+      "location": null
+    },
+    {
+      "path": "/admin/journal/demo",
+      "status": 307,
+      "location": "/admin/login?next=%2Fadmin%2Fjournal%2Fdemo"
+    }
+  ]
+}
