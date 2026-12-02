@@ -57,12 +57,12 @@ export const next25Stories:JournalStory[]=next25Records.map((r,index)=>{
  return {id:r.id,windowId:r.windowId,slug:r.slug,title:r.title,headline:r.headline,dek:r.dek,
   layout:["triple-height","atrium","stairwell","georgian-sash"].includes(r.windowId)?"portrait":index%4===0?"wide":"landscape",
   hero,specialist:guide?.[0]||windowCatalogue.find(w=>w.id===r.windowId)!.href,guideLabel:guide?.[1],
-  editorialCategory:r.category,comparisonKind:r.comparison,releaseState:"draft",
+  editorialCategory:r.category,comparisonKind:r.comparison,
   visualiser:"/room-visualiser",palette,project:{slug:r.projectSlug,reason:r.projectReason},
   states:r.states.map((note,i)=>({id:["open","day","evening"][i],label:["Open arrangement","Daytime layer","Evening coverage"][i],title:["The view and resting cloth","The separate daytime layer","The intended evening coverage"][i],note})),
   sections:r.sections.map((s,i)=>({...s,id:`chapter-${i+1}`})),sourceIds:r.sources,relatedAdvice:[],
   relatedArticles:related[r.id],
   socialHook:r.question,posterTitle:r.headline,researchDate:"2 December 2026",
-  research:{readerTask:r.question,differentFrom:r.windowId?"Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.":"A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",limits:"Editorial recommendations and indicative diagrams. No project dimensions, universal fixings, motor capacities, colour matches or performance guarantees. New technical and publication approval pending."},
+  research:{readerTask:r.question,differentFrom:r.windowId?"Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.":"A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",limits:"Editorial recommendations and indicative diagrams. No project dimensions, universal fixings, motor capacities, colour matches or performance guarantees. Project-specific engineering and supplier confirmation remain required."},
  };
 });

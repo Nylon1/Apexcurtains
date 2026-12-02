@@ -1,0 +1,186 @@
+{
+  "revision": "NEXT25-PUBLIC-01",
+  "preparedAt": "2026-12-02T22:42:08.793Z",
+  "authorisation": "Proceed with live deployment",
+  "articles": [
+    {
+      "id": "AJ-0026",
+      "slug": "styling-curtains-at-a-glazed-corner",
+      "contentSha256": "6d0ac1da44f995eeb64d00eed740a845506114d615f0e521af9cc8d6c09ffe8d",
+      "bodySha256": "572c6d7cfa8400fef5a1da9d97c53d7912ef04f8a0fe401a8a8bfd6e97a2e6f9",
+      "contentMd5": "9c084c21a543fc00abcae9e2ef1adc9f"
+    },
+    {
+      "id": "AJ-0027",
+      "slug": "dressing-wraparound-glazing-as-a-sequence-of-views",
+      "contentSha256": "f4a0546fd956f9f01c8b99264de2e808bf13de803f8e6fab6d011656abebe5b6",
+      "bodySha256": "f951a0a2176a0248b15d71f7b0b1832c94e25c44d14f43e5826809ecad4906ec",
+      "contentMd5": "04d80858b32e413ad033b9fa5f6c5c4d"
+    },
+    {
+      "id": "AJ-0028",
+      "slug": "styling-curtains-behind-a-glass-facade",
+      "contentSha256": "08f723f5848585b6033e0e62624d05cd656599bcdc0588780d815f1ed49e1e26",
+      "bodySha256": "ab5d47904a07efb7569e0230fb9b7e0094138899f76fd49151e292dd37d21c5b",
+      "contentMd5": "46b46409fcd3f29537b0d8b1f149d809"
+    },
+    {
+      "id": "AJ-0029",
+      "slug": "giving-triple-height-curtains-a-human-scale",
+      "contentSha256": "f744d3edd93498f69b66d1dbba3ad52f9719ca9e1315473894bf255e165b6e25",
+      "bodySha256": "707e970a32026c87f8fd8a4319e63ce98146a812b287355ba18fe59bedd446da",
+      "contentMd5": "9fda3d5959068789b80d00c51bdd3edc"
+    },
+    {
+      "id": "AJ-0030",
+      "slug": "styling-curtains-around-an-atrium",
+      "contentSha256": "778358bee62765a502d7ca600b87f07f41be0901ee51270f23ee0c69c868d6e0",
+      "bodySha256": "16fe119149e8d1a25b0ae957aeecf5b344d1608bb009d0c6c6e88c9781bda411",
+      "contentMd5": "f13f12ffdc31a4e4b1aefaba51253c7f"
+    },
+    {
+      "id": "AJ-0031",
+      "slug": "dressing-stairwell-windows-without-losing-the-light",
+      "contentSha256": "f8084f72c1f5c383934ebfd8313923897403de6fea6d6ccd5ea2e7ab89223700",
+      "bodySha256": "08da22e890ad2948b44081a0ef224111545452027ca9593e2b0f91066b740457",
+      "contentMd5": "f8ff8f8ac7d00d082a0d2e0590d5e2f3"
+    },
+    {
+      "id": "AJ-0032",
+      "slug": "styling-curtains-around-gothic-windows-and-historic-detail",
+      "contentSha256": "7594ddcb8167f175de2a70fde396919db160b83a38ddb0a7d8342368897a9321",
+      "bodySha256": "3260bbbcb283ac584a4d221d5f2199d4fcddf35c2eaf436471aff1acc60dc548",
+      "contentMd5": "965459c746925a653880879d83921cef"
+    },
+    {
+      "id": "AJ-0033",
+      "slug": "styling-curtains-beside-barn-beams-and-glazed-gables",
+      "contentSha256": "63880c9df2985b65bdf2c4e21bf782518f4e7b5074c9e8015fa2d92298790391",
+      "bodySha256": "061e180c36c1c024da1fe370211ac526a6a4a47fbcd789e3df258bdbb6b51f83",
+      "contentMd5": "40ab75fc7075908aae7a1c068a7cf989"
+    },
+    {
+      "id": "AJ-0034",
+      "slug": "styling-an-oversized-curtain-as-an-interior-surface",
+      "contentSha256": "baae0cf9c76bbbe4333323f132911012e7b9107809308b900d829034e81bcd8b",
+      "bodySha256": "214b2f05a8bb231a35408aae5e2cc4caaef60049cce964230a49a807404e75c0",
+      "contentMd5": "aae0880d73325a9a848991a17699cd05"
+    },
+    {
+      "id": "AJ-0035",
+      "slug": "dressing-large-windows-in-an-everyday-living-room",
+      "contentSha256": "2835ab3d8618e5bf181bc7de512bf92886b355c5e73ba378abb1ed50b7518329",
+      "bodySha256": "b2a9ac053f26fcea2a50bd0e7563d0c69cf09c30b7a097103ca5e7c78997981b",
+      "contentMd5": "d6451c96ab891d08fcd91a6cea6584fd"
+    },
+    {
+      "id": "AJ-0036",
+      "slug": "dressing-a-palladian-window-without-losing-its-proportions",
+      "contentSha256": "ab95ce07d153f44ea78488f0c256ed2a4cf60fd636d38ee6086f8f3b1fc09fa9",
+      "bodySha256": "c11c46fb08dc65ccb27b20e19434b3ed20d5a045de0540cf610e6080061c87ef",
+      "contentMd5": "e3f04de97c7b648971ae5631acaee3de"
+    },
+    {
+      "id": "AJ-0037",
+      "slug": "styling-curtains-beside-tall-georgian-sash-windows",
+      "contentSha256": "b9c044cb446dc0d155bd019c114e2c1d6a5efc03749a38391e1702ee6ba3f1c6",
+      "bodySha256": "8d78b7f855305a3babc25703551d4d961f4925a2a623cb8958a6fbd32d1d8e2e",
+      "contentMd5": "c322dd1a42ae4343c52435351753c3da"
+    },
+    {
+      "id": "AJ-0038",
+      "slug": "dressing-a-dormer-window-with-curtains",
+      "contentSha256": "2c44b6dd9d6879d31f91785c659325a3081ddba2f015b8e2c6f22c5cdac2baf0",
+      "bodySha256": "3e97968a62f778c6560d9325ca0d0540bf4b7096e0449f0bfeb0d91f36f86caa",
+      "contentMd5": "65f7e60d5af59a087880b4c40e34cf84"
+    },
+    {
+      "id": "AJ-0039",
+      "slug": "choosing-curtain-colours-for-a-north-facing-room",
+      "contentSha256": "3f91c2f44d3b2627fefe54e18a8df0eb8d859e025224289f2ce283a5f1d88504",
+      "bodySha256": "7946f9930fb86109984d9b6c6cb7aca5ad43fe68b90f9d6ec77223fa13f8f7d7",
+      "contentMd5": "692352a510ba27244c4618a8f8da09e6"
+    },
+    {
+      "id": "AJ-0040",
+      "slug": "pairing-warm-white-curtains-with-white-walls",
+      "contentSha256": "2f9fc8ef343be8a407163cd15f2e901199e534bb2909c795fb51d62f030ee7db",
+      "bodySha256": "a01f854056e5b2f31280ee754733ec8eb3c2dc1e89387bdf3052e2e8a8a156c5",
+      "contentMd5": "aa709c9f68f2ab37f4058bbdff8f0b8f"
+    },
+    {
+      "id": "AJ-0041",
+      "slug": "pairing-olive-curtains-with-oak-and-natural-timber",
+      "contentSha256": "7dd2d6602f4fef85f42f2ae6bcbeb2b7537ed2f412c515b9699bee3050946439",
+      "bodySha256": "0d2fc6c9f1c7a21e300ad6d8819198d36d48b9c331d7c581e4bf14b52d51f62c",
+      "contentMd5": "bded2703e9f06aa0eddbaf45cb43bc6b"
+    },
+    {
+      "id": "AJ-0042",
+      "slug": "linen-and-linen-look-curtains-choosing-the-finished-effect",
+      "contentSha256": "d3c68a0673e7551ba3998770114bc23b1439f29d188195d24357e112c13f863d",
+      "bodySha256": "ff45451f29dc65865c69cb411edf541425d947fc7cd558ee914575db77f03d68",
+      "contentMd5": "124aced26bf3ccd413423d4726ddc9de"
+    },
+    {
+      "id": "AJ-0043",
+      "slug": "choosing-velvet-curtains-for-light-colour-and-folds",
+      "contentSha256": "04bf42f0addef5259924348184810bc2b1ee8670bbbecd5c5108ca0d2cc5a7d5",
+      "bodySha256": "68b39ee3bed88305c1c71ab29aadf3b48a7705d9c57e9b81db63680f8892eb9b",
+      "contentMd5": "56e007b7eca391d7299e6d6db38fcb89"
+    },
+    {
+      "id": "AJ-0044",
+      "slug": "planning-patterned-curtains-across-large-and-shaped-windows",
+      "contentSha256": "828a1a094cb7cb4616bfca4ef7ac86278f3ae3ffc19c4d5bff304ad1ad3145e5",
+      "bodySha256": "a7950dc7984728d89ecda16261231635c495143e326cd01ea74bbd583d713d53",
+      "contentMd5": "26e87b2cc9e7e9066fc30dfab1ab76a6"
+    },
+    {
+      "id": "AJ-0045",
+      "slug": "softening-concrete-and-stone-interiors-with-curtains",
+      "contentSha256": "fecfce14f085f4db737caf1f457c5f060500d9e12124ef146cc4a34027cdf812",
+      "bodySha256": "a91a71e1a47ecdeb65b3907dc38366cd378295b336c16fb055173d21c47705ef",
+      "contentMd5": "c292a8bf1c3b21618a33efd362b9a021"
+    },
+    {
+      "id": "AJ-0046",
+      "slug": "planning-curtain-privacy-from-daylight-to-evening",
+      "contentSha256": "dc6d1a2942291172deed1bbb67cf21c534d0b4c327d4b83969c45106a1a54b0a",
+      "bodySha256": "4ebf4df5fb7cbfea710a88e140cead30da003f618f24d5989d28c36a289fab53",
+      "contentMd5": "35e807cce40a0a9774ea98f069cca87f"
+    },
+    {
+      "id": "AJ-0047",
+      "slug": "styling-curtains-in-an-open-plan-kitchen-living-room",
+      "contentSha256": "3956874cb9b96591a262e913e6b5a5ad8ebd2eb6a555836844dde1d2a81e7b66",
+      "bodySha256": "baa1d6a4e9da2565ec2bec5096803b7353a03faf3ba0dfdf9ff94ddc4e770ed2",
+      "contentMd5": "77817ece0726e686b5a5504e457c7e31"
+    },
+    {
+      "id": "AJ-0048",
+      "slug": "reviewing-curtain-samples-in-daylight-and-lamplight",
+      "contentSha256": "26081ab5dbd4dc67553f8545280361fbd2922b1e850693790bbd0ed24cee9d6a",
+      "bodySha256": "bd562aa33ad333cfe5ecd428301afed4cc1b86301092c54a55fe61145da49ca7",
+      "contentMd5": "fb08927087b23d30b6b912e83121efd8"
+    },
+    {
+      "id": "AJ-0049",
+      "slug": "choosing-a-curtain-heading-to-relate-to-joinery-and-glazing",
+      "contentSha256": "fa6368f30c36c97422e5a74cf9d75e3985893b9b6935295070cd3cdae9c0d50e",
+      "bodySha256": "6103e9cdbe01fc4f11cbf1351c08abcad0428a234af3841d977e93e2352bed00",
+      "contentMd5": "d183124f9a93c0508d70220704495267"
+    },
+    {
+      "id": "AJ-0050",
+      "slug": "planning-curtains-around-radiators-vents-and-opening-windows",
+      "contentSha256": "d27b7c68e32d8c47fbb9898577f3018b3af49a94fc2fb91834f20e3cfaf1ea40",
+      "bodySha256": "c2e4527c47ed740d3a5ce80097193f10e0f079a8c37a6a1c1fabe3dfdc9ddb94",
+      "contentMd5": "335de446e0d0d4782857791f8b3c30af"
+    }
+  ],
+  "oldEditionsUnchanged": 25,
+  "baselineDeployment": "dpl_8g4SJgj6MQ5bDxNSRXEu8331q9gP",
+  "baselineCommit": "582da2c718b62689f3ca48733e100c0fa3f09e63",
+  "scope": "New Advice rows only. No schema, policy, storage, social or Studio changes."
+}

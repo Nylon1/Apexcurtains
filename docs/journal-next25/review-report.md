@@ -2,6 +2,8 @@
 
 Prepared 2 December 2026. [Draft PR #64](https://github.com/Nylon1/Apexcurtains/pull/64).
 
+Subsequent release instruction: the user has authorised live deployment after receiving this report. See [publication authorisation](publication-approval.json). The original hold and failed measurements below remain unchanged as review evidence. The release does not claim a passing performance gate or project-specific supplier/engineering certification.
+
 ## Outcome
 
 AJ-0026 to AJ-0050 are complete review editions in the existing Advice/Journal infrastructure. Thirteen complete the styling relationships for all 38 window types. Twelve cover colour, fabrics, patterns, headings, privacy, samples and practical room coordination. No new public CMS records have been created. Production retains its existing 25 Journal articles.

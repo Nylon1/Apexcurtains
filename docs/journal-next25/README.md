@@ -1,5 +1,7 @@
 # Apex Journal: next 25 review editions
 
+Release update: following this review, the user instructed "Proceed with live deployment". The [release authorisation](publication-approval.json) records acceptance of this batch and the disclosed performance exception. The original review evidence and failed gate below remain historical records. Release files and guarded recovery transactions are in [release](release/manifest.json).
+
 This isolated batch adds AJ-0026 to AJ-0050 to the existing Advice infrastructure. It completes a styling article relationship for each of the 38 architectural window categories and adds 12 focused material and room decisions. The existing 25 public editions retain their exact approved CMS payloads.
 
 The new editions are review drafts. No CMS records have been inserted, no publication flags changed and no production deployment made. Existing website image reuse permission is retained, with provenance captions. Technical and publication approval of this new batch are pending. The earlier performance exception applies to the previous release only.
