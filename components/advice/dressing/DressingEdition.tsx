@@ -225,7 +225,7 @@ export default function DressingEdition({
           </h2>
           <div className="ed-link-grid">
             <Link href={story.specialist}>
-              Technical and installation guidance for this window
+              {story.guideLabel||"Technical and installation guidance for this window"}
             </Link>
             {dressingLinks.map((l) => (
               <Link key={l.href} href={l.href}>
@@ -239,7 +239,7 @@ export default function DressingEdition({
           {story.windowId !== "apex" && (
             <p className="ed-caption">
               The existing visualiser uses illustrative shaped-room scenes. Use
-              it for colour inspiration; it does not model this window geometry
+              it for colour inspiration; it does not model {story.windowId ? "this window geometry" : "your actual room"}
               or approve a track arrangement.
             </p>
           )}

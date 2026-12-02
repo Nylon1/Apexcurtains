@@ -8,7 +8,8 @@ import {
 import "./connections.css";
 
 export function DressingReadLink({ windowId }: { windowId: string }) {
-  const story = journalStories.find((s) => s.windowId === windowId);
+  const review=process.env.VERCEL_ENV==="preview"||(process.env.JOURNAL_WEBSITE_PREVIEW==="1"&&process.env.VERCEL_ENV!=="production");
+  const story = journalStories.find((s) => s.windowId === windowId && (!s.releaseState||review));
   if (!story) return null;
   return (
     <aside
@@ -48,7 +49,7 @@ export function DressingCollectionPromo() {
       <p>Apex Journal / A collection</p>
       <h2>{COLLECTION_TITLE}</h2>
       <p>
-        Shape, scale, cloth and the way a room is lived in. Explore twenty-five visual
+        Shape, scale, cloth and the way a room is lived in. Explore visual
         stories for architectural glazing.
       </p>
       <Link href={COLLECTION_URL}>Discover the collection</Link>

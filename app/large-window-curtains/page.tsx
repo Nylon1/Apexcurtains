@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import RelatedWindowTypes from "@/components/seo/RelatedWindowTypes";
+import {DressingReadLink} from "@/components/advice/dressing/DressingConnections";
 import { SERVICE_AREAS } from "@/lib/service-area";
 import { studioPhotos } from "@/lib/studio-photography";
 
@@ -398,6 +399,7 @@ export default function LargeWindowCurtainsPage() {
           <Link className="underline underline-offset-4" href="/motorised-curtain-systems">Motorised curtain systems</Link>
         </div>
       </section>
+      <DressingReadLink windowId="large"/>
       <RelatedWindowTypes currentHref="/large-window-curtains" />
     </main>
   );

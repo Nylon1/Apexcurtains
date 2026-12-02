@@ -1,0 +1,160 @@
+[
+  {
+    "name": "guided-plain-opening",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "guided-opening",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "guided-contact",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "guided-review",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "guided-error",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "guided-success",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "planner-project",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "planner-fitting",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "planner-contact",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "planner-error",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "planner-success",
+    "mode": "desktop",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "mode": "desktop",
+    "guidedRequests": 4,
+    "plannerRequests": 3,
+    "counts": [
+      "guided-start",
+      "guided-complete",
+      "planner-start",
+      "planner-complete"
+    ],
+    "pageErrors": [],
+    "allWritesMocked": true
+  },
+  {
+    "name": "guided-plain-opening",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "guided-opening",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "guided-contact",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "guided-review",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "guided-error",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "guided-success",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "planner-project",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "planner-fitting",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "planner-contact",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "planner-error",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "planner-success",
+    "mode": "mobile",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "mode": "mobile",
+    "guidedRequests": 4,
+    "plannerRequests": 3,
+    "counts": [
+      "guided-start",
+      "guided-complete",
+      "planner-start",
+      "planner-complete"
+    ],
+    "pageErrors": [],
+    "allWritesMocked": true
+  }
+]

@@ -1,0 +1,1990 @@
+{
+  "revision": "NEXT25-R01",
+  "preparedAt": "2026-12-02T22:07:14.039Z",
+  "articles": [
+    {
+      "id": "AJ-0026",
+      "title": "Styling curtains at a glazed corner",
+      "slug": "styling-curtains-at-a-glazed-corner",
+      "path": "/advice/styling-curtains-at-a-glazed-corner",
+      "category": "Architecture & interiors",
+      "window": "corner",
+      "registerRelationship": "Window department: corner; room-side styling commission",
+      "readerTask": "Does the corner need to disappear behind cloth?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/corner-window-curtains",
+      "relatedArticles": [
+        "AJ-0002",
+        "AJ-0027",
+        "AJ-0046",
+        "AJ-0049"
+      ],
+      "bodyWords": 678,
+      "bodySha256": "572c6d7cfa8400fef5a1da9d97c53d7912ef04f8a0fe401a8a8bfd6e97a2e6f9",
+      "contentSha256": "b8565e7d870112fc641f81d4a3aca651429959a03d5e2de16787111d3b1ffe49",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "fes",
+          "title": "Forest Wave System",
+          "url": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+          "basis": "Compatible wave hardware and horizontally curved tracks. Not an approval for operation on a slope or vertical arch."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "Two independently assessed level tracks leave the glazed junction visible. The stacks sit at the outer ends in this illustrative arrangement.",
+        "Separate voiles filter each elevation. The junction may retain a visible gap; a sheer layer does not guarantee privacy after dark.",
+        "The lined panels cover both elevations with an assessed meeting detail. The illustration does not approve a corner bend, overlap or fixing."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/corner-concept.webp",
+          "sha256": "ca988e2193b3d0f85798b2b2076fe747f74b8886f295a2973076e9d5d8883fc8",
+          "bytes": 223302
+        },
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/projects/two-storey-motorised-voiles.webp",
+          "sha256": "0e31b7213d9a74aac0b9967bfa726d891b3be9157bd49b0bf9aa60723b8b9ceb",
+          "bytes": 43576
+        },
+        {
+          "src": "/fabrics/oslo/hemp.jpg",
+          "sha256": "af7cd543ce6d2336e5db0c7a074ba9d8f561429e07e1c5c4689f2e9fcc99d947",
+          "bytes": 24869
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0027",
+      "title": "Dressing wraparound glazing as a sequence of views",
+      "slug": "dressing-wraparound-glazing-as-a-sequence-of-views",
+      "path": "/advice/dressing-wraparound-glazing-as-a-sequence-of-views",
+      "category": "Everyday living",
+      "window": "wraparound",
+      "registerRelationship": "Window department: wraparound; room-side styling commission",
+      "readerTask": "Which part of the room should close first?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/wraparound-window-curtains",
+      "relatedArticles": [
+        "AJ-0026",
+        "AJ-0028",
+        "AJ-0047",
+        "AJ-0046"
+      ],
+      "bodyWords": 677,
+      "bodySha256": "f951a0a2176a0248b15d71f7b0b1832c94e25c44d14f43e5826809ecad4906ec",
+      "contentSha256": "8e6c933e36116490676b8e74326f762871a1bb0260cf163a97cae050fc031200",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "fes",
+          "title": "Forest Wave System",
+          "url": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+          "basis": "Compatible wave hardware and horizontally curved tracks. Not an approval for operation on a slope or vertical arch."
+        },
+        {
+          "id": "shuttle",
+          "title": "Forest Shuttle Series / FMS - November 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "Three room-side elevations are open, with separate resting areas for their panels. Door and walking zones remain part of the brief.",
+        "Independent sheer layers are shown across selected elevations. The drawing does not imply that every pane needs the same treatment.",
+        "The selected vertical elevations are covered by separate lined curtains. Roof glass and any omitted elevation remain outside this study."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/wraparound-concept.webp",
+          "sha256": "08e294415d479a8f87f6dad6ec998d0c8b328ce5b07ac5fab5bd5034f8dd50f0",
+          "bytes": 268080
+        },
+        {
+          "src": "/projects/portfolio/norwich-1.webp",
+          "sha256": "af80b092c9631bbce9c92bbd36b827eaa1f280144241aaa0b3728ce77d509521",
+          "bytes": 334318
+        },
+        {
+          "src": "/projects/portfolio/airport-lounge-curtains.webp",
+          "sha256": "8b3a16c682e083030179081c65da27bef1f4092c9a475db97343e1767398da4a",
+          "bytes": 249274
+        },
+        {
+          "src": "/fabrics/oslo/sandstone.jpg",
+          "sha256": "821c27ea462cc4d13b9c9725a1799a4e686bb6ecb00e36373f644cb2255339e7",
+          "bytes": 19675
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0028",
+      "title": "Styling curtains behind a glass façade",
+      "slug": "styling-curtains-behind-a-glass-facade",
+      "path": "/advice/styling-curtains-behind-a-glass-facade",
+      "category": "Light & privacy",
+      "window": "glass-facade",
+      "registerRelationship": "Window department: glass-facade; room-side styling commission",
+      "readerTask": "What will the curtain wall look like after dark?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/glass-facade-curtains",
+      "relatedArticles": [
+        "AJ-0004",
+        "AJ-0029",
+        "AJ-0045",
+        "AJ-0046"
+      ],
+      "bodyWords": 691,
+      "bodySha256": "ab5d47904a07efb7569e0230fb9b7e0094138899f76fd49151e292dd37d21c5b",
+      "contentSha256": "53274874dda2000d553fa37130c552e3aa0bf1dd2e05510cc255fd17c763bc08",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "fes",
+          "title": "Forest Wave System",
+          "url": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+          "basis": "Compatible wave hardware and horizontally curved tracks. Not an approval for operation on a slope or vertical arch."
+        },
+        {
+          "id": "shuttle",
+          "title": "Forest Shuttle Series / FMS - November 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "The principal vertical glazed elevation remains visible, with outer panels parked in assessed room-side areas.",
+        "A separate voile spans the illustrated vertical glazing. Its translucency is schematic and does not establish glare or privacy performance.",
+        "A lined room-side layer forms the evening backdrop. Edge light, structural interfaces and the treatment of other elevations require a separate brief."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/glass-facade-concept.webp",
+          "sha256": "efa488d490bb766d41a99172906a7f82d04fe02c0f72eeba89b3034568410838",
+          "bytes": 265128
+        },
+        {
+          "src": "/projects/portfolio/jesmond-2.webp",
+          "sha256": "da3fd125959945663dabbfb1ea3e1047ea4c177f19878f7df8e58f9b817d570f",
+          "bytes": 103476
+        },
+        {
+          "src": "/projects/two-storey-motorised-voiles.webp",
+          "sha256": "0e31b7213d9a74aac0b9967bfa726d891b3be9157bd49b0bf9aa60723b8b9ceb",
+          "bytes": 43576
+        },
+        {
+          "src": "/fabrics/oslo/ivory.jpg",
+          "sha256": "e91d0ef0830d821e654ffa4b57740ee02d300c84d250b3ea62b5e7d881fe107f",
+          "bytes": 5241
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0029",
+      "title": "Giving triple-height curtains a human scale",
+      "slug": "giving-triple-height-curtains-a-human-scale",
+      "path": "/advice/giving-triple-height-curtains-a-human-scale",
+      "category": "Architecture & interiors",
+      "window": "triple-height",
+      "registerRelationship": "Window department: triple-height; room-side styling commission",
+      "readerTask": "Where does a very tall curtain meet everyday life?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/triple-height-window-curtains",
+      "relatedArticles": [
+        "AJ-0003",
+        "AJ-0030",
+        "AJ-0034",
+        "AJ-0049"
+      ],
+      "bodyWords": 692,
+      "bodySha256": "707e970a32026c87f8fd8a4319e63ce98146a812b287355ba18fe59bedd446da",
+      "contentSha256": "4062679838b89606f143e37387c2beedb77a5ae057b1da28d108d706c4775f77",
+      "sources": [
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "shuttle",
+          "title": "Forest Shuttle Series / FMS - November 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "fes",
+          "title": "Forest Wave System",
+          "url": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+          "basis": "Compatible wave hardware and horizontally curved tracks. Not an approval for operation on a slope or vertical arch."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "The full-height glazing remains open, with large panel stacks kept within their assessed resting areas.",
+        "A separate light-filtering layer is shown across the vertical opening. No light, heat or privacy rating is implied.",
+        "The illustrated lined panels cover the vertical opening from one level upper route. Actual panel weight, support and high-level access require assessment."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/triple-height-concept.webp",
+          "sha256": "ddb10df6a14169d1a25aa19bf340957fadf2d232a6497b8dbd389052d92cc1fb",
+          "bytes": 225480
+        },
+        {
+          "src": "/projects/portfolio/norwich-1.webp",
+          "sha256": "af80b092c9631bbce9c92bbd36b827eaa1f280144241aaa0b3728ce77d509521",
+          "bytes": 334318
+        },
+        {
+          "src": "/projects/motorised-high-window-poster.webp",
+          "sha256": "793f7f68140ad5980e74316c3220eb0c43061a7f2e7904a7777fc0ccbd710d49",
+          "bytes": 33768
+        },
+        {
+          "src": "/fabrics/oslo/parchment.jpg",
+          "sha256": "d78855a9927ed3ec6f181d8cd7ec5c49f9f085f41a09ca8794626c48cc01575b",
+          "bytes": 28361
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0030",
+      "title": "Styling curtains around an atrium",
+      "slug": "styling-curtains-around-an-atrium",
+      "path": "/advice/styling-curtains-around-an-atrium",
+      "category": "Everyday living",
+      "window": "atrium",
+      "registerRelationship": "Window department: atrium; room-side styling commission",
+      "readerTask": "Who needs privacy around the shared volume?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/atrium-window-curtains",
+      "relatedArticles": [
+        "AJ-0003",
+        "AJ-0029",
+        "AJ-0031",
+        "AJ-0045"
+      ],
+      "bodyWords": 693,
+      "bodySha256": "16fe119149e8d1a25b0ae957aeecf5b344d1608bb009d0c6c6e88c9781bda411",
+      "contentSha256": "03230ec77e5def190b2b01ac3efd02e65f3daceb392951a126b6a2c7d6527e88",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "shuttle",
+          "title": "Forest Shuttle Series / FMS - November 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "The principal vertical elevation is open. Adjacent gallery rails and roof glazing remain visible and are not dressed by this illustrated route.",
+        "A room-side sheer filters the chosen vertical elevation. Other rooms around the atrium may still see into the occupied space.",
+        "A lined curtain covers the selected vertical elevation only. Shared circulation, other elevations and roof light remain separate coordination questions."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/atrium-concept.webp",
+          "sha256": "d4995422289923f379bf8a757e8c515afd52e0728399f4ed5c987697d9d2202d",
+          "bytes": 248528
+        },
+        {
+          "src": "/projects/portfolio/cambridge-apex-curtains-cambridge.webp",
+          "sha256": "d78104d64af9e57ac7c4e4368d19df4674b136b29a4b162b28ee38d3ed987309",
+          "bytes": 207904
+        },
+        {
+          "src": "/projects/tall-dining-room-curtains.jpg",
+          "sha256": "a6d0079171994e614865d47e5a863bc0547ab91f1a4eef42a2519f67e9d08411",
+          "bytes": 188548
+        },
+        {
+          "src": "/fabrics/oslo/rice.jpg",
+          "sha256": "880b7b04ef49ed5bb7aa11946c0040a5d3a53a76863fb801626d6221aa150354",
+          "bytes": 13430
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0031",
+      "title": "Dressing stairwell windows without losing the light",
+      "slug": "dressing-stairwell-windows-without-losing-the-light",
+      "path": "/advice/dressing-stairwell-windows-without-losing-the-light",
+      "category": "Everyday living",
+      "window": "stairwell",
+      "registerRelationship": "Window department: stairwell; room-side styling commission",
+      "readerTask": "Where can the curtain rest beside the stair?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/stairwell-window-curtains",
+      "relatedArticles": [
+        "AJ-0030",
+        "AJ-0029",
+        "AJ-0035",
+        "AJ-0050"
+      ],
+      "bodyWords": 691,
+      "bodySha256": "08da22e890ad2948b44081a0ef224111545452027ca9593e2b0f91066b740457",
+      "contentSha256": "53c430958830b5c68c0b0c00414531a91191bd83bbf36947f341ca2b26491c5e",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "shuttle",
+          "title": "Forest Shuttle Series / FMS - November 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "The window remains open to light, with both stacks on the window's own continuous lower floor zone. They do not cross the staircase.",
+        "A separate sheer filters the vertical opening while leaving the stair and balustrade clear in this schematic study.",
+        "The lined layer covers the illustrated vertical opening. The hem ends over its own floor zone, not at a series of stair treads."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/stairwell-concept.webp",
+          "sha256": "074fa50d950cb526f3217349531a74ff0a3278bf6858e52715a3de26b25d50df",
+          "bytes": 132984
+        },
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/projects/two-storey-curtains-fitting-and-finish-thumb.webp",
+          "sha256": "9f47146e5d4eb4099948ff003b37c27f21dbd98996e0b19de2ae5c7df663eb89",
+          "bytes": 10228
+        },
+        {
+          "src": "/fabrics/oslo/pearl.jpg",
+          "sha256": "f27b6a9102fb51af2fff16835b5c37a53abc73519e35d0b492abaa67dd2486d9",
+          "bytes": 7860
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0032",
+      "title": "Styling curtains around Gothic windows and historic detail",
+      "slug": "styling-curtains-around-gothic-windows-and-historic-detail",
+      "path": "/advice/styling-curtains-around-gothic-windows-and-historic-detail",
+      "category": "Architecture & interiors",
+      "window": "heritage-gothic",
+      "registerRelationship": "Window department: heritage-gothic; room-side styling commission",
+      "readerTask": "Which historic details should the curtain reveal?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/heritage-gothic-window-curtains",
+      "relatedArticles": [
+        "AJ-0005",
+        "AJ-0036",
+        "AJ-0037",
+        "AJ-0040"
+      ],
+      "bodyWords": 689,
+      "bodySha256": "3260bbbcb283ac584a4d221d5f2199d4fcddf35c2eaf436471aff1acc60dc548",
+      "contentSha256": "f1a45a0c29bbafaf261184bba1b14c9af64f120bfaf8b2d0ad71d9f38ad271bc",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "historic",
+          "title": "Historic England: living in a listed building",
+          "url": "https://historicengland.org.uk/advice/your-home/owning-historic-property/listed-building/",
+          "basis": "Identify significant fabric and seek appropriate conservation advice. This editorial does not determine consent requirements for an individual project or jurisdiction."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "A level route above the pointed crown leaves the arch visible between the open panels. No travelling route follows the vertical arch.",
+        "A separate sheer covers the opening from the assessed level line. The glass and tracery remain visible to a schematic degree only.",
+        "The lined panels close from the same level line and cover the pointed opening. Fixing permissions and historic fabric protection remain project-specific."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/heritage-gothic-concept.webp",
+          "sha256": "72373aae6ba64400ce2d58329e680446c752ff7b3e634e87747742b397d6f7c2",
+          "bytes": 236724
+        },
+        {
+          "src": "/projects/portfolio/cambridge-apex-curtains-cambridge.webp",
+          "sha256": "d78104d64af9e57ac7c4e4368d19df4674b136b29a4b162b28ee38d3ed987309",
+          "bytes": 207904
+        },
+        {
+          "src": "/projects/london-apartment-curtain-fitting.jpg",
+          "sha256": "0b4b39b34e936a18e2200b928406cd977b387416b7a19411a3b66b5947bf9e4a",
+          "bytes": 202910
+        },
+        {
+          "src": "/fabrics/oslo/parchment.jpg",
+          "sha256": "d78855a9927ed3ec6f181d8cd7ec5c49f9f085f41a09ca8794626c48cc01575b",
+          "bytes": 28361
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0033",
+      "title": "Styling curtains beside barn beams and glazed gables",
+      "slug": "styling-curtains-beside-barn-beams-and-glazed-gables",
+      "path": "/advice/styling-curtains-beside-barn-beams-and-glazed-gables",
+      "category": "Architecture & interiors",
+      "window": "barn",
+      "registerRelationship": "Window department: barn; room-side styling commission",
+      "readerTask": "Should the curtains follow the roof or sit beneath it?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/barn-conversion-curtains",
+      "relatedArticles": [
+        "AJ-0001",
+        "AJ-0041",
+        "AJ-0042",
+        "AJ-0044"
+      ],
+      "bodyWords": 715,
+      "bodySha256": "061e180c36c1c024da1fe370211ac526a6a4a47fbcd789e3df258bdbb6b51f83",
+      "contentSha256": "a399ece3c397d104864a5fbd4ad70926f1db942d689485e6fda329af2b67b294",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "historic",
+          "title": "Historic England: living in a listed building",
+          "url": "https://historicengland.org.uk/advice/your-home/owning-historic-property/listed-building/",
+          "basis": "Identify significant fabric and seek appropriate conservation advice. This editorial does not determine consent requirements for an individual project or jurisdiction."
+        }
+      ],
+      "heroDisclosure": "Windermere. Genuine Apex installation beside timber beams. The portfolio does not identify this property as a barn conversion; it is a material and roofline reference.",
+      "comparisonNotes": [
+        "A level lower route leaves the glazed gable above it exposed. The shaped roof and beams remain visible; this is not the photographed Windermere arrangement.",
+        "A separate lower voile filters the rectangular glazing while the upper triangle stays uncovered.",
+        "The lined lower panels close beneath the gable. They do not provide full-height privacy or blackout because the upper glazing remains exposed."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/windermere-2.webp",
+          "sha256": "9797aa3d083e984687cb85e602cc74e12a67084a609eb1c2be45b8655b6286fc",
+          "bytes": 90304
+        },
+        {
+          "src": "/projects/portfolio/norwich-1.webp",
+          "sha256": "af80b092c9631bbce9c92bbd36b827eaa1f280144241aaa0b3728ce77d509521",
+          "bytes": 334318
+        },
+        {
+          "src": "/fabrics/oslo/straw.jpg",
+          "sha256": "4040f919a814ca627798a1d2f8a1451e4ed2ca80417361a391e6d2779b070cd3",
+          "bytes": 20526
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0034",
+      "title": "Styling an oversized curtain as an interior surface",
+      "slug": "styling-an-oversized-curtain-as-an-interior-surface",
+      "path": "/advice/styling-an-oversized-curtain-as-an-interior-surface",
+      "category": "Materials & colour",
+      "window": "oversized",
+      "registerRelationship": "Window department: oversized; room-side styling commission",
+      "readerTask": "Would you choose the same cloth if it were a whole wall?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/oversized-architectural-curtains",
+      "relatedArticles": [
+        "AJ-0004",
+        "AJ-0028",
+        "AJ-0044",
+        "AJ-0049"
+      ],
+      "bodyWords": 711,
+      "bodySha256": "214b2f05a8bb231a35408aae5e2cc4caaef60049cce964230a49a807404e75c0",
+      "contentSha256": "05769c8df29070744b36e7a604349717b4c6643ab1003db56e249ee472779263",
+      "sources": [
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "fes",
+          "title": "Forest Wave System",
+          "url": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+          "basis": "Compatible wave hardware and horizontally curved tracks. Not an approval for operation on a slope or vertical arch."
+        },
+        {
+          "id": "shuttle",
+          "title": "Forest Shuttle Series / FMS - November 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "The broad opening is exposed between substantial stacks. Their size is illustrative, not a calculated stack-back allowance.",
+        "A separate translucent layer becomes the room's larger light-filtering surface. No measured material performance is represented.",
+        "The lined curtain forms a broad continuous backdrop. Panel divisions, joins, total weight and the system arrangement require individual review."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/oversized-concept.webp",
+          "sha256": "520dfbcc313270651cfd47ee6c23f3194b734c2ad0c18f506723bc623b8e9473",
+          "bytes": 434500
+        },
+        {
+          "src": "/projects/portfolio/norwich-1.webp",
+          "sha256": "af80b092c9631bbce9c92bbd36b827eaa1f280144241aaa0b3728ce77d509521",
+          "bytes": 334318
+        },
+        {
+          "src": "/projects/tall-window-finished-room.webp",
+          "sha256": "35818ec9e9727f9c7299aaca81a1db82243010c8da3186354029184a2dfb6678",
+          "bytes": 45138
+        },
+        {
+          "src": "/fabrics/oslo/pumice.jpg",
+          "sha256": "9cb359f714b1de7fcc17d2aebbaf87fc61a41cb48e7341c531f3f2e95a57258d",
+          "bytes": 16783
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0035",
+      "title": "Dressing large windows in an everyday living room",
+      "slug": "dressing-large-windows-in-an-everyday-living-room",
+      "path": "/advice/dressing-large-windows-in-an-everyday-living-room",
+      "category": "Everyday living",
+      "window": "large",
+      "registerRelationship": "Window department: large; room-side styling commission",
+      "readerTask": "Where will the curtains be on a normal afternoon?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/large-window-curtains",
+      "relatedArticles": [
+        "AJ-0004",
+        "AJ-0040",
+        "AJ-0046",
+        "AJ-0050"
+      ],
+      "bodyWords": 703,
+      "bodySha256": "b2a9ac053f26fcea2a50bd0e7563d0c69cf09c30b7a097103ca5e7c78997981b",
+      "contentSha256": "37b8495e367a2d6d7d721477b21c64c8cf4d23239fe4241f6f9f8875c80b026e",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "fes",
+          "title": "Forest Wave System",
+          "url": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+          "basis": "Compatible wave hardware and horizontally curved tracks. Not an approval for operation on a slope or vertical arch."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "The main view remains open and the paired stacks have their own resting space outside the normal door route.",
+        "A separately assessed voile filters daylight across the vertical glazing. Its privacy depends on the real fabric and lighting conditions.",
+        "The lined pair closes from a level route. The illustration shows the intended coverage, not certified blackout or a measured fit around the opening."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/large-concept.webp",
+          "sha256": "9fdd28a4097751f8a487aacd69bb6bc73a81947028588f8775b99a96156236e3",
+          "bytes": 441182
+        },
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/projects/portfolio/cotswold-1.webp",
+          "sha256": "c158eee9f48069d620007f50ae4b922bf29ca41f1ae0830e680b2d783aa4bfde",
+          "bytes": 205770
+        },
+        {
+          "src": "/fabrics/oslo/linen.jpg",
+          "sha256": "a8f33d4d9595b7429c910c7782f7d3ba37119c55314fc90bf411a027a9b2b866",
+          "bytes": 17128
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0036",
+      "title": "Dressing a Palladian window without losing its proportions",
+      "slug": "dressing-a-palladian-window-without-losing-its-proportions",
+      "path": "/advice/dressing-a-palladian-window-without-losing-its-proportions",
+      "category": "Architecture & interiors",
+      "window": "palladian",
+      "registerRelationship": "Window department: palladian; room-side styling commission",
+      "readerTask": "Are you framing one composition or three openings?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/palladian-window-curtains",
+      "relatedArticles": [
+        "AJ-0005",
+        "AJ-0032",
+        "AJ-0037",
+        "AJ-0049"
+      ],
+      "bodyWords": 686,
+      "bodySha256": "c11c46fb08dc65ccb27b20e19434b3ed20d5a045de0540cf610e6080061c87ef",
+      "contentSha256": "4a0a4f904eddc5d8f7655349229197c3a03d17a3745806743404c9eb90b40a90",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "historic",
+          "title": "Historic England: living in a listed building",
+          "url": "https://historicengland.org.uk/advice/your-home/owning-historic-property/listed-building/",
+          "basis": "Identify significant fabric and seek appropriate conservation advice. This editorial does not determine consent requirements for an individual project or jurisdiction."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "One level room-side route above the central crown frames the entire three-part composition with paired outer stacks.",
+        "A separate translucent layer spans the group from the same assessed level. The fabric does not travel around the arch.",
+        "The lined pair covers the central arch and both side lights. Side returns, support and any historic detail require individual coordination."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/palladian-concept.webp",
+          "sha256": "e3c9cc56a42386e953813a4099687bce88bba14322f97a97d91d0ec54c0e11f2",
+          "bytes": 319262
+        },
+        {
+          "src": "/projects/portfolio/cambridge-apex-curtains-cambridge.webp",
+          "sha256": "d78104d64af9e57ac7c4e4368d19df4674b136b29a4b162b28ee38d3ed987309",
+          "bytes": 207904
+        },
+        {
+          "src": "/projects/portfolio/apex-window-curtains-elegant-pinch-pleat-nottingham.webp",
+          "sha256": "d527f3d705c66f54167f8b257420b914f61c45f08b7c2db2303d0686fb766a69",
+          "bytes": 78878
+        },
+        {
+          "src": "/fabrics/oslo/parchment.jpg",
+          "sha256": "d78855a9927ed3ec6f181d8cd7ec5c49f9f085f41a09ca8794626c48cc01575b",
+          "bytes": 28361
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0037",
+      "title": "Styling curtains beside tall Georgian sash windows",
+      "slug": "styling-curtains-beside-tall-georgian-sash-windows",
+      "path": "/advice/styling-curtains-beside-tall-georgian-sash-windows",
+      "category": "Architecture & interiors",
+      "window": "georgian-sash",
+      "registerRelationship": "Window department: georgian-sash; room-side styling commission",
+      "readerTask": "Can the sash still be reached and used?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/oversized-georgian-sash-window-curtains",
+      "relatedArticles": [
+        "AJ-0032",
+        "AJ-0036",
+        "AJ-0040",
+        "AJ-0050"
+      ],
+      "bodyWords": 683,
+      "bodySha256": "8d78b7f855305a3babc25703551d4d961f4925a2a623cb8958a6fbd32d1d8e2e",
+      "contentSha256": "6162cbfb475d91649fcfb94bba3cffc9ac8503d34a573c88fe0cd50272103163",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "historic",
+          "title": "Historic England: living in a listed building",
+          "url": "https://historicengland.org.uk/advice/your-home/owning-historic-property/listed-building/",
+          "basis": "Identify significant fabric and seek appropriate conservation advice. This editorial does not determine consent requirements for an individual project or jurisdiction."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "Paired curtains rest beyond the sash opening where assessed wall space permits. The glazing bars and reveal remain visible.",
+        "A separate sheer filters the window. Access to catches, handles and ventilation still needs checking with the actual arrangement.",
+        "The lined pair forms the evening layer from a level route. The schematic does not set dimensions or approve fixing into historic joinery."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/georgian-sash-concept.webp",
+          "sha256": "e6563ad966033e1309e7cd9289051b44aad092427fcc64f070817f44a29f6239",
+          "bytes": 300098
+        },
+        {
+          "src": "/projects/portfolio/cambridge-apex-curtains-cambridge.webp",
+          "sha256": "d78104d64af9e57ac7c4e4368d19df4674b136b29a4b162b28ee38d3ed987309",
+          "bytes": 207904
+        },
+        {
+          "src": "/projects/london-apartment-curtain-fitting.jpg",
+          "sha256": "0b4b39b34e936a18e2200b928406cd977b387416b7a19411a3b66b5947bf9e4a",
+          "bytes": 202910
+        },
+        {
+          "src": "/fabrics/oslo/rice.jpg",
+          "sha256": "880b7b04ef49ed5bb7aa11946c0040a5d3a53a76863fb801626d6221aa150354",
+          "bytes": 13430
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0038",
+      "title": "Dressing a dormer window with curtains",
+      "slug": "dressing-a-dormer-window-with-curtains",
+      "path": "/advice/dressing-a-dormer-window-with-curtains",
+      "category": "Styling & dressing",
+      "window": "dormer",
+      "registerRelationship": "Window department: dormer; room-side styling commission",
+      "readerTask": "Inside the recess, or across its mouth?",
+      "difference": "Room-side styling and everyday coverage, distinct from the corresponding commercial and technical window guide.",
+      "specialistAuthority": "/dormer-window-curtains",
+      "relatedArticles": [
+        "AJ-0001",
+        "AJ-0040",
+        "AJ-0046",
+        "AJ-0050"
+      ],
+      "bodyWords": 690,
+      "bodySha256": "3e97968a62f778c6560d9325ca0d0540bf4b7096e0449f0bfeb0d91f36f86caa",
+      "contentSha256": "5ec6614c12bbd83751ed4658f60ecf53c01f8fd788221272ab88890c2692ca67",
+      "sources": [
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "cs",
+          "title": "Forest CS brochure - July 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "AI-generated architectural concept. Not an Apex installation or approved installation specification.",
+      "comparisonNotes": [
+        "A level route spans the room-side mouth of the dormer recess. The open panels rest outside it where assessed space permits.",
+        "A separate light-filtering layer spans the same room-side opening. It does not follow the sloping roof or cover roof glazing.",
+        "The lined pair covers the recess from its level front route. Its finished drop, stack and relation to furniture require surveying."
+      ],
+      "media": [
+        {
+          "src": "/architectural-windows/dormer-concept.webp",
+          "sha256": "a1c70d8d3ba378c6d3e99e109567ec128b365ec37bdb87473737816a42e98b4f",
+          "bytes": 183396
+        },
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/fabrics/oslo/pearl.jpg",
+          "sha256": "f27b6a9102fb51af2fff16835b5c37a53abc73519e35d0b492abaa67dd2486d9",
+          "bytes": 7860
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0039",
+      "title": "Choosing curtain colours for a north-facing room",
+      "slug": "choosing-curtain-colours-for-a-north-facing-room",
+      "path": "/advice/choosing-curtain-colours-for-a-north-facing-room",
+      "category": "Materials & colour",
+      "window": null,
+      "registerRelationship": "Materials & colour department; focused room decision",
+      "readerTask": "Does the sample work in this room, at the time you use it?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/curtain-colours-and-tones",
+      "relatedArticles": [
+        "AJ-0040",
+        "AJ-0048",
+        "AJ-0041",
+        "AJ-0042"
+      ],
+      "bodyWords": 709,
+      "bodySha256": "7946f9930fb86109984d9b6c6cb7aca5ad43fe68b90f9d6ec77223fa13f8f7d7",
+      "contentSha256": "b80fae2d3592da4a752243775caee1094ab4395d2146aa72ac99b2a0104b07e3",
+      "sources": [
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "dulux",
+          "title": "Dulux: colour and north- or south-facing rooms",
+          "url": "https://www.dulux.co.uk/en/expert-help/dr-dulux-how-decorate-north-south-facing-rooms",
+          "basis": "A paint manufacturer's qualitative colour perspective. Applying it to a curtain palette is an Apex editorial recommendation, not a measured lighting result or fabric colour guarantee."
+        }
+      ],
+      "heroDisclosure": "Twilight. Genuine Apex colour-and-layering reference. The room's orientation is not documented and is not presented as north-facing.",
+      "comparisonNotes": [
+        "The curtains are open so the room's existing daylight and wall colour remain the starting point. The drawing does not simulate compass orientation.",
+        "A separate sheer changes the view and apparent light. Its screen colour is illustrative; assess a physical sample in the actual room.",
+        "The lined outer layer becomes the evening backdrop. Judge its colour with the household's normal lamps, not from this schematic lighting."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/twilight-1.webp",
+          "sha256": "4c21df333667c09a05c194fb451908e777b6be25a01c824b982634f48e0cf9f8",
+          "bytes": 65984
+        },
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/fabrics/oslo/parchment.jpg",
+          "sha256": "d78855a9927ed3ec6f181d8cd7ec5c49f9f085f41a09ca8794626c48cc01575b",
+          "bytes": 28361
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0040",
+      "title": "Pairing warm white curtains with white walls",
+      "slug": "pairing-warm-white-curtains-with-white-walls",
+      "path": "/advice/pairing-warm-white-curtains-with-white-walls",
+      "category": "Materials & colour",
+      "window": null,
+      "registerRelationship": "Materials & colour department; focused room decision",
+      "readerTask": "Do you want a close relation, or a deliberate contrast?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/curtain-colours-and-tones",
+      "relatedArticles": [
+        "AJ-0039",
+        "AJ-0042",
+        "AJ-0048",
+        "AJ-0037"
+      ],
+      "bodyWords": 679,
+      "bodySha256": "a01f854056e5b2f31280ee754733ec8eb3c2dc1e89387bdf3052e2e8a8a156c5",
+      "contentSha256": "4ca9ef757b30896260688e68ec2836f4367a73b7f1b24c5fc9436f577a9b213b",
+      "sources": [
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "dulux",
+          "title": "Dulux: colour and north- or south-facing rooms",
+          "url": "https://www.dulux.co.uk/en/expert-help/dr-dulux-how-decorate-north-south-facing-rooms",
+          "basis": "A paint manufacturer's qualitative colour perspective. Applying it to a curtain palette is an Apex editorial recommendation, not a measured lighting result or fabric colour guarantee."
+        }
+      ],
+      "heroDisclosure": "Jesmond. Genuine Apex installation. The adjacent styling studies are separate illustrations.",
+      "comparisonNotes": [
+        "Open curtains sit as pale vertical accents beside the wall. Fold shadows still make them a different surface from flat paint.",
+        "The independent sheer introduces another pale layer. Its actual undertone and translucency need to be compared with physical samples.",
+        "The lined pair creates a larger pale backdrop. The schematic does not represent an exact paint, fabric or lighting match."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/jesmond-2.webp",
+          "sha256": "da3fd125959945663dabbfb1ea3e1047ea4c177f19878f7df8e58f9b817d570f",
+          "bytes": 103476
+        },
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/projects/portfolio/beeston-3.webp",
+          "sha256": "8e425007777f707ff46c8bd886791c93e3cde06bf01d8e899a2f8882f60a7529",
+          "bytes": 81028
+        },
+        {
+          "src": "/fabrics/oslo/ivory.jpg",
+          "sha256": "e91d0ef0830d821e654ffa4b57740ee02d300c84d250b3ea62b5e7d881fe107f",
+          "bytes": 5241
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0041",
+      "title": "Pairing olive curtains with oak and natural timber",
+      "slug": "pairing-olive-curtains-with-oak-and-natural-timber",
+      "path": "/advice/pairing-olive-curtains-with-oak-and-natural-timber",
+      "category": "Materials & colour",
+      "window": null,
+      "registerRelationship": "Materials & colour department; focused room decision",
+      "readerTask": "Is the timber warm, greyed, dark or newly finished?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/curtain-colours-and-tones",
+      "relatedArticles": [
+        "AJ-0033",
+        "AJ-0039",
+        "AJ-0043",
+        "AJ-0048"
+      ],
+      "bodyWords": 687,
+      "bodySha256": "0d2fc6c9f1c7a21e300ad6d8819198d36d48b9c331d7c581e4bf14b52d51f62c",
+      "contentSha256": "567063bb20814602acc5a9493719c559a3e1ef5577d410d52d9bde9f03c43a2e",
+      "sources": [
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "dulux",
+          "title": "Dulux: colour and north- or south-facing rooms",
+          "url": "https://www.dulux.co.uk/en/expert-help/dr-dulux-how-decorate-north-south-facing-rooms",
+          "basis": "A paint manufacturer's qualitative colour perspective. Applying it to a curtain palette is an Apex editorial recommendation, not a measured lighting result or fabric colour guarantee."
+        }
+      ],
+      "heroDisclosure": "Rickmansworth. Genuine Apex green-curtain reference. The photograph does not establish the fabric composition, an exact olive shade or oak species.",
+      "comparisonNotes": [
+        "The open green panels read beside the room's timber tones. The drawn wood and fabric colours are illustrative only.",
+        "A separate pale voile keeps the green as an outer frame. The actual cloth and wood samples must be reviewed together.",
+        "The green outer layer becomes a broad evening surface. No product match is implied by the screen palette."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/rickmansworth-1.webp",
+          "sha256": "283ba6df2cced70a3c17692793f95bd24d77c2684506a0c6780bf6e3286aa25e",
+          "bytes": 85678
+        },
+        {
+          "src": "/projects/portfolio/norwich-1.webp",
+          "sha256": "af80b092c9631bbce9c92bbd36b827eaa1f280144241aaa0b3728ce77d509521",
+          "bytes": 334318
+        },
+        {
+          "src": "/fabrics/oslo/clover.jpg",
+          "sha256": "9359c0d822458331d707d3ab81674b324294242826c289eb04a051f0d9098042",
+          "bytes": 25310
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0042",
+      "title": "Linen and linen-look curtains: choosing the finished effect",
+      "slug": "linen-and-linen-look-curtains-choosing-the-finished-effect",
+      "path": "/advice/linen-and-linen-look-curtains-choosing-the-finished-effect",
+      "category": "Materials & colour",
+      "window": null,
+      "registerRelationship": "Materials & colour department; focused room decision",
+      "readerTask": "Are you choosing linen fibre, a linen-like texture, or both?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/curtain-fabrics",
+      "relatedArticles": [
+        "AJ-0040",
+        "AJ-0043",
+        "AJ-0044",
+        "AJ-0048"
+      ],
+      "bodyWords": 692,
+      "bodySha256": "ff45451f29dc65865c69cb411edf541425d947fc7cd558ee914575db77f03d68",
+      "contentSha256": "20c2610a5df50cb65849f707970685d247ad0a02c50f752e91c2c1fae4ad4e6c",
+      "sources": [
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "Hemel Hempstead. Genuine Apex fold and silhouette reference. The photographed curtain's fibre composition is not identified here.",
+      "comparisonNotes": [
+        "The panels are open so their resting body and folds can be considered. The schematic does not identify a fibre composition.",
+        "An independent sheer creates a different daytime layer. A linen-like appearance does not establish its opacity or care requirements.",
+        "The lined pair shows a fuller evening surface. Actual drape, creasing and dimensional behaviour depend on the selected complete construction."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/fabrics/oslo/linen.jpg",
+          "sha256": "a8f33d4d9595b7429c910c7782f7d3ba37119c55314fc90bf411a027a9b2b866",
+          "bytes": 17128
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0043",
+      "title": "Choosing velvet curtains for light, colour and folds",
+      "slug": "choosing-velvet-curtains-for-light-colour-and-folds",
+      "path": "/advice/choosing-velvet-curtains-for-light-colour-and-folds",
+      "category": "Materials & colour",
+      "window": null,
+      "registerRelationship": "Materials & colour department; focused room decision",
+      "readerTask": "How does the actual pile change when the light moves?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/curtain-fabrics",
+      "relatedArticles": [
+        "AJ-0041",
+        "AJ-0042",
+        "AJ-0048",
+        "AJ-0049"
+      ],
+      "bodyWords": 688,
+      "bodySha256": "68b39ee3bed88305c1c71ab29aadf3b48a7705d9c57e9b81db63680f8892eb9b",
+      "contentSha256": "6b0349c3d3844eff9df6e1ab76e437e11d1225140c404a346f7657bd81fa9662",
+      "sources": [
+        {
+          "id": "velvet",
+          "title": "Fischbacher 1819: velvet production and care",
+          "url": "https://fischbacher1819.com/en/news/velvet-production-and-care",
+          "basis": "Pile construction and direction affect appearance. This independent textile reference is not an assertion that Apex supplies the cited collection or that its care instructions apply to another fabric."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "Rickmansworth. Genuine Apex green-curtain photograph used as a colour reference. Its fabric is not identified as velvet; velvet selection requires an actual product sample.",
+      "comparisonNotes": [
+        "The open stacks illustrate the amount of cloth beside the view. No pile direction or velvet product is simulated by the flat schematic colour.",
+        "A separate pale sheer offers a lighter daytime appearance while the outer panels stay open.",
+        "The lined outer layer becomes the evening backdrop. Its illustrated colour does not predict the shading, sheen or performance of a real velvet."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/rickmansworth-1.webp",
+          "sha256": "283ba6df2cced70a3c17692793f95bd24d77c2684506a0c6780bf6e3286aa25e",
+          "bytes": 85678
+        },
+        {
+          "src": "/projects/portfolio/norwich-1.webp",
+          "sha256": "af80b092c9631bbce9c92bbd36b827eaa1f280144241aaa0b3728ce77d509521",
+          "bytes": 334318
+        },
+        {
+          "src": "/fabrics/oslo/clover.jpg",
+          "sha256": "9359c0d822458331d707d3ab81674b324294242826c289eb04a051f0d9098042",
+          "bytes": 25310
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0044",
+      "title": "Planning patterned curtains across large and shaped windows",
+      "slug": "planning-patterned-curtains-across-large-and-shaped-windows",
+      "path": "/advice/planning-patterned-curtains-across-large-and-shaped-windows",
+      "category": "Materials & colour",
+      "window": null,
+      "registerRelationship": "Materials & colour department; focused room decision",
+      "readerTask": "Where will the strongest part of the pattern appear?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/oversized-curtain-manufacturing",
+      "relatedArticles": [
+        "AJ-0033",
+        "AJ-0034",
+        "AJ-0042",
+        "AJ-0049"
+      ],
+      "bodyWords": 697,
+      "bodySha256": "a7950dc7984728d89ecda16261231635c495143e326cd01ea74bbd583d713d53",
+      "contentSha256": "cdfcc188ffbcc3aed3841bef06a2b5dd5f35184387e4858fd4425ad510196662",
+      "sources": [
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "Cambridge. Genuine Apex installation. The adjacent styling studies are separate illustrations.",
+      "comparisonNotes": [
+        "The open panels concentrate their visible pattern within the resting folds. The schematic uses plain colour and does not calculate motif placement.",
+        "A separate plain sheer can provide a quieter daytime layer while the patterned outer panels remain parked.",
+        "The outer pair becomes a broad patterned surface in the intended scheme. The drawing represents coverage only; actual repeat, joins and matching need a cut plan."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/cambridge-large-apex-bedroom-curtains-cambridge.webp",
+          "sha256": "aefae9b4dfcd2cb2d6b2442b7099ab22dffc1f69acbca5e43a32658c2f7e61ec",
+          "bytes": 160038
+        },
+        {
+          "src": "/projects/portfolio/cambridge-apex-curtains-cambridge.webp",
+          "sha256": "d78104d64af9e57ac7c4e4368d19df4674b136b29a4b162b28ee38d3ed987309",
+          "bytes": 207904
+        },
+        {
+          "src": "/fabrics/oslo/sandstone.jpg",
+          "sha256": "821c27ea462cc4d13b9c9725a1799a4e686bb6ecb00e36373f644cb2255339e7",
+          "bytes": 19675
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0045",
+      "title": "Softening concrete and stone interiors with curtains",
+      "slug": "softening-concrete-and-stone-interiors-with-curtains",
+      "path": "/advice/softening-concrete-and-stone-interiors-with-curtains",
+      "category": "Architecture & interiors",
+      "window": null,
+      "registerRelationship": "Architecture & interiors department; focused room decision",
+      "readerTask": "Which surface should feel quieter?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/curtain-fabrics",
+      "relatedArticles": [
+        "AJ-0028",
+        "AJ-0030",
+        "AJ-0042",
+        "AJ-0043"
+      ],
+      "bodyWords": 696,
+      "bodySha256": "a91a71e1a47ecdeb65b3907dc38366cd378295b336c16fb055173d21c47705ef",
+      "contentSha256": "a7c036b190a2e674f69f69153c8467f1345ac89db629fbc24535fdeb56dd0808",
+      "sources": [
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "Manchester Airport lounge. Genuine Apex material-and-partition reference. This photograph is not presented as evidence of a concrete interior or a measured acoustic result.",
+      "comparisonNotes": [
+        "The room's hard finishes remain visually prominent while the open stacks add a limited textile area.",
+        "A separate sheer changes the appearance of the glazing without representing a measured lighting or acoustic result.",
+        "The lined outer curtain creates a broader textile backdrop. The scheme is an appearance study, not evidence of sound absorption or thermal performance."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/airport-lounge-curtains.webp",
+          "sha256": "8b3a16c682e083030179081c65da27bef1f4092c9a475db97343e1767398da4a",
+          "bytes": 249274
+        },
+        {
+          "src": "/projects/portfolio/norwich-1.webp",
+          "sha256": "af80b092c9631bbce9c92bbd36b827eaa1f280144241aaa0b3728ce77d509521",
+          "bytes": 334318
+        },
+        {
+          "src": "/fabrics/oslo/pumice.jpg",
+          "sha256": "9cb359f714b1de7fcc17d2aebbaf87fc61a41cb48e7341c531f3f2e95a57258d",
+          "bytes": 16783
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0046",
+      "title": "Planning curtain privacy from daylight to evening",
+      "slug": "planning-curtain-privacy-from-daylight-to-evening",
+      "path": "/advice/planning-curtain-privacy-from-daylight-to-evening",
+      "category": "Light & privacy",
+      "window": null,
+      "registerRelationship": "Light & privacy department; focused room decision",
+      "readerTask": "Who can see which part of the occupied room?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/curtain-solutions",
+      "relatedArticles": [
+        "AJ-0004",
+        "AJ-0026",
+        "AJ-0028",
+        "AJ-0048"
+      ],
+      "bodyWords": 693,
+      "bodySha256": "4ebf4df5fb7cbfea710a88e140cead30da003f618f24d5989d28c36a289fab53",
+      "contentSha256": "87fa3bb1c414a6ebec4ef6c6c86118aba0429d53f0c33d3cfcf9d39fed7aea9f",
+      "sources": [
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "shuttle",
+          "title": "Forest Shuttle Series / FMS - November 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        }
+      ],
+      "heroDisclosure": "Beeston. Genuine Apex installation. The adjacent styling studies are separate illustrations.",
+      "comparisonNotes": [
+        "The glazing is exposed and the main sightlines remain open. Real privacy depends on the building, surroundings and use of the room.",
+        "A sheer spans the opening as a daytime layer. The schematic deliberately does not certify how much can be seen through a real fabric.",
+        "The lined layer covers the illustrated opening. Edge gaps, uncovered glass and the actual material still need to be considered in the evening brief."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/beeston-3.webp",
+          "sha256": "8e425007777f707ff46c8bd886791c93e3cde06bf01d8e899a2f8882f60a7529",
+          "bytes": 81028
+        },
+        {
+          "src": "/projects/portfolio/jesmond-2.webp",
+          "sha256": "da3fd125959945663dabbfb1ea3e1047ea4c177f19878f7df8e58f9b817d570f",
+          "bytes": 103476
+        },
+        {
+          "src": "/projects/two-storey-motorised-voiles.webp",
+          "sha256": "0e31b7213d9a74aac0b9967bfa726d891b3be9157bd49b0bf9aa60723b8b9ceb",
+          "bytes": 43576
+        },
+        {
+          "src": "/fabrics/oslo/ivory.jpg",
+          "sha256": "e91d0ef0830d821e654ffa4b57740ee02d300c84d250b3ea62b5e7d881fe107f",
+          "bytes": 5241
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0047",
+      "title": "Styling curtains in an open-plan kitchen and living room",
+      "slug": "styling-curtains-in-an-open-plan-kitchen-living-room",
+      "path": "/advice/styling-curtains-in-an-open-plan-kitchen-living-room",
+      "category": "Everyday living",
+      "window": null,
+      "registerRelationship": "Everyday living department; focused room decision",
+      "readerTask": "Does each opening need the same daily routine?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/curtain-fabrics",
+      "relatedArticles": [
+        "AJ-0004",
+        "AJ-0035",
+        "AJ-0045",
+        "AJ-0050"
+      ],
+      "bodyWords": 691,
+      "bodySha256": "baa1d6a4e9da2565ec2bec5096803b7353a03faf3ba0dfdf9ff94ddc4e770ed2",
+      "contentSha256": "35e1eb2af265f84b453c87a89efa1d158b3ef983ee42b12c503725a9d1bf1e09",
+      "sources": [
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "shuttle",
+          "title": "Forest Shuttle Series / FMS - November 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        }
+      ],
+      "heroDisclosure": "Genuine Apex dining-room installation beside a mezzanine. The photograph is a dining-zone reference, not evidence of a curtain position near cooking equipment.",
+      "comparisonNotes": [
+        "The illustrated living-zone curtain is open, with its resting cloth outside the main walking route. Cooking equipment is deliberately not placed within the curtain area.",
+        "A separate daytime layer filters the living-zone glazing. Other openings can have their own assessed arrangement and routine.",
+        "The lined curtain creates an evening backdrop for the occupied living area. The image does not establish suitability or clearance near appliances."
+      ],
+      "media": [
+        {
+          "src": "/projects/tall-dining-room-curtains.jpg",
+          "sha256": "a6d0079171994e614865d47e5a863bc0547ab91f1a4eef42a2519f67e9d08411",
+          "bytes": 188548
+        },
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/fabrics/oslo/sandstone.jpg",
+          "sha256": "821c27ea462cc4d13b9c9725a1799a4e686bb6ecb00e36373f644cb2255339e7",
+          "bytes": 19675
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0048",
+      "title": "Reviewing curtain samples in daylight and lamplight",
+      "slug": "reviewing-curtain-samples-in-daylight-and-lamplight",
+      "path": "/advice/reviewing-curtain-samples-in-daylight-and-lamplight",
+      "category": "Materials & colour",
+      "window": null,
+      "registerRelationship": "Materials & colour department; focused room decision",
+      "readerTask": "What changes when the sample leaves the table?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/services/measure-consultation",
+      "relatedArticles": [
+        "AJ-0039",
+        "AJ-0040",
+        "AJ-0042",
+        "AJ-0046"
+      ],
+      "bodyWords": 711,
+      "bodySha256": "bd562aa33ad333cfe5ecd428301afed4cc1b86301092c54a55fe61145da49ca7",
+      "contentSha256": "b3d55729cebbb9a5ac8bce08742059403627f11d6f6c90064daf01f0671be7f1",
+      "sources": [
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "dulux",
+          "title": "Dulux: colour and north- or south-facing rooms",
+          "url": "https://www.dulux.co.uk/en/expert-help/dr-dulux-how-decorate-north-south-facing-rooms",
+          "basis": "A paint manufacturer's qualitative colour perspective. Applying it to a curtain palette is an Apex editorial recommendation, not a measured lighting result or fabric colour guarantee."
+        }
+      ],
+      "heroDisclosure": "Hemel Hempstead. Genuine Apex installation. The adjacent styling studies are separate illustrations.",
+      "comparisonNotes": [
+        "The open arrangement lets the shortlist be considered beside the wall, floor and view. It does not represent a particular sampled product.",
+        "The separate sheer illustrates why translucency should be reviewed at the glazing as well as against a solid surface.",
+        "The lined layer represents the larger evening backdrop. Actual colour and body must be checked using the proposed materials and ordinary room lighting."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/projects/portfolio/norwich-1.webp",
+          "sha256": "af80b092c9631bbce9c92bbd36b827eaa1f280144241aaa0b3728ce77d509521",
+          "bytes": 334318
+        },
+        {
+          "src": "/projects/tall-window-finished-room.webp",
+          "sha256": "35818ec9e9727f9c7299aaca81a1db82243010c8da3186354029184a2dfb6678",
+          "bytes": 45138
+        },
+        {
+          "src": "/fabrics/oslo/rice.jpg",
+          "sha256": "880b7b04ef49ed5bb7aa11946c0040a5d3a53a76863fb801626d6221aa150354",
+          "bytes": 13430
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0049",
+      "title": "Choosing a curtain heading to relate to joinery and glazing",
+      "slug": "choosing-a-curtain-heading-to-relate-to-joinery-and-glazing",
+      "path": "/advice/choosing-a-curtain-heading-to-relate-to-joinery-and-glazing",
+      "category": "Styling & dressing",
+      "window": null,
+      "registerRelationship": "Styling & dressing department; focused room decision",
+      "readerTask": "Should the folds echo the architecture or soften it?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/curtain-headings",
+      "relatedArticles": [
+        "AJ-0002",
+        "AJ-0034",
+        "AJ-0036",
+        "AJ-0044"
+      ],
+      "bodyWords": 695,
+      "bodySha256": "6103e9cdbe01fc4f11cbf1351c08abcad0428a234af3841d977e93e2352bed00",
+      "contentSha256": "3fcffd7fac6d281e946de4deda58462bb2d83bdbf07bb3bc8c992deb25e86789",
+      "sources": [
+        {
+          "id": "fes",
+          "title": "Forest Wave System",
+          "url": "https://www.forestgroup.com/en/products/fes-forest-easyfold-system",
+          "basis": "Compatible wave hardware and horizontally curved tracks. Not an approval for operation on a slope or vertical arch."
+        },
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        },
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        }
+      ],
+      "heroDisclosure": "Norwich. Genuine Apex installation. The adjacent styling studies are separate illustrations.",
+      "comparisonNotes": [
+        "The open stacks show a concentrated fold rhythm beside the view. The drawing is a coverage study, not a manufactured heading sample.",
+        "An independent sheer offers a different inner surface. Its actual heading and carrier arrangement require their own specification.",
+        "The outer pair forms a repeating drawn surface. Pleat spacing, fullness and alignment with room features are assessed rather than dimensioned here."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/norwich-1.webp",
+          "sha256": "af80b092c9631bbce9c92bbd36b827eaa1f280144241aaa0b3728ce77d509521",
+          "bytes": 334318
+        },
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/projects/portfolio/jesmond-2.webp",
+          "sha256": "da3fd125959945663dabbfb1ea3e1047ea4c177f19878f7df8e58f9b817d570f",
+          "bytes": 103476
+        },
+        {
+          "src": "/fabrics/oslo/hemp.jpg",
+          "sha256": "af7cd543ce6d2336e5db0c7a074ba9d8f561429e07e1c5c4689f2e9fcc99d947",
+          "bytes": 24869
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    },
+    {
+      "id": "AJ-0050",
+      "title": "Planning curtains around radiators, vents and opening windows",
+      "slug": "planning-curtains-around-radiators-vents-and-opening-windows",
+      "path": "/advice/planning-curtains-around-radiators-vents-and-opening-windows",
+      "category": "Everyday living",
+      "window": null,
+      "registerRelationship": "Everyday living department; focused room decision",
+      "readerTask": "What else needs this space when the curtain closes?",
+      "difference": "A focused interior decision, distinct from the fabric, lining, heading or consultation authority page.",
+      "specialistAuthority": "/services/premium-installation",
+      "relatedArticles": [
+        "AJ-0035",
+        "AJ-0037",
+        "AJ-0038",
+        "AJ-0047"
+      ],
+      "bodyWords": 698,
+      "bodySha256": "c2e4527c47ed740d3a5ce80097193f10e0f079a8c37a6a1c1fabe3dfdc9ddb94",
+      "contentSha256": "a6806e6e9edcad300067740d525ca56057ef9bde6769ca4f50fb681e747db878",
+      "sources": [
+        {
+          "id": "pt",
+          "title": "Prestigious Textiles: fabric and lining guidance",
+          "url": "https://www.prestigious.co.uk/faqs/",
+          "basis": "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain."
+        },
+        {
+          "id": "ks",
+          "title": "Forest KS brochure - September 2026",
+          "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+          "basis": "Existing governed manufacturer source. System suitability remains project-specific."
+        }
+      ],
+      "heroDisclosure": "Cotswold. Genuine Apex room photograph. Equipment positions shown in a project image do not establish clearance or suitability for another installation.",
+      "comparisonNotes": [
+        "The illustrative panels rest within their own curtain zone. A side service area is shown separately, without a dimension or clearance approval.",
+        "A separate sheer covers the glazing only. Actual ventilation paths and window opening space remain project-specific.",
+        "The lined pair covers the window while the separate illustrated service zone stays outside its footprint. Equipment instructions and assessment determine the real arrangement."
+      ],
+      "media": [
+        {
+          "src": "/projects/portfolio/cotswold-1.webp",
+          "sha256": "c158eee9f48069d620007f50ae4b922bf29ca41f1ae0830e680b2d783aa4bfde",
+          "bytes": 205770
+        },
+        {
+          "src": "/projects/portfolio/hemel-hempstead-3.webp",
+          "sha256": "1e5e9224e9305e3dd80bfbe072facbd6150c4e2629e1d78f57748d538f793044",
+          "bytes": 243508
+        },
+        {
+          "src": "/fabrics/oslo/pearl.jpg",
+          "sha256": "f27b6a9102fb51af2fff16835b5c37a53abc73519e35d0b492abaa67dd2486d9",
+          "bytes": 7860
+        }
+      ],
+      "technicalApproval": {
+        "status": "Pending for this new batch",
+        "reviewer": null
+      },
+      "publicationApproval": {
+        "status": "Pending for this new batch"
+      },
+      "imagePermission": {
+        "basis": "Existing user approval: All images have approval for use",
+        "scope": "Reuse of existing website images with provenance captions. No new external distribution."
+      },
+      "status": "Review draft, not a CMS record or a publication instruction"
+    }
+  ],
+  "liveEditionsUnchanged": 25,
+  "publication": "No CMS writes, production deployment or social activation authorised by this review preparation"
+}

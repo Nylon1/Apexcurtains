@@ -197,6 +197,9 @@ export const architecturalWindowLabels: Record<string, string> = {
   atrium: "Atrium",
   stairwell: "Stairwell",
   "heritage-gothic": "Heritage or Gothic",
+  barn: "Barn conversion",
+  large: "Large windows",
+  oversized: "Oversized architectural glazing",
 };
 export function resolveArchitecturalWindow(
   value: string | string[] | undefined,

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import RelatedWindowTypes from "@/components/seo/RelatedWindowTypes";
+import {DressingReadLink} from "@/components/advice/dressing/DressingConnections";
 import { SERVICE_AREAS } from "@/lib/service-area";
 
 export const metadata = {
@@ -391,6 +392,7 @@ export default function BarnConversionCurtainsPage() {
           </div>
         </div>
       </section>
+      <DressingReadLink windowId="barn"/>
       <RelatedWindowTypes currentHref="/barn-conversion-curtains" />
     </main>
   );

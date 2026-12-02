@@ -4,6 +4,7 @@ import tall from "./story-double-height.json";
 import panoramic from "./story-panoramic.json";
 import arched from "./story-arched.json";
 import {launchStories} from "./launch";
+import {next25Stories} from "./next25";
 import type { AdvicePost } from "@/lib/advice-posts";
 import { forestSource } from "@/lib/architectural-windows/technical";
 
@@ -38,6 +39,10 @@ export type JournalStory = {
   relatedArticles?: string[];
   researchDate?: string;
   research?: {readerTask:string;differentFrom:string;limits:string};
+  editorialCategory?: string;
+  comparisonKind?: string;
+  guideLabel?: string;
+  releaseState?: "draft";
 };
 export const referenceStories = [
   apex,
@@ -46,7 +51,7 @@ export const referenceStories = [
   panoramic,
   arched,
 ] as JournalStory[];
-export const journalStories=[...referenceStories,...launchStories];
+export const journalStories=[...referenceStories,...launchStories,...next25Stories];
 export const COLLECTION_SLUG = "the-art-of-dressing-architectural-windows";
 export const COLLECTION_URL = `/advice/${COLLECTION_SLUG}`;
 export const COLLECTION_TITLE = "The Art of Dressing Architectural Windows";
@@ -80,6 +85,9 @@ export const journalSources: Record<
     basis:
       "Fabric selection, lining, light and pattern considerations. General advice is not a specification for a complete installed curtain.",
   },
+  historic:{title:"Historic England: living in a listed building",url:"https://historicengland.org.uk/advice/your-home/owning-historic-property/listed-building/",basis:"Identify significant fabric and seek appropriate conservation advice. This editorial does not determine consent requirements for an individual project or jurisdiction."},
+  dulux:{title:"Dulux: colour and north- or south-facing rooms",url:"https://www.dulux.co.uk/en/expert-help/dr-dulux-how-decorate-north-south-facing-rooms",basis:"A paint manufacturer's qualitative colour perspective. Applying it to a curtain palette is an Apex editorial recommendation, not a measured lighting result or fabric colour guarantee."},
+  velvet:{title:"Fischbacher 1819: velvet production and care",url:"https://fischbacher1819.com/en/news/velvet-production-and-care",basis:"Pile construction and direction affect appearance. This independent textile reference is not an assertion that Apex supplies the cited collection or that its care instructions apply to another fabric."},
 };
 export function storyBySlug(slug: string) {
   return journalStories.find((s) => s.slug === slug);
@@ -89,6 +97,7 @@ export function storyById(id: string) {
 }
 export function journalEdition(id:string){
   if(!storyById(id))throw new Error("Unknown Journal article.");
+  if(next25Stories.some(s=>s.id===id))return "R04";
   return referenceStories.some(s=>s.id===id)?"R02":"R03";
 }
 export function storyMarkdown(s: JournalStory) {

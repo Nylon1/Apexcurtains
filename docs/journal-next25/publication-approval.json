@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "userInstruction": "Proceed with live deployment",
+  "source": "User response immediately following the completed review handoff, disclosed failed gate and homepage regression",
+  "scope": "PR #64, website-only publication of AJ-0026 to AJ-0050 through the existing Advice CMS",
+  "articleIds": ["AJ-0026","AJ-0027","AJ-0028","AJ-0029","AJ-0030","AJ-0031","AJ-0032","AJ-0033","AJ-0034","AJ-0035","AJ-0036","AJ-0037","AJ-0038","AJ-0039","AJ-0040","AJ-0041","AJ-0042","AJ-0043","AJ-0044","AJ-0045","AJ-0046","AJ-0047","AJ-0048","AJ-0049","AJ-0050"],
+  "reviewedApplicationCommit": "14ef5a8035c2b13cd54c4b8ab42510fb4573f830",
+  "reviewHandoffHead": "335762625aebcf667859f528b9d8371908048d4e",
+  "editorialAndTechnicalAcceptance": "User authorised publication following the source-backed editorial and technical review handoff. This records the actual deployment instruction, not a supplier or project-specific engineering certification.",
+  "technicalReviewerPreviouslyNamedByUser": "Hamza Malik",
+  "imageUseApproval": "Existing user approval: All images have approval for use",
+  "performanceException": "Release-specific authorisation to proceed with the disclosed failed results. The instruction and interpretation were stated to the user before release work.",
+  "disclosedLcpSeconds": {"homepage":3.188,"homepageBaseline":2.646,"curvedService":3.128,"journalLanding":2.647,"existingCurvedArticle":3.072,"newArticleRange":[2.868,3.161]},
+  "performanceTargetRetainedMs":2500,
+  "failedGateRetained":true,
+  "furtherRegressionsAuthorised":false,
+  "mediaStudioActivationAuthorised":false,
+  "socialConnectionsAuthorised":false,
+  "externalSocialPublishingAuthorised":false,
+  "productionVerificationRequired":true
+}

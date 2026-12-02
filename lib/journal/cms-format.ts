@@ -5,7 +5,7 @@ import {journalVisuals,type VisualDirection} from "./visuals";
 export type JournalRow={id:string|number;slug:string;title?:string|null;excerpt?:string|null;content?:string|null;image_url?:string|null;published?:boolean|null;category?:string|null;created_at?:string|null;updated_at?:string|null};
 export const journalCategories=["Styling & dressing","Architecture & interiors","Materials & colour","Light & privacy","Everyday living"] as const;
 const categoryIndex=[0,0,1,3,0,1,2,1,0,1,3,0,2,1,3,2,3,1,3,1,0,4,4,4,0];
-export function journalCategory(id:string){const i=journalStories.findIndex(s=>s.id===id);return journalCategories[categoryIndex[i]??0];}
+export function journalCategory(id:string){const story=journalStories.find(s=>s.id===id);if(story?.editorialCategory&&journalCategories.some(c=>c===story.editorialCategory))return story.editorialCategory;const i=journalStories.findIndex(s=>s.id===id);return journalCategories[categoryIndex[i]??0];}
 export function fingerprint(value:string|Buffer){return createHash("sha256").update(value).digest("hex");}
 export function encodeJournalContent(story:JournalStory){const payload=JSON.stringify({version:1,story,visual:journalVisuals[story.id]});return `${storyMarkdown(story)}\n\n<!-- apex-journal:v1:${Buffer.from(payload).toString("base64url")} -->`;}
 const approvedPayloads=new Map(journalStories.map(s=>[s.slug,fingerprint(JSON.stringify({version:1,story:s,visual:journalVisuals[s.id]}))]));
