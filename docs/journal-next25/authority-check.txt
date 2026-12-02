@@ -1,0 +1,22 @@
+(node:10556) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/hamza/apex-journal-next25/lib/project-editorial.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to C:\Users\hamza\apex-journal-next25\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ heading guide project photographs and visualiser links resolve without falling back to another heading (3.2581ms)
+✔ colour families resolve to sourced Oslo records and local swatches (42.1116ms)
+✔ new guidance routes and their images exist; local guide fragments resolve (22.9558ms)
+✔ conflicting headings are withheld consistently without changing the source or slug (3.1975ms)
+✔ Cheshire lining conflict is not guessed and the clear heading typo is repaired (0.6739ms)
+✔ duplicate story blocks and total-darkness claims are corrected without broken grammar (0.3026ms)
+✔ heading, fitting and professional guide links and fragments resolve from crawlable HTML (18004.1631ms)
+✔ rendered authority pages: canonical, unique H1, readable content, visible FAQ/schema parity and assets (37510.0274ms)
+✔ homepage keeps discovery crawlable, the sale paused and specialist links valid (15557.8778ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 71565.384
+

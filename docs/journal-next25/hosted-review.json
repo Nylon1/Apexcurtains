@@ -1,0 +1,510 @@
+{
+  "base": "https://apexcurtains-43nc-2x3y77md4-hamzas-projects-4ef62f35.vercel.app",
+  "checkedAt": "2026-12-02T22:19:21.829Z",
+  "articles": [
+    {
+      "id": "AJ-0026",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0027",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0028",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0029",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0030",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0031",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0032",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0033",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0034",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0035",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0036",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0037",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0038",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0039",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0040",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0041",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0042",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0043",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0044",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0045",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0046",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0047",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0048",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0049",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    },
+    {
+      "id": "AJ-0050",
+      "status": 200,
+      "chapters": 8,
+      "hero": true,
+      "canonical": true,
+      "previewRobots": "noindex"
+    }
+  ],
+  "links": [
+    {
+      "href": "/advice",
+      "status": 200
+    },
+    {
+      "href": "/advice/the-art-of-dressing-architectural-windows",
+      "status": 200
+    },
+    {
+      "href": "/gallery/hemel-hempstead",
+      "status": 200
+    },
+    {
+      "href": "/curtain-headings",
+      "status": 200
+    },
+    {
+      "href": "/curtain-fabrics",
+      "status": 200
+    },
+    {
+      "href": "/gallery/motorised-architectural-voiles",
+      "status": 200
+    },
+    {
+      "href": "/curtain-care-and-styling",
+      "status": 200
+    },
+    {
+      "href": "/corner-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/curtain-linings",
+      "status": 200
+    },
+    {
+      "href": "/curtain-tiebacks",
+      "status": 200
+    },
+    {
+      "href": "/curtain-colours-and-tones",
+      "status": 200
+    },
+    {
+      "href": "/room-visualiser",
+      "status": 200
+    },
+    {
+      "href": "/advice/styling-curtains-for-curved-windows",
+      "status": 200
+    },
+    {
+      "href": "/advice/dressing-wraparound-glazing-as-a-sequence-of-views",
+      "status": 200
+    },
+    {
+      "href": "/advice/planning-curtain-privacy-from-daylight-to-evening",
+      "status": 200
+    },
+    {
+      "href": "/advice/choosing-a-curtain-heading-to-relate-to-joinery-and-glazing",
+      "status": 200
+    },
+    {
+      "href": "/gallery/norwich",
+      "status": 200
+    },
+    {
+      "href": "/gallery/manchester-airport-lounge",
+      "status": 200
+    },
+    {
+      "href": "/wraparound-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/advice/styling-curtains-at-a-glazed-corner",
+      "status": 200
+    },
+    {
+      "href": "/advice/styling-curtains-behind-a-glass-facade",
+      "status": 200
+    },
+    {
+      "href": "/advice/styling-curtains-in-an-open-plan-kitchen-living-room",
+      "status": 200
+    },
+    {
+      "href": "/gallery/jesmond",
+      "status": 200
+    },
+    {
+      "href": "/glass-facade-curtains",
+      "status": 200
+    },
+    {
+      "href": "/advice/styling-curtains-for-panoramic-windows",
+      "status": 200
+    },
+    {
+      "href": "/advice/giving-triple-height-curtains-a-human-scale",
+      "status": 200
+    },
+    {
+      "href": "/advice/softening-concrete-and-stone-interiors-with-curtains",
+      "status": 200
+    },
+    {
+      "href": "/gallery/five-metre-motorised-curtains",
+      "status": 200
+    },
+    {
+      "href": "/triple-height-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/advice/dressing-double-height-windows",
+      "status": 200
+    },
+    {
+      "href": "/advice/styling-curtains-around-an-atrium",
+      "status": 200
+    },
+    {
+      "href": "/advice/styling-an-oversized-curtain-as-an-interior-surface",
+      "status": 200
+    },
+    {
+      "href": "/gallery/cambridge-apex-curtains-cambridge",
+      "status": 200
+    },
+    {
+      "href": "/gallery/double-height-dining-room",
+      "status": 200
+    },
+    {
+      "href": "/atrium-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/advice/dressing-stairwell-windows-without-losing-the-light",
+      "status": 200
+    },
+    {
+      "href": "/gallery/two-storey-curtain-installation",
+      "status": 200
+    },
+    {
+      "href": "/stairwell-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/advice/dressing-large-windows-in-an-everyday-living-room",
+      "status": 200
+    },
+    {
+      "href": "/advice/planning-curtains-around-radiators-vents-and-opening-windows",
+      "status": 200
+    },
+    {
+      "href": "/gallery/london-apartment-installation",
+      "status": 200
+    },
+    {
+      "href": "/heritage-gothic-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/advice/dressing-arched-windows-with-curtains",
+      "status": 200
+    },
+    {
+      "href": "/advice/dressing-a-palladian-window-without-losing-its-proportions",
+      "status": 200
+    },
+    {
+      "href": "/advice/styling-curtains-beside-tall-georgian-sash-windows",
+      "status": 200
+    },
+    {
+      "href": "/advice/pairing-warm-white-curtains-with-white-walls",
+      "status": 200
+    },
+    {
+      "href": "/gallery/windermere",
+      "status": 200
+    },
+    {
+      "href": "/barn-conversion-curtains",
+      "status": 200
+    },
+    {
+      "href": "/advice/best-curtains-for-apex-windows-styles-that-actually-work",
+      "status": 200
+    },
+    {
+      "href": "/advice/pairing-olive-curtains-with-oak-and-natural-timber",
+      "status": 200
+    },
+    {
+      "href": "/advice/linen-and-linen-look-curtains-choosing-the-finished-effect",
+      "status": 200
+    },
+    {
+      "href": "/advice/planning-patterned-curtains-across-large-and-shaped-windows",
+      "status": 200
+    },
+    {
+      "href": "/gallery/tall-black-framed-window",
+      "status": 200
+    },
+    {
+      "href": "/oversized-architectural-curtains",
+      "status": 200
+    },
+    {
+      "href": "/gallery/cotswold",
+      "status": 200
+    },
+    {
+      "href": "/large-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/gallery/apex-window-curtains-elegant-pinch-pleat-nottingham",
+      "status": 200
+    },
+    {
+      "href": "/palladian-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/advice/styling-curtains-around-gothic-windows-and-historic-detail",
+      "status": 200
+    },
+    {
+      "href": "/oversized-georgian-sash-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/dormer-window-curtains",
+      "status": 200
+    },
+    {
+      "href": "/gallery/twilight",
+      "status": 200
+    },
+    {
+      "href": "/advice/reviewing-curtain-samples-in-daylight-and-lamplight",
+      "status": 200
+    },
+    {
+      "href": "/gallery/beeston",
+      "status": 200
+    },
+    {
+      "href": "/advice/choosing-curtain-colours-for-a-north-facing-room",
+      "status": 200
+    },
+    {
+      "href": "/gallery/rickmansworth",
+      "status": 200
+    },
+    {
+      "href": "/advice/styling-curtains-beside-barn-beams-and-glazed-gables",
+      "status": 200
+    },
+    {
+      "href": "/advice/choosing-velvet-curtains-for-light-colour-and-folds",
+      "status": 200
+    },
+    {
+      "href": "/gallery/cambridge-large-apex-bedroom-curtains-cambridge",
+      "status": 200
+    },
+    {
+      "href": "/oversized-curtain-manufacturing",
+      "status": 200
+    },
+    {
+      "href": "/curtain-solutions",
+      "status": 200
+    },
+    {
+      "href": "/services/measure-consultation",
+      "status": 200
+    },
+    {
+      "href": "/services/premium-installation",
+      "status": 200
+    },
+    {
+      "href": "/advice/dressing-a-dormer-window-with-curtains",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "production": {
+    "landing": 200,
+    "stories": 25,
+    "newDraftStatus": 404
+  }
+}

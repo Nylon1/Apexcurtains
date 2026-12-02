@@ -12,6 +12,8 @@ The new editions are review drafts. No CMS records have been inserted, no public
 - [Current Advice URL audit](existing-advice-audit.json).
 - [Technical reference checks](source-check.json).
 - [Browser evidence](browser-review.json).
+- [Desktop/mobile screenshots and contact sheets](screenshots.md).
+- [Completed review and release hold](review-report.md).
 
 ## Search intent and editorial decisions
 
@@ -49,7 +51,7 @@ The comparison scenes are SVG styling diagrams with three existing CSS-controlle
 
 ## Validation and release status
 
-The production build, changed-component lint, Journal round-trip and immutable-payload tests, architectural enquiry tests, sitemap and SEO foundation tests pass. Desktop review has found no broken content images, horizontal overflow or automated WCAG A/AA violations. Full desktop/mobile evidence and the final check summary will accompany the review handoff.
+The production build, changed-component lint, Journal round-trip and immutable-payload tests, architectural enquiry tests, sitemap and SEO foundation tests pass. All 52 desktop/mobile article and collection views have no broken content images, horizontal overflow or automated WCAG A/AA violations. No browser errors remain. Full desktop/mobile evidence is included.
 
 The dedicated next-25 performance workflow retains Lighthouse 13.6.0 default simulated-mobile settings and the original LCP target below 2500 ms. It compares four shared routes with the current production code in three alternating runs per version, then screens every new article. Any failure remains a failed gate requiring a specific decision before publication. This review does not reuse the previous release exception or claim physical-phone testing.
 

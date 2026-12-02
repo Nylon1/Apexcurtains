@@ -1,0 +1,851 @@
+{
+  "base": "http://localhost:3024",
+  "checkedAt": "2026-12-02T22:18:12.757Z",
+  "pages": [
+    {
+      "id": "AJ-0026",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0027",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0028",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0029",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0030",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0031",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0032",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0033",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0034",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0035",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0036",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0037",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0038",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0039",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0040",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0041",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0042",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0043",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0044",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0045",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0046",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0047",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0048",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0049",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0050",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "journal",
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0026",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0027",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0028",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0029",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0030",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0031",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0032",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0033",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0034",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0035",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0036",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0037",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0038",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0039",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0040",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0041",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0042",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0043",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0044",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0045",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0046",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0047",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0048",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0049",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "AJ-0050",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    },
+    {
+      "id": "journal",
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": []
+    }
+  ],
+  "interactions": [
+    {
+      "id": "AJ-0026",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0026&source=direct&window=corner",
+      "prefill": "Corner"
+    },
+    {
+      "id": "AJ-0027",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0027&source=direct&window=wraparound",
+      "prefill": "Wraparound"
+    },
+    {
+      "id": "AJ-0028",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0028&source=direct&window=glass-facade",
+      "prefill": "Glass façade"
+    },
+    {
+      "id": "AJ-0029",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0029&source=direct&window=triple-height",
+      "prefill": "Triple-height"
+    },
+    {
+      "id": "AJ-0030",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0030&source=direct&window=atrium",
+      "prefill": "Atrium"
+    },
+    {
+      "id": "AJ-0031",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0031&source=direct&window=stairwell",
+      "prefill": "Stairwell"
+    },
+    {
+      "id": "AJ-0032",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0032&source=direct&window=heritage-gothic",
+      "prefill": "Heritage or Gothic"
+    },
+    {
+      "id": "AJ-0033",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0033&source=direct&window=barn",
+      "prefill": "Barn conversion"
+    },
+    {
+      "id": "AJ-0034",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0034&source=direct&window=oversized",
+      "prefill": "Oversized architectural glazing"
+    },
+    {
+      "id": "AJ-0035",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0035&source=direct&window=large",
+      "prefill": "Large windows"
+    },
+    {
+      "id": "AJ-0036",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0036&source=direct&window=palladian",
+      "prefill": "Palladian"
+    },
+    {
+      "id": "AJ-0037",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0037&source=direct&window=georgian-sash",
+      "prefill": "Oversized Georgian sash"
+    },
+    {
+      "id": "AJ-0038",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0038&source=direct&window=dormer",
+      "prefill": "Dormer"
+    },
+    {
+      "id": "AJ-0039",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0039&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0040",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0040&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0041",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0041&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0042",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0042&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0043",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0043&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0044",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0044&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0045",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0045&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0046",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0046&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0047",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0047&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0048",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0048&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0049",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0049&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0050",
+      "device": "desktop",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0050&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "device": "desktop",
+      "serverFilters": true
+    },
+    {
+      "device": "desktop",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "device": "desktop",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "id": "AJ-0026",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0026&source=direct&window=corner",
+      "prefill": "Corner"
+    },
+    {
+      "id": "AJ-0027",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0027&source=direct&window=wraparound",
+      "prefill": "Wraparound"
+    },
+    {
+      "id": "AJ-0028",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0028&source=direct&window=glass-facade",
+      "prefill": "Glass façade"
+    },
+    {
+      "id": "AJ-0029",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0029&source=direct&window=triple-height",
+      "prefill": "Triple-height"
+    },
+    {
+      "id": "AJ-0030",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0030&source=direct&window=atrium",
+      "prefill": "Atrium"
+    },
+    {
+      "id": "AJ-0031",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0031&source=direct&window=stairwell",
+      "prefill": "Stairwell"
+    },
+    {
+      "id": "AJ-0032",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0032&source=direct&window=heritage-gothic",
+      "prefill": "Heritage or Gothic"
+    },
+    {
+      "id": "AJ-0033",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0033&source=direct&window=barn",
+      "prefill": "Barn conversion"
+    },
+    {
+      "id": "AJ-0034",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0034&source=direct&window=oversized",
+      "prefill": "Oversized architectural glazing"
+    },
+    {
+      "id": "AJ-0035",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0035&source=direct&window=large",
+      "prefill": "Large windows"
+    },
+    {
+      "id": "AJ-0036",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0036&source=direct&window=palladian",
+      "prefill": "Palladian"
+    },
+    {
+      "id": "AJ-0037",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0037&source=direct&window=georgian-sash",
+      "prefill": "Oversized Georgian sash"
+    },
+    {
+      "id": "AJ-0038",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0038&source=direct&window=dormer",
+      "prefill": "Dormer"
+    },
+    {
+      "id": "AJ-0039",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0039&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0040",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0040&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0041",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0041&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0042",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0042&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0043",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0043&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0044",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0044&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0045",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0045&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0046",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0046&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0047",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0047&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0048",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0048&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0049",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0049&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "id": "AJ-0050",
+      "device": "mobile",
+      "threeStates": true,
+      "consultation": "/architectural-curtain-project-planner?journal=AJ-0050&source=direct&window=",
+      "prefill": ""
+    },
+    {
+      "device": "mobile",
+      "serverFilters": true
+    },
+    {
+      "device": "mobile",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "slug": "styling-curtains-at-a-glazed-corner",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-wraparound-glazing-as-a-sequence-of-views",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-behind-a-glass-facade",
+      "noJavaScript": true
+    },
+    {
+      "slug": "giving-triple-height-curtains-a-human-scale",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-around-an-atrium",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-stairwell-windows-without-losing-the-light",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-around-gothic-windows-and-historic-detail",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-beside-barn-beams-and-glazed-gables",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-an-oversized-curtain-as-an-interior-surface",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-large-windows-in-an-everyday-living-room",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-a-palladian-window-without-losing-its-proportions",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-beside-tall-georgian-sash-windows",
+      "noJavaScript": true
+    },
+    {
+      "slug": "dressing-a-dormer-window-with-curtains",
+      "noJavaScript": true
+    },
+    {
+      "slug": "choosing-curtain-colours-for-a-north-facing-room",
+      "noJavaScript": true
+    },
+    {
+      "slug": "pairing-warm-white-curtains-with-white-walls",
+      "noJavaScript": true
+    },
+    {
+      "slug": "pairing-olive-curtains-with-oak-and-natural-timber",
+      "noJavaScript": true
+    },
+    {
+      "slug": "linen-and-linen-look-curtains-choosing-the-finished-effect",
+      "noJavaScript": true
+    },
+    {
+      "slug": "choosing-velvet-curtains-for-light-colour-and-folds",
+      "noJavaScript": true
+    },
+    {
+      "slug": "planning-patterned-curtains-across-large-and-shaped-windows",
+      "noJavaScript": true
+    },
+    {
+      "slug": "softening-concrete-and-stone-interiors-with-curtains",
+      "noJavaScript": true
+    },
+    {
+      "slug": "planning-curtain-privacy-from-daylight-to-evening",
+      "noJavaScript": true
+    },
+    {
+      "slug": "styling-curtains-in-an-open-plan-kitchen-living-room",
+      "noJavaScript": true
+    },
+    {
+      "slug": "reviewing-curtain-samples-in-daylight-and-lamplight",
+      "noJavaScript": true
+    },
+    {
+      "slug": "choosing-a-curtain-heading-to-relate-to-joinery-and-glazing",
+      "noJavaScript": true
+    },
+    {
+      "slug": "planning-curtains-around-radiators-vents-and-opening-windows",
+      "noJavaScript": true
+    }
+  ],
+  "errors": []
+}

@@ -51,10 +51,16 @@
       "finalUrl": "https://www.prestigious.co.uk/faqs/",
       "contentType": "text/html; charset=UTF-8",
       "checkedAt": "2026-12-02T22:08:39.722Z",
-      "sha256": "b130c9ec54c486630d51642705fe98842de26536a792fe7c3adcf3f318022a78",
+      "sha256": null,
       "bytes": 5458,
       "governedPages": null,
-      "scope": "Reference for the stated limited fact, not approval of an installed system"
+      "scope": "Reference for the stated limited fact, not approval of an installed system",
+      "responseFingerprint": "b130c9ec54c486630d51642705fe98842de26536a792fe7c3adcf3f318022a78",
+      "alternateReview": {
+        "method": "Official content accessed through web research",
+        "checkedAt": "2026-12-02",
+        "result": "Official source content available; direct script request blocked with HTTP 403. No numeric product limits derived."
+      }
     },
     {
       "id": "shuttle",
@@ -79,10 +85,16 @@
       "finalUrl": "https://historicengland.org.uk/advice/your-home/owning-historic-property/listed-building/",
       "contentType": "text/html; charset=UTF-8",
       "checkedAt": "2026-12-02T22:08:39.666Z",
-      "sha256": "52bacfcf46db0d7545649b28658f62d41e34e60f6c958ac95832fba418e74b3c",
+      "sha256": null,
       "bytes": 5661,
       "governedPages": null,
-      "scope": "Reference for the stated limited fact, not approval of an installed system"
+      "scope": "Reference for the stated limited fact, not approval of an installed system",
+      "responseFingerprint": "52bacfcf46db0d7545649b28658f62d41e34e60f6c958ac95832fba418e74b3c",
+      "alternateReview": {
+        "method": "Official content accessed through web research",
+        "checkedAt": "2026-12-02",
+        "result": "Official source content available; direct script request blocked with HTTP 403. No numeric product limits derived."
+      }
     },
     {
       "id": "dulux",
@@ -107,10 +119,16 @@
       "finalUrl": "https://fischbacher1819.com/en/news/velvet-production-and-care",
       "contentType": "text/html; charset=UTF-8",
       "checkedAt": "2026-12-02T22:08:39.699Z",
-      "sha256": "f126e6e0b9683265dd8cd39936724b16edc0de14c88316c82daee953af040610",
+      "sha256": null,
       "bytes": 5543,
       "governedPages": null,
-      "scope": "Reference for the stated limited fact, not approval of an installed system"
+      "scope": "Reference for the stated limited fact, not approval of an installed system",
+      "responseFingerprint": "f126e6e0b9683265dd8cd39936724b16edc0de14c88316c82daee953af040610",
+      "alternateReview": {
+        "method": "Official content accessed through web research",
+        "checkedAt": "2026-12-02",
+        "result": "Official source content available; direct script request blocked with HTTP 403. No numeric product limits derived."
+      }
     }
   ]
 }

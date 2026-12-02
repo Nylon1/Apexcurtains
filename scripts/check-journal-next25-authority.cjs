@@ -1,0 +1,7 @@
+// Runs the existing read-only authority checks through the temporary protected
+// preview session. Access cookies stay in process memory and are origin-scoped.
+const {chromium}=require('playwright'),{spawnSync}=require('node:child_process'),fs=require('node:fs');
+(async()=>{const base=process.env.BASE_URL;if(!base||!process.env.REVIEW_ACCESS_URL)throw Error('Exact preview and temporary access URL required.');const b=await chromium.launch({channel:'chrome',headless:true}),c=await b.newContext(),p=await c.newPage();try{await p.goto(process.env.REVIEW_ACCESS_URL);await p.waitForLoadState('networkidle');const cookies=await c.cookies(base);const bootstrap=`const original=globalThis.fetch;globalThis.fetch=(input,init={})=>{const url=typeof input==='string'?input:input instanceof URL?input.href:input.url;if(new URL(url).origin!==process.env.APEX_TEST_BASE_URL)return original(input,init);const headers=new Headers(init.headers);headers.set('cookie',process.env.APEX_PREVIEW_COOKIE);return original(input,{...init,headers});};`;
+const r=spawnSync(process.execPath,['--import','data:text/javascript,'+encodeURIComponent(bootstrap),'--test','scripts/specialist-guidance-check.mjs'],{env:{...process.env,APEX_TEST_BASE_URL:base,APEX_PREVIEW_COOKIE:cookies.map(c=>c.name+'='+c.value).join('; ')},encoding:'utf8'});
+fs.writeFileSync('docs/journal-next25/authority-check.txt',r.stdout+'\n'+r.stderr);console.log(r.stdout);process.exitCode=r.status||0;
+}finally{await b.close();}})().catch(e=>{console.error(e);process.exitCode=1});
