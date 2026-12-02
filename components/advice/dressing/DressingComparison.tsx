@@ -2,6 +2,7 @@ import type { JournalStory } from "@/lib/journal/content";
 import Image from "next/image";
 import { journalVisuals,type VisualDirection } from "@/lib/journal/visuals";
 import JournalArrangement,{launchGeometryKinds} from "./JournalArrangement";
+import NextJournalArrangement,{nextGeometryKinds} from "./NextJournalArrangement";
 
 function Room({
   kind,
@@ -13,6 +14,7 @@ function Room({
   colour: string;
 }) {
   if(launchGeometryKinds.has(kind))return <JournalArrangement kind={kind} mode={mode} colour={colour}/>;
+  if(nextGeometryKinds.has(kind))return <NextJournalArrangement kind={kind} mode={mode} colour={colour}/>;
   const id = `study-${kind}-${mode}`;
   const tall = kind === "double-height";
   const curve = kind === "curved";
@@ -305,7 +307,7 @@ export default function DressingComparison({ story,visual }: { story: JournalSto
                   <details className="ed-study-schematic">
                     <summary>View the schematic arrangement</summary>
                     <Room
-                      kind={story.windowId}
+                      kind={story.comparisonKind||story.windowId}
                       mode={state.id}
                       colour={story.palette[1].hex}
                     />
@@ -313,7 +315,7 @@ export default function DressingComparison({ story,visual }: { story: JournalSto
                 </>
               ) : (
                 <Room
-                  kind={story.windowId}
+                  kind={story.comparisonKind||story.windowId}
                   mode={state.id}
                   colour={story.palette[1].hex}
                 />

@@ -20,7 +20,7 @@
     "healthcare:check": "tsx scripts/healthcare-catalogue.ts",
     "test:healthcare-routes": "tsx --test scripts/healthcare-routes.test.ts",
     "test:architectural-windows": "tsx --test scripts/architectural-windows.test.ts",
-    "test:journal-website": "tsx --test scripts/journal-website.test.ts",
+    "test:journal-website": "tsx --test scripts/journal-website.test.ts scripts/journal-next25.test.ts",
     "test:architecture": "tsx --test scripts/architectural-curtains.test.ts",
     "seo:crawl": "node scripts/public-seo-audit.mjs",
     "care:handbook": "tsx scripts/export-curtain-care.ts && python scripts/generate-curtain-care-handbook.py"

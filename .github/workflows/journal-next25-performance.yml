@@ -1,0 +1,72 @@
+name: Journal next 25 performance
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "app/**"
+      - "components/**"
+      - "lib/**"
+      - "package*.json"
+      - "scripts/journal-next25*"
+      - "docs/journal-next25/draft-cms-rows.json"
+      - ".github/workflows/journal-next25-performance.yml"
+permissions:
+  contents: read
+jobs:
+  journal-next25-mobile-gate:
+    if: github.head_ref == 'codex/apex-journal-next25'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ci-placeholder-key
+      SUPABASE_SERVICE_ROLE_KEY: ci-placeholder-service-role-key
+      BASELINE_SHA: 582da2c718b62689f3ca48733e100c0fa3f09e63
+      JOURNAL_WEBSITE_PREVIEW: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: baseline
+          ref: 582da2c718b62689f3ca48733e100c0fa3f09e63
+      - uses: actions/checkout@v4
+        with:
+          path: candidate
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build current production code with identical review data mode
+        working-directory: baseline
+        run: npm ci && npm run build
+      - name: Build next 25 review candidate
+        working-directory: candidate
+        run: npm ci && npm run build
+      - name: Prepare pinned benchmark tooling
+        run: |
+          npm install --prefix "$RUNNER_TEMP/lighthouse" --no-package-lock --no-save lighthouse@13.6.0
+          google-chrome --version
+      - name: Start isolated comparison servers
+        run: |
+          (cd baseline && npm run start -- --port 3023) > "$RUNNER_TEMP/baseline.log" 2>&1 &
+          (cd candidate && npm run start -- --port 3024) > "$RUNNER_TEMP/candidate.log" 2>&1 &
+          for port in 3023 3024; do
+            for attempt in {1..30}; do
+              if curl --fail --silent "http://localhost:$port/" > /dev/null; then break; fi
+              sleep 1
+            done
+          done
+      - name: Repeated unchanged mobile target and all new article screening
+        working-directory: candidate
+        env:
+          LIGHTHOUSE_CLI: ${{ runner.temp }}/lighthouse/node_modules/lighthouse/cli/index.js
+          PERFORMANCE_OUTPUT: ${{ runner.temp }}/journal-next25-performance
+          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha }}
+          CHROME_PATH: /usr/bin/google-chrome
+        run: node scripts/journal-next25-performance.mjs
+      - name: Retain every result and full trace
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: journal-next25-performance
+          path: ${{ runner.temp }}/journal-next25-performance
+          retention-days: 30
