@@ -1,0 +1,247 @@
+{
+  "phase": "baseline",
+  "checkedAt": "2026-12-02T22:49:43.044Z",
+  "method": "Supplementary live-URL Lighthouse 13.6.0, unchanged default simulated-mobile settings, fresh Chrome profile per navigation, three sequential runs per route on the same Windows computer. No concurrent local browser/test work. Not physical-device or field data; does not replace the failed GitHub gate.",
+  "rows": [
+    {
+      "route": "/",
+      "repetition": 1,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2300.16,
+      "cls": 0,
+      "tbt": 467.5,
+      "performance": 86,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/curved-window-curtains",
+      "repetition": 1,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2515.02,
+      "cls": 0,
+      "tbt": 305,
+      "performance": 90,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/advice/the-art-of-dressing-architectural-windows",
+      "repetition": 1,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2521.759,
+      "cls": 0,
+      "tbt": 304.5,
+      "performance": 90,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/advice/styling-curtains-for-curved-windows",
+      "repetition": 1,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2527.0744999999997,
+      "cls": 0,
+      "tbt": 292,
+      "performance": 91,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/",
+      "repetition": 2,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2496.325,
+      "cls": 0,
+      "tbt": 640,
+      "performance": 81,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/curved-window-curtains",
+      "repetition": 2,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2488.7664999999997,
+      "cls": 0,
+      "tbt": 286.5,
+      "performance": 91,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/advice/the-art-of-dressing-architectural-windows",
+      "repetition": 2,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2500.075,
+      "cls": 0,
+      "tbt": 210.5,
+      "performance": 93,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/advice/styling-curtains-for-curved-windows",
+      "repetition": 2,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2769.25,
+      "cls": 0,
+      "tbt": 250.5,
+      "performance": 91,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/",
+      "repetition": 3,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2452.449,
+      "cls": 0,
+      "tbt": 141,
+      "performance": 96,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/curved-window-curtains",
+      "repetition": 3,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2502.4985,
+      "cls": 0,
+      "tbt": 404,
+      "performance": 87,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/advice/the-art-of-dressing-architectural-windows",
+      "repetition": 3,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2506.633,
+      "cls": 0,
+      "tbt": 211,
+      "performance": 93,
+      "accessibility": 100,
+      "seo": 100
+    },
+    {
+      "route": "/advice/styling-curtains-for-curved-windows",
+      "repetition": 3,
+      "lighthouse": "13.6.0",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "lcp": 2429.0515,
+      "cls": 0,
+      "tbt": 300,
+      "performance": 91,
+      "accessibility": 100,
+      "seo": 100
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "deployment": "dpl_3T4RSfd6Ng9LwfyMGD1nBnLc7Hjm",
+  "checkedAt": "2026-12-02T23:07:08.382Z",
+  "since": "2026-12-02T22:57:28Z",
+  "levels": [
+    "error",
+    "fatal"
+  ],
+  "groups": [],
+  "result": "No matching error or fatal log groups returned for this deployment in the scanned window."
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "device": "desktop",
+    "article": "AJ-0026",
+    "source": "direct",
+    "shape": "Corner",
+    "key": "152df0ef-ee2f-4571-add4-17bb052ea76d",
+    "allWritesMocked": true
+  },
+  {
+    "device": "desktop",
+    "article": "AJ-0043",
+    "source": "direct",
+    "shape": "Rectangular",
+    "key": "527ca75a-7338-4fdb-ab26-d6a1f7372964",
+    "allWritesMocked": true
+  },
+  {
+    "device": "mobile",
+    "article": "AJ-0026",
+    "source": "direct",
+    "shape": "Corner",
+    "key": "2b35891e-e487-44f5-9413-f9af0a575664",
+    "allWritesMocked": true
+  },
+  {
+    "device": "mobile",
+    "article": "AJ-0043",
+    "source": "direct",
+    "shape": "Rectangular",
+    "key": "cf81f430-483e-4a4c-9380-f3b3d386911b",
+    "allWritesMocked": true
+  }
+]

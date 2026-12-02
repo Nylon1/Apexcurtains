@@ -1,0 +1,38 @@
+{
+  "method": "Supplementary live-URL Lighthouse 13.6.0, unchanged default simulated-mobile settings, fresh Chrome profile per navigation, three sequential runs per route on the same Windows computer. No concurrent local browser/test work. Not physical-device or field data; does not replace the failed GitHub gate.",
+  "originalGate": "Failed GitHub gate remains recorded under the user-authorised release-specific exception. These supplementary samples do not replace it.",
+  "summary": [
+    {
+      "route": "/",
+      "baseline": 2452.449,
+      "released": 2522.161,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100
+    },
+    {
+      "route": "/curved-window-curtains",
+      "baseline": 2502.4985,
+      "released": 2421.2125,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100
+    },
+    {
+      "route": "/advice/the-art-of-dressing-architectural-windows",
+      "baseline": 2506.633,
+      "released": 2495.157,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100
+    },
+    {
+      "route": "/advice/styling-curtains-for-curved-windows",
+      "baseline": 2527.0744999999997,
+      "released": 2539.3035,
+      "clsMax": 0,
+      "accessibilityMin": 100,
+      "seoMin": 100
+    }
+  ]
+}

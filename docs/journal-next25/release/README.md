@@ -1,5 +1,7 @@
 # Publication and recovery
 
+Publication completed and verified on 2 December 2026. See the [production report](production-report.md) and [publication receipt](publication-receipt.json). The transaction below has already run; do not run publication or staging again.
+
 The user authorised live deployment after receiving the completed review, failed LCP results and homepage regression. The exact instruction is recorded in [publication-approval.json](../publication-approval.json). This batch-specific decision does not change the original gate or approve later regressions.
 
 Only the new editions' internal draft marker and pending-review metadata have changed. The reviewed article bodies, photographs and visual arrangements are unchanged. All 25 earlier live encoded payloads retain their exact hashes.

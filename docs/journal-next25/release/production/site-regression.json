@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-02T23:01:21.121Z",
+  "devices": [
+    {
+      "device": "desktop",
+      "homepageOverflow": false,
+      "journalNavigation": true,
+      "journalStories": 50,
+      "galleryProjects": 31,
+      "gallerySearch": true,
+      "motorisedFilterCount": 2,
+      "filmPlaybackSeconds": 0.227,
+      "motionControls": true
+    },
+    {
+      "device": "mobile",
+      "homepageOverflow": false,
+      "journalNavigation": true,
+      "journalStories": 50,
+      "galleryProjects": 31,
+      "gallerySearch": true,
+      "motorisedFilterCount": 2,
+      "filmPlaybackSeconds": 0.2161,
+      "motionControls": true
+    }
+  ],
+  "errors": []
+}

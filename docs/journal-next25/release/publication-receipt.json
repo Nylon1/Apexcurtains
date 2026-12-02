@@ -1,0 +1,206 @@
+{
+  "deployment": "dpl_3T4RSfd6Ng9LwfyMGD1nBnLc7Hjm",
+  "mergeCommit": "dcdeb65bc28ab2f81ac327d2a70f43fcca7c47ad",
+  "published": [
+    {
+      "id": 43,
+      "slug": "styling-curtains-at-a-glazed-corner",
+      "published": true,
+      "content_md5": "9c084c21a543fc00abcae9e2ef1adc9f",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 44,
+      "slug": "dressing-wraparound-glazing-as-a-sequence-of-views",
+      "published": true,
+      "content_md5": "04d80858b32e413ad033b9fa5f6c5c4d",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 45,
+      "slug": "styling-curtains-behind-a-glass-facade",
+      "published": true,
+      "content_md5": "46b46409fcd3f29537b0d8b1f149d809",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 46,
+      "slug": "giving-triple-height-curtains-a-human-scale",
+      "published": true,
+      "content_md5": "9fda3d5959068789b80d00c51bdd3edc",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 47,
+      "slug": "styling-curtains-around-an-atrium",
+      "published": true,
+      "content_md5": "f13f12ffdc31a4e4b1aefaba51253c7f",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 48,
+      "slug": "dressing-stairwell-windows-without-losing-the-light",
+      "published": true,
+      "content_md5": "f8ff8f8ac7d00d082a0d2e0590d5e2f3",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 49,
+      "slug": "styling-curtains-around-gothic-windows-and-historic-detail",
+      "published": true,
+      "content_md5": "965459c746925a653880879d83921cef",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 50,
+      "slug": "styling-curtains-beside-barn-beams-and-glazed-gables",
+      "published": true,
+      "content_md5": "40ab75fc7075908aae7a1c068a7cf989",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 51,
+      "slug": "styling-an-oversized-curtain-as-an-interior-surface",
+      "published": true,
+      "content_md5": "aae0880d73325a9a848991a17699cd05",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 52,
+      "slug": "dressing-large-windows-in-an-everyday-living-room",
+      "published": true,
+      "content_md5": "d6451c96ab891d08fcd91a6cea6584fd",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 53,
+      "slug": "dressing-a-palladian-window-without-losing-its-proportions",
+      "published": true,
+      "content_md5": "e3f04de97c7b648971ae5631acaee3de",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 54,
+      "slug": "styling-curtains-beside-tall-georgian-sash-windows",
+      "published": true,
+      "content_md5": "c322dd1a42ae4343c52435351753c3da",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 55,
+      "slug": "dressing-a-dormer-window-with-curtains",
+      "published": true,
+      "content_md5": "65f7e60d5af59a087880b4c40e34cf84",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 56,
+      "slug": "choosing-curtain-colours-for-a-north-facing-room",
+      "published": true,
+      "content_md5": "692352a510ba27244c4618a8f8da09e6",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 57,
+      "slug": "pairing-warm-white-curtains-with-white-walls",
+      "published": true,
+      "content_md5": "aa709c9f68f2ab37f4058bbdff8f0b8f",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 58,
+      "slug": "pairing-olive-curtains-with-oak-and-natural-timber",
+      "published": true,
+      "content_md5": "bded2703e9f06aa0eddbaf45cb43bc6b",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 59,
+      "slug": "linen-and-linen-look-curtains-choosing-the-finished-effect",
+      "published": true,
+      "content_md5": "124aced26bf3ccd413423d4726ddc9de",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 60,
+      "slug": "choosing-velvet-curtains-for-light-colour-and-folds",
+      "published": true,
+      "content_md5": "56e007b7eca391d7299e6d6db38fcb89",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 61,
+      "slug": "planning-patterned-curtains-across-large-and-shaped-windows",
+      "published": true,
+      "content_md5": "26e87b2cc9e7e9066fc30dfab1ab76a6",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 62,
+      "slug": "softening-concrete-and-stone-interiors-with-curtains",
+      "published": true,
+      "content_md5": "c292a8bf1c3b21618a33efd362b9a021",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 63,
+      "slug": "planning-curtain-privacy-from-daylight-to-evening",
+      "published": true,
+      "content_md5": "35e807cce40a0a9774ea98f069cca87f",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 64,
+      "slug": "styling-curtains-in-an-open-plan-kitchen-living-room",
+      "published": true,
+      "content_md5": "77817ece0726e686b5a5504e457c7e31",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 65,
+      "slug": "reviewing-curtain-samples-in-daylight-and-lamplight",
+      "published": true,
+      "content_md5": "fb08927087b23d30b6b912e83121efd8",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 66,
+      "slug": "choosing-a-curtain-heading-to-relate-to-joinery-and-glazing",
+      "published": true,
+      "content_md5": "d183124f9a93c0508d70220704495267",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    },
+    {
+      "id": 67,
+      "slug": "planning-curtains-around-radiators-vents-and-opening-windows",
+      "published": true,
+      "content_md5": "335de446e0d0d4782857791f8b3c30af",
+      "created_at": "2026-12-02 22:58:13.129968+00",
+      "updated_at": "2026-12-02 22:58:13.129968+00"
+    }
+  ]
+}
