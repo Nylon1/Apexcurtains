@@ -25,8 +25,10 @@ import { createClient } from "@/lib/supabase/server";
 import { cache } from "react";
 import { reconcileProject } from "@/lib/project-editorial";
 import { applyPortfolioStory, mergePortfolioProjects, newPortfolioProjects, portfolio } from "@/lib/portfolio";
+import { getInstallationReview, installationDraftSlug } from "@/lib/installation-case-studies";
 
 export const getGalleryProjectBySlug = cache(async (slug: string) => {
+  if (slug === installationDraftSlug) return getInstallationReview(slug);
   const curated = newPortfolioProjects.find((project) => project.slug === slug);
   if (curated) return curated;
   const supabase = await createClient();

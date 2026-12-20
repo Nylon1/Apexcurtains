@@ -6,6 +6,31 @@ export type ProjectMedia = {
   caption: string;
 };
 
+export type InstallationCaseStudy = {
+  /** Editorial identifier, distinct from a customer's job or order reference. */
+  reference: string;
+  status: "draft" | "approved";
+  seoDescription: string;
+  specifications: {
+    label: string;
+    value: string;
+    evidence: "owner-confirmed" | "project-record" | "photograph";
+  }[];
+  chapters: {
+    id: string;
+    label: string;
+    title: string;
+    paragraphs: string[];
+    /** General coordination guidance must not read as an as-built project claim. */
+    context?: "project" | "coordination";
+  }[];
+  evidenceNote: string;
+  consultationHref: string;
+  reviewer?: { name: string; url?: string };
+  publishedAt?: string;
+  updatedAt?: string;
+};
+
 export type PortfolioStory = {
   title: string;
   label: string;
@@ -19,6 +44,7 @@ export type PortfolioStory = {
   media: ProjectMedia[];
   film?: { src: string; poster: string; description: string };
   services: { href: string; label: string }[];
+  caseStudy?: InstallationCaseStudy;
 };
 
 export type PortfolioEdition = {

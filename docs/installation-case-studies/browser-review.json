@@ -1,0 +1,83 @@
+{
+  "base": "http://localhost:3017",
+  "checkedAt": "2026-12-20T10:01:44.090Z",
+  "pages": [
+    {
+      "device": "desktop",
+      "overflow": false,
+      "broken": [],
+      "axe": [],
+      "specificationRows": 11,
+      "hero": {
+        "top": 190.09375,
+        "width": 701.78125,
+        "height": 874.09375
+      }
+    },
+    {
+      "device": "mobile",
+      "overflow": false,
+      "broken": [],
+      "axe": [],
+      "specificationRows": 11,
+      "hero": {
+        "top": 462.9375,
+        "width": 347.875,
+        "height": 520.015625
+      }
+    },
+    {
+      "device": "smallMobile",
+      "overflow": false,
+      "broken": [],
+      "axe": [],
+      "specificationRows": 11,
+      "hero": {
+        "top": 527.921875,
+        "width": 321.109375,
+        "height": 484.328125
+      }
+    }
+  ],
+  "interactions": [
+    {
+      "device": "desktop",
+      "chapterNavigation": true,
+      "photoDialog": true,
+      "escapeDismissal": true,
+      "consultationPrefill": "Curved or bay / residential",
+      "submittedEnquiries": 0
+    },
+    {
+      "device": "mobile",
+      "chapterNavigation": true,
+      "photoDialog": true,
+      "escapeDismissal": true,
+      "consultationPrefill": "Curved or bay / residential",
+      "submittedEnquiries": 0
+    },
+    {
+      "device": "smallMobile",
+      "chapterNavigation": true,
+      "photoDialog": true,
+      "escapeDismissal": true,
+      "consultationPrefill": "Curved or bay / residential",
+      "submittedEnquiries": 0
+    },
+    {
+      "noJavaScript": true,
+      "chapters": 8,
+      "specificationRows": 11,
+      "enquiryLink": true
+    }
+  ],
+  "errors": [],
+  "sitemap": {
+    "draftExcluded": true,
+    "existingProjectEntries": 31
+  },
+  "legacy": {
+    "originalTwoStrandStory": true,
+    "existingFilmRetained": true
+  }
+}

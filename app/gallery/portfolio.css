@@ -103,6 +103,49 @@
 .portfolio-lightbox img { display: block; width: auto; max-width: 100%; height: auto; max-height: 76dvh; object-fit: contain; margin-inline: auto; }
 .portfolio-lightbox p { text-align: center; font-size: .9375rem; padding-top: .8rem; }
 .portfolio-close { position: absolute; right: .8rem; top: .5rem; min-height: 44px; padding: .5rem; cursor: pointer; }
+.installation-review { font-size: .8125rem; color: var(--studio-muted); padding-block: .75rem; }
+.installation-project .portfolio-project-hero { grid-template-areas: "intro photograph" "actions photograph"; row-gap: 1.5rem; }
+.installation-project .portfolio-project-intro { grid-area: intro; align-self: end; }
+.installation-project .portfolio-photograph-hero { grid-area: photograph; }
+.installation-hero-actions { grid-area: actions; align-self: start; }
+.installation-project h1 { font-size: clamp(2.8rem, 5vw, 5rem); }
+.installation-project .portfolio-story-nav { align-items: center; gap: 1.5rem; }
+.installation-summary { padding-block: 2rem 3rem; border-top: 1px solid var(--studio-rule); }
+.installation-summary .portfolio-lead { max-width: 76ch; margin-top: 1rem; }
+.installation-specification { display: grid; grid-template-columns: .9fr 1.1fr; gap: 3rem; padding-block: 2.5rem 4rem; }
+.installation-specification h2 { font-size: clamp(2rem, 3.5vw, 3.5rem); line-height: 1.1; margin-block: 1rem; }
+.installation-specification > div > p:last-child { font-size: .875rem; color: var(--studio-muted); }
+.installation-specification table { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+.installation-specification caption { text-align: left; padding-bottom: 1rem; color: var(--studio-muted); }
+.installation-specification th,.installation-specification td { text-align: left; vertical-align: top; padding: .8rem .5rem .8rem 0; border-bottom: 1px solid var(--studio-rule); overflow-wrap: anywhere; }
+.installation-specification th { width: 43%; font-weight: 500; }
+.installation-study { display: grid; grid-template-columns: .7fr 1.3fr; gap: 4rem; border-top: 1px solid var(--studio-rule); padding-block: 3rem 4rem; scroll-margin-top: 8rem; }
+.installation-contents { align-self: start; position: sticky; top: 8rem; }
+.installation-contents ol { list-style: decimal-leading-zero; padding-left: 1.7rem; margin-top: 1.5rem; max-width: 25ch; }
+.installation-contents li { border-bottom: 1px solid var(--studio-rule); padding-block: .7rem; }
+.installation-contents a { display: block; padding: .2rem; font-size: .9375rem; }
+.installation-chapters section { padding-bottom: 3rem; margin-bottom: 2.5rem; border-bottom: 1px solid var(--studio-rule); scroll-margin-top: 8rem; }
+.installation-chapters h2 { font-size: clamp(2.1rem, 3.6vw, 3.7rem); line-height: 1.12; margin-block: .8rem 1.5rem; }
+.installation-chapters section > p:not(.portfolio-eyebrow) { max-width: 65ch; margin-top: 1.1rem; line-height: 1.8; }
+.installation-evidence { font-size: .875rem; line-height: 1.7; color: var(--studio-muted); }
+.installation-project a:focus-visible { outline: 3px solid #79613f; outline-offset: 5px; }
+@media (max-width: 850px) {
+  .installation-project .portfolio-project-hero { display: flex; flex-direction: column; align-items: stretch; gap: 1.5rem; padding-bottom: 2rem; }
+  .installation-project .portfolio-project-intro { align-self: stretch; }
+  .installation-project h1 { font-size: clamp(2.5rem, 9vw, 3.8rem); }
+  .installation-project .portfolio-breadcrumb { margin-bottom: 1rem; }
+  .installation-project .portfolio-story-nav { margin-top: 1rem; }
+  .installation-study { grid-template-columns: 1fr; gap: 2rem; }
+  .installation-contents { position: static; }
+  .installation-contents ol { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.5rem; max-width: none; }
+}
+@media (max-width: 650px) {
+  .installation-specification { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 1rem 3rem; }
+  .installation-project .portfolio-story-nav .studio-button { width: 100%; justify-content: center; }
+  .installation-project .portfolio-project-hero { padding-top: 1rem; }
+  .installation-project .portfolio-project-hero .portfolio-lead { font-size: 1rem; line-height: 1.6; }
+  .installation-chapters section { padding-bottom: 2rem; margin-bottom: 2rem; }
+}
 @media (max-width: 1050px) {
   .portfolio-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .portfolio-toolbar { display: block; }
