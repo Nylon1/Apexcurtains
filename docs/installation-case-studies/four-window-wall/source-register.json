@@ -1,7 +1,7 @@
 {
   "reference": "APX-CS-0004",
   "slug": "four-window-curtain-stack-back",
-  "status": "Review draft",
+  "status": "Owner approved publication on 20 December 2026",
   "ownerConfirmations": [
     {
       "text": "This wall was over 10M wide with 4 windows - with wall space inbetween - we used the wall space for the stack back to give maximum exposure to window to keep the visual features of window",
@@ -32,5 +32,5 @@
     "No quantified unobstructed-glass or privacy result",
     "Voiles remain across the glazing; do not describe the photograph as showing bare or completely uncovered windows"
   ],
-  "publication": "Draft only, no publication date and absent from published gallery/sitemap."
+  "publication": "Approved for release through PR #66 after checks. See ../release-66/publication-approval.json. Original draft review evidence is retained as historical evidence."
 }

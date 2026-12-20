@@ -72,7 +72,7 @@
   ],
   "caseStudy": {
     "reference": "APX-CS-0003",
-    "status": "draft",
+    "status": "approved",
     "seoDescription": "Apex measured, made and installed manual wave curtains and voiles for a tall L-shaped bedroom window, combining daytime privacy with the room's décor.",
     "specifications": [
       {
@@ -188,6 +188,7 @@
       }
     ],
     "evidenceNote": "The owner confirms L-shaped glazing over three metres high, wave pleat outer curtains, standard lining, manual operation, a single curtain stack on the side window, separate curtain and voile tracks, the customer brief and Apex's measuring, making and installation scope. One original photograph records the dressed daytime arrangement. Exact curtain drop, track lengths, corner connection, track model, fabric reference, fixing method and installation date are not supplied. APX-CS-0003 is an editorial reference.",
-    "consultationHref": "/architectural-curtain-project-planner?window=corner"
+    "consultationHref": "/architectural-curtain-project-planner?window=corner",
+    "publishedAt": "2026-12-20"
   }
 }

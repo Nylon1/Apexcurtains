@@ -68,7 +68,7 @@
   ],
   "caseStudy": {
     "reference": "APX-CS-0005",
-    "status": "draft",
+    "status": "approved",
     "seoDescription": "Apex made and fitted this two-layer wave curtain treatment with a pelmet box, creating a continuous top line above the tall curtains and voiles.",
     "specifications": [
       {
@@ -175,6 +175,7 @@
       }
     ],
     "evidenceNote": "The owner confirms a separate project, a pelmet box, wave pleat outer curtains, two layers and curtain manufacture and fitting. One original photograph records the room-side appearance. Exact height/drop/width, lining, operation, track configuration, pelmet construction and supply scope, fabric reference, fixing details and installation date are not supplied. Light and thermal considerations are general guidance, not measured project outcomes. APX-CS-0005 is an editorial reference.",
-    "consultationHref": "/architectural-curtain-project-planner"
+    "consultationHref": "/architectural-curtain-project-planner",
+    "publishedAt": "2026-12-20"
   }
 }

@@ -10,6 +10,13 @@ const configuration = {
 }[key];
 if (!configuration) throw new Error('Unknown review study');
 const { slug, specificationRows, challengeId, challengePattern, prefill } = configuration;
+const publication = {
+  'l-shaped': require('../lib/installation-l-shaped-bedroom.json').caseStudy,
+  'four-window': require('../lib/installation-four-window-wall.json').caseStudy,
+  pelmet: require('../lib/installation-pelmet-box.json').caseStudy,
+}[key];
+const published = publication.status === 'approved';
+const projectCount = 36;
 const output = process.env.REVIEW_OUT || `docs/installation-case-studies/${configuration.directory}`;
 const report = { base, checkedAt: new Date().toISOString(), pages: [], errors: [], enquiriesSubmitted: 0 };
 async function settle(page) {
@@ -29,7 +36,12 @@ async function settle(page) {
       await settle(page);
       assert.equal(await page.locator('h1').count(), 1);
       assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), 'https://www.apexcurtains.com/gallery/' + slug);
-      assert.match(await page.locator('meta[name=robots]').getAttribute('content'), /noindex, nofollow/);
+      const robots = await page.evaluate(() => document.querySelector('meta[name=robots]')?.getAttribute('content') || '');
+      if (published) {
+        assert.ok(!/noindex|nofollow/i.test(robots));
+        assert.ok(!/noindex/i.test((await page.request.get(page.url())).headers()['x-robots-tag'] || '') || process.env.PREVIEW_SHARE, 'Production response must remain indexable');
+        assert.equal(await page.locator('.installation-review').count(), 0);
+      } else assert.match(robots, /noindex, nofollow/);
       assert.equal(await page.locator('.installation-specification tbody tr').count(), specificationRows);
       assert.match(await page.locator('#' + challengeId).textContent(), challengePattern);
       if (key === 'four-window') assert.match(await page.locator('#apex-solution').textContent(), /Tiebacks were used to make the gathered curtains neater and more compact/);
@@ -39,7 +51,9 @@ async function settle(page) {
       }
       const graph = (await page.locator('main script[type="application/ld+json"]').allTextContents()).map(JSON.parse).flatMap(s => s['@graph'] || []);
       assert.ok(graph.some(s => s['@type'] === 'Article'));
-      assert.ok(!graph.some(s => s.datePublished || s.dateModified || s.reviewedBy));
+      if (published) assert.ok(graph.some(s => s['@type'] === 'Article' && s.datePublished === publication.publishedAt));
+      else assert.ok(!graph.some(s => s.datePublished || s.dateModified));
+      assert.ok(!graph.some(s => s.reviewedBy));
       assert.ok(graph.some(s => s['@type'] === 'ImageObject'));
       assert.ok(graph.some(s => s['@type'] === 'BreadcrumbList'));
       await page.addScriptTag({ path: require.resolve('axe-core/axe.min.js') });
@@ -62,7 +76,7 @@ async function settle(page) {
       await page.locator('select[name=shape]').waitFor();
       assert.equal(await page.locator('select[name=shape]').isEnabled(), true);
       if (prefill) assert.equal(await page.locator('select[name=shape]').inputValue(), prefill);
-      report.pages.push({ device, ...checked, noindex: true, chapterNavigation: true, photoDialog: true, relatedLinks: true, editableConsultation: true, ...(prefill ? { editableConsultationPrefill: prefill } : {}) });
+      report.pages.push({ device, ...checked, indexablePageMetadata: published, chapterNavigation: true, photoDialog: true, relatedLinks: true, editableConsultation: true, ...(prefill ? { editableConsultationPrefill: prefill } : {}) });
       await context.close();
     }
     const context = await browser.newContext({ javaScriptEnabled: false });
@@ -73,12 +87,12 @@ async function settle(page) {
     assert.equal(await page.locator('.installation-specification tbody tr').count(), specificationRows);
     report.noJavaScript = { chapters: 6, specifications: specificationRows };
     const xml = await (await context.request.get(base + '/sitemap-gallery.xml')).text();
-    assert.equal((xml.match(/<url>/g) || []).length, 33);
-    assert.ok(!xml.includes(slug));
+    assert.equal((xml.match(/<url>/g) || []).length, projectCount);
+    assert.equal(xml.includes(slug), published);
     await page.goto(base + '/gallery');
-    assert.equal(await page.locator('.portfolio-card').count(), 33);
-    assert.equal(await page.locator('a[href="/gallery/' + slug + '"]').count(), 0);
-    report.publicationBoundary = { publishedProjects: 33, draftAbsentFromGalleryAndSitemap: true };
+    assert.equal(await page.locator('.portfolio-card').count(), projectCount);
+    assert.equal(await page.locator('a[href="/gallery/' + slug + '"]').count(), published ? 3 : 0);
+    report.publicationBoundary = { publishedProjects: projectCount, approvedProjectListed: published, unapprovedProjectWithheld: !published };
     await context.close();
     assert.equal(report.errors.length, 0);
   } finally {

@@ -1,0 +1,18 @@
+{
+  "release": "PR #66, APX-CS-0003 to APX-CS-0005",
+  "status": "Publication candidate authorised by owner; remote checks and production verification pending",
+  "checkedAt": "2026-12-20",
+  "localProductionBuild": "passed",
+  "typecheck": "passed during production build",
+  "targetedLint": "passed",
+  "portfolioTests": { "passed": 6, "failed": 0 },
+  "seoChecks": { "passed": 18, "failed": 0 },
+  "sitemapTests": { "passed": 4, "failed": 0 },
+  "browserEvidence": ["l-shaped/browser-review.json", "four-window/browser-review.json", "pelmet/browser-review.json"],
+  "responsiveWidths": [1440, 390, 360],
+  "accessibility": "No main-content WCAG 2 A/AA or WCAG 2.1 AA violations in three pages; opening screenshots visually inspected",
+  "publicInventory": "36 unique projects, comprising 31 original records and five owner-confirmed installation case studies. Three new approved records become public in this release.",
+  "approvalControls": "Synthetic unapproved draft remains inaccessible in production and outside public inventory. No approval bypass or performance gate change.",
+  "baselineTag": "apex-case-studies-pre-release-2026-12-20-r02",
+  "limitations": ["Emulated mobile rather than physical-phone testing", "No enquiry submitted", "No fresh Lighthouse or field-performance claim", "Existing technical source limitations retained"]
+}

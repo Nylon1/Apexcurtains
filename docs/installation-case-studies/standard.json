@@ -1,20 +1,20 @@
 {
   "name": "Apex Architectural Installation Case Study Standard",
   "revision": "R02",
-  "status": "Reference format approved for first publication",
+  "status": "Evidence-led installation case-study standard",
   "programme": {
     "target": 30,
     "priority": "Tall, double-height and oversized installations",
-    "completeReferenceDrafts": 3,
-    "remaining": 28,
-    "approvedForPublication": 2
+    "completeReferenceDrafts": 0,
+    "remaining": 25,
+    "approvedForPublication": 5
   },
   "infrastructure": {
     "library": "/gallery",
     "pagePattern": "/gallery/[existing-project-slug]",
     "reuse": "Expand existing project records in place. A newly supplied installation receives one new record. The Journal remains separate.",
     "database": "No migration or production CMS change",
-    "draft": "Unapproved projects remain development/preview only and outside the published gallery and sitemap. The two owner-confirmed case studies are approved for this release."
+    "draft": "Unapproved projects remain development/preview only and outside the public gallery and sitemap. Five owner-confirmed installations are approved; the three in PR #66 are the current release."
   },
   "editorial": {
     "summaryWords": [

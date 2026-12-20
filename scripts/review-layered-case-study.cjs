@@ -74,13 +74,13 @@ async function settle(page) {
     const collection = await browser.newPage({ viewport: { width: 390, height: 844 } });
     await collection.goto(base + '/gallery');
     await settle(collection);
-    assert.equal(await collection.locator('.portfolio-card').count(), 33);
+    assert.equal(await collection.locator('.portfolio-card').count(), 36);
     await collection.getByRole('button', { name: 'Tall glazing', exact: true }).click();
     assert.equal(await collection.locator('.portfolio-card a[href="/gallery/' + slug + '"]').count(), 3);
     await collection.getByRole('button', { name: 'Layered curtains', exact: true }).click();
     await collection.getByRole('searchbox').fill('Four-metre');
     assert.equal(await collection.locator('.portfolio-card').count(), 1);
-    report.gallery = { allProjects: 33, tallFilter: true, layeredFilter: true, search: true };
+    report.gallery = { allProjects: 36, tallFilter: true, layeredFilter: true, search: true };
     for (const route of ['/', '/advice/the-art-of-dressing-architectural-windows', '/get-curtain-quote', '/architectural-curtain-project-planner']) {
       assert.equal((await collection.goto(base + route)).status(), 200, route);
       assert.equal(await collection.locator('h1').count(), 1, route);

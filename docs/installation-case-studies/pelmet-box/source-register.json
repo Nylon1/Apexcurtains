@@ -1,7 +1,7 @@
 {
   "reference": "APX-CS-0005",
   "slug": "tall-wave-curtains-pelmet-box",
-  "status": "Review draft; no publication authorisation for this installation recorded",
+  "status": "Owner approved publication on 20 December 2026",
   "ownerConfirmations": [
     {
       "text": "Here we used a pelmet box - list benefits of pelmet box",
@@ -45,5 +45,5 @@
     "No copied specifications from the other four installations",
     "No installation or publication date invented"
   ],
-  "publication": "Draft only, excluded from public gallery/sitemap and noindex/nofollow in preview"
+  "publication": "Approved for release through PR #66 after checks. See ../release-66/publication-approval.json. Original draft review evidence is retained as historical evidence."
 }

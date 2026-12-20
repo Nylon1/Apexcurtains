@@ -68,7 +68,7 @@
   ],
   "caseStudy": {
     "reference": "APX-CS-0004",
-    "status": "draft",
+    "status": "approved",
     "seoDescription": "Apex used wall space between four windows for curtain stack-back across a wall over ten metres wide, retaining the windows' visual presence.",
     "specifications": [
       {
@@ -173,6 +173,7 @@
       }
     ],
     "evidenceNote": "The owner confirms this is a separate installation: a wall over ten metres wide, four windows, intervening wall space used for curtain stack-back, tiebacks for neater and more compact stacks, separate manual curtain and voile tracks, and Apex's measuring, making and fitting scope. One supplied photograph records the open outer-curtain arrangement with voiles across the glazing. Curtain drop, window height, heading, lining, fabric reference, exact track layout, fixing details and installation date are not supplied. APX-CS-0004 is an editorial reference.",
-    "consultationHref": "/architectural-curtain-project-planner"
+    "consultationHref": "/architectural-curtain-project-planner",
+    "publishedAt": "2026-12-20"
   }
 }

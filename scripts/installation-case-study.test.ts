@@ -25,16 +25,18 @@ test("the review draft is inaccessible in production and absent from the publish
     delete process.env.VERCEL_ENV;
     assert.equal(getInstallationReview(installationDraftSlug, fixture), null);
     process.env.VERCEL_ENV = "preview";
-    assert.equal(getInstallationReview("tall-l-shaped-bedroom-curtains-and-voiles")?.story?.caseStudy?.status, "draft");
-    assert.equal(getInstallationReview("four-window-curtain-stack-back")?.story?.caseStudy?.status, "draft");
-    assert.equal(getInstallationReview("tall-wave-curtains-pelmet-box")?.story?.caseStudy?.status, "draft");
+    assert.equal(getInstallationReview("tall-l-shaped-bedroom-curtains-and-voiles"), null);
+    assert.equal(getInstallationReview("four-window-curtain-stack-back"), null);
+    assert.equal(getInstallationReview("tall-wave-curtains-pelmet-box"), null);
     assert.equal(getInstallationReview(installationDraftSlug, fixture)?.story?.caseStudy?.status, "draft");
     assert.equal(getInstallationReview("another-project"), null);
     assert.ok(!newPortfolioProjects.some((project) => project.slug === installationDraftSlug));
-    assert.ok(!newPortfolioProjects.some((project) => project.slug === "tall-l-shaped-bedroom-curtains-and-voiles"));
-    assert.ok(!newPortfolioProjects.some((project) => project.slug === "four-window-curtain-stack-back"));
-    assert.ok(!newPortfolioProjects.some((project) => project.slug === "tall-wave-curtains-pelmet-box"));
-    assert.equal(Object.keys(portfolio.projects).length + Object.keys(portfolio.archive).length, 33);
+    for (const slug of ["tall-l-shaped-bedroom-curtains-and-voiles", "four-window-curtain-stack-back", "tall-wave-curtains-pelmet-box"]) {
+      assert.equal(newPortfolioProjects.filter(project => project.slug === slug).length, 1);
+      assert.equal(portfolio.projects[slug].caseStudy?.status, "approved");
+      assert.equal(portfolio.projects[slug].caseStudy?.publishedAt, "2026-12-20");
+    }
+    assert.equal(Object.keys(portfolio.projects).length + Object.keys(portfolio.archive).length, 36);
     assert.equal(newPortfolioProjects.filter(project => project.slug === "tall-curtains-curved-residential-bay").length, 1);
     assert.equal(portfolio.projects["tall-curtains-curved-residential-bay"].caseStudy?.status, "approved");
     assert.equal(newPortfolioProjects.filter(project => project.slug === "tall-layered-curtains-and-voiles").length, 1);
