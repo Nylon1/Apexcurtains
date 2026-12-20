@@ -1,0 +1,36 @@
+{
+  "reference": "APX-CS-0004",
+  "slug": "four-window-curtain-stack-back",
+  "status": "Owner approved publication on 20 December 2026",
+  "ownerConfirmations": [
+    {
+      "text": "This wall was over 10M wide with 4 windows - with wall space inbetween - we used the wall space for the stack back to give maximum exposure to window to keep the visual features of window",
+      "source": "Owner message with original photograph"
+    },
+    {
+      "text": "Separate installation. manual - separate tracks - make measure and fitted",
+      "source": "Owner clarification in this conversation"
+    },
+    {
+      "text": "Using wall space for stackback allowed window to retain its visual presence - utisling this wall space is smart",
+      "source": "Owner explanation of the design decision"
+    },
+    {
+      "text": "Used Tiebacks for neater and smaller stack back",
+      "source": "Owner clarification in this conversation"
+    }
+  ],
+  "photograph": {
+    "attachment": "6F54A806-5B34-46E1-A19F-5BBF8EDC09B9/1-Photo-1.jpg",
+    "derivative": "/projects/portfolio/four-window-wall-curtain-stack-back.webp",
+    "processing": "Orientation and WebP conversion only. No retouching or altered curtain arrangement."
+  },
+  "limits": [
+    "Over ten metres describes the wall width, not a track length or combined glazing width",
+    "No inferred heading, lining, exact curtain drop, window height, supplier, fixing or installation date",
+    "No inferred continuous track or count of individual track runs",
+    "No quantified unobstructed-glass or privacy result",
+    "Voiles remain across the glazing; do not describe the photograph as showing bare or completely uncovered windows"
+  ],
+  "publication": "Approved for release through PR #66 after checks. See ../release-66/publication-approval.json. Original draft review evidence is retained as historical evidence."
+}

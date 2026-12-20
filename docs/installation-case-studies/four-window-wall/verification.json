@@ -1,0 +1,16 @@
+{
+  "caseStudy": "APX-CS-0004",
+  "status": "Review draft; production unchanged",
+  "checkedAt": "2026-12-20",
+  "localProductionBuild": "passed",
+  "typecheck": "passed during production build",
+  "targetedLint": "passed",
+  "portfolioTests": { "passed": 6, "failed": 0 },
+  "browserEvidence": "browser-review.json",
+  "responsiveWidths": [1440, 390, 360],
+  "accessibility": "No automated WCAG 2 A/AA or WCAG 2.1 AA violations in main content. Desktop/mobile openings visually reviewed.",
+  "publicationBoundary": "Both new drafts remain outside the 33-project public inventory and gallery sitemap. Preview noindex/nofollow; no publication date.",
+  "confirmedDesignDecision": "Intervening wall space used for stack-back; tiebacks used for neater, more compact stacks to retain window visual presence.",
+  "limitations": ["Emulated mobile, not physical-phone testing", "No enquiry submitted", "No new Lighthouse or field-performance result claimed", "No exact height/drop, heading, lining or track length supplied"],
+  "scope": "One additional evidence-led draft using existing portfolio components; no production or enquiry delivery changes."
+}

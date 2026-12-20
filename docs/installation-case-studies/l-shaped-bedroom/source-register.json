@@ -1,0 +1,39 @@
+{
+  "reference": "APX-CS-0003",
+  "slug": "tall-l-shaped-bedroom-curtains-and-voiles",
+  "status": "Owner approved publication on 20 December 2026",
+  "ownerConfirmations": [
+    {
+      "text": "L - shaped window - over 3M high Wave pleat - manual - made measure install - customer wanted curtains to suit their deco - but wanted privacy during day - so we went with 2 layers",
+      "source": "Owner reply in this conversation"
+    },
+    {
+      "text": "Standard lining - we used separate tracks to give more control of overall layer appearance",
+      "source": "Owner clarification in this conversation"
+    },
+    {
+      "text": "Challenge - L shaped window- side window single stack",
+      "source": "Owner clarification in this conversation"
+    }
+  ],
+  "photograph": {
+    "attachment": "9E100491-5E93-4364-9C97-66E849C94BC8/1-Photo-1.jpg",
+    "derivative": "/projects/portfolio/tall-l-shaped-bedroom-layers.webp",
+    "processing": "Orientation and WebP conversion only. No retouching, generated imagery or altered curtain configuration.",
+    "observations": [
+      "Bedroom setting",
+      "Outer curtains held back with fabric tiebacks",
+      "Voiles across L-shaped glazing",
+      "Grey-toned appearance under photographed lighting"
+    ]
+  },
+  "limits": [
+    "Over three metres refers to the owner's window-height statement, not a verified finished curtain drop",
+    "Do not infer track continuity around the corner from separate curtain/voile tracks",
+    "No width, lining brand, voile heading, track manufacturer, fixing or installation date inferred",
+    "Privacy is qualified by weave and lighting; no blackout, thermal or acoustic claim",
+    "No inferred customer quotation, satisfaction claim or measured performance result",
+    "A single side-window curtain stack does not establish the side on which it stacks, a voile stacking arrangement or continuous corner operation."
+  ],
+  "publication": "Approved for release through PR #66 after checks. See ../release-66/publication-approval.json. Original draft review evidence is retained as historical evidence."
+}

@@ -1,0 +1,18 @@
+{
+  "authorisation": "Publish live",
+  "source": "Owner instruction in this conversation following review previews for the L-shaped, four-window and pelmet case studies in PR #66",
+  "references": [
+    "APX-CS-0003",
+    "APX-CS-0004",
+    "APX-CS-0005"
+  ],
+  "approvedScope": "Publish the three reviewed installations in PR #66 using their existing confirmed facts and original supplied photographs, after final release checks.",
+  "publicationDate": "2026-12-20",
+  "limits": "Approval does not create missing measurements, track models, lining/operation details, pelmet construction/supply scope, installation dates, measured light/thermal results or a named technical reviewer. Existing source limits remain in force.",
+  "baseline": {
+    "commit": "c6d3f4360a63381061ac2571f13e3ecfcb08c5bd",
+    "deployment": "dpl_AXcXWEP69U4yX6E5roNuCt5Zwkfu",
+    "tag": "apex-case-studies-pre-release-2026-12-20-r02"
+  },
+  "workflow": "Normal protected PR merge after required checks, followed by Git-triggered production deployment and live verification. No database migration or production CMS write."
+}

@@ -1,0 +1,49 @@
+{
+  "reference": "APX-CS-0005",
+  "slug": "tall-wave-curtains-pelmet-box",
+  "status": "Owner approved publication on 20 December 2026",
+  "ownerConfirmations": [
+    {
+      "text": "Here we used a pelmet box - list benefits of pelmet box",
+      "source": "Owner message with photograph"
+    },
+    {
+      "text": "Let's make this the next case study centred around tall windows and using pelmet boxes",
+      "source": "Owner instruction in this conversation; spelling of windows normalised"
+    },
+    {
+      "text": "Separate project - Wave pleat - double layered - make and fitted -",
+      "source": "Owner clarification in this conversation"
+    }
+  ],
+  "photograph": {
+    "attachment": "85B536CA-1C53-42A9-A282-D805528ADE17/1-Photo-1.jpg",
+    "derivative": "/projects/portfolio/tall-wave-curtains-pelmet-box.webp",
+    "processing": "Orientation and WebP conversion only; no retouching or altered arrangement",
+    "observations": [
+      "Rectangular pelmet face across treatment",
+      "Outer curtains gathered back",
+      "White voile across glazing",
+      "Coordinated grey-toned appearance under photographed lighting"
+    ]
+  },
+  "generalReferences": [
+    {
+      "url": "https://www.energymining.sa.gov.au/consumers/energy-advisory-service/heating-your-home",
+      "authority": "Government of South Australia, Energy Advisory Service",
+      "section": "Curtains and pelmets",
+      "checkedOn": "2026-12-20",
+      "supports": "A pelmet closed at the top can reduce convective air movement behind curtains against cold glazing",
+      "limits": "General physical principle only; no statistics, UK energy-cost inference, claim of closed top in this installation or project-specific saving. Source is not a Forest specification or approval."
+    }
+  ],
+  "limits": [
+    "No inferred measurements, lining, operation or track arrangement",
+    "Manufacture and fitting refers to curtains; exact pelmet supply/manufacturing scope not confirmed",
+    "No inferred box frame material, enclosed top, structural fixing or access method",
+    "No blackout, thermal rating, quantified heat loss or bill saving attributed to the project",
+    "No copied specifications from the other four installations",
+    "No installation or publication date invented"
+  ],
+  "publication": "Approved for release through PR #66 after checks. See ../release-66/publication-approval.json. Original draft review evidence is retained as historical evidence."
+}

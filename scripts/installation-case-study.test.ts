@@ -4,6 +4,9 @@ import { existsSync } from "node:fs";
 import sharp from "sharp";
 import approved from "../lib/installation-curved-bay.json";
 import layered from "../lib/installation-layered-windows.json";
+import lShapedBedroom from "../lib/installation-l-shaped-bedroom.json";
+import fourWindowWall from "../lib/installation-four-window-wall.json";
+import pelmetBox from "../lib/installation-pelmet-box.json";
 import type { PortfolioStory } from "../lib/portfolio-types";
 import { getInstallationReview } from "../lib/installation-case-studies";
 import { newPortfolioProjects, portfolio } from "../lib/portfolio";
@@ -16,13 +19,24 @@ test("the review draft is inaccessible in production and absent from the publish
   try {
     Object.assign(process.env, { NODE_ENV: "production", VERCEL_ENV: "production" });
     assert.equal(getInstallationReview(installationDraftSlug, fixture), null);
+    assert.equal(getInstallationReview("tall-l-shaped-bedroom-curtains-and-voiles"), null);
+    assert.equal(getInstallationReview("four-window-curtain-stack-back"), null);
+    assert.equal(getInstallationReview("tall-wave-curtains-pelmet-box"), null);
     delete process.env.VERCEL_ENV;
     assert.equal(getInstallationReview(installationDraftSlug, fixture), null);
     process.env.VERCEL_ENV = "preview";
+    assert.equal(getInstallationReview("tall-l-shaped-bedroom-curtains-and-voiles"), null);
+    assert.equal(getInstallationReview("four-window-curtain-stack-back"), null);
+    assert.equal(getInstallationReview("tall-wave-curtains-pelmet-box"), null);
     assert.equal(getInstallationReview(installationDraftSlug, fixture)?.story?.caseStudy?.status, "draft");
     assert.equal(getInstallationReview("another-project"), null);
     assert.ok(!newPortfolioProjects.some((project) => project.slug === installationDraftSlug));
-    assert.equal(Object.keys(portfolio.projects).length + Object.keys(portfolio.archive).length, 33);
+    for (const slug of ["tall-l-shaped-bedroom-curtains-and-voiles", "four-window-curtain-stack-back", "tall-wave-curtains-pelmet-box"]) {
+      assert.equal(newPortfolioProjects.filter(project => project.slug === slug).length, 1);
+      assert.equal(portfolio.projects[slug].caseStudy?.status, "approved");
+      assert.equal(portfolio.projects[slug].caseStudy?.publishedAt, "2026-12-20");
+    }
+    assert.equal(Object.keys(portfolio.projects).length + Object.keys(portfolio.archive).length, 36);
     assert.equal(newPortfolioProjects.filter(project => project.slug === "tall-curtains-curved-residential-bay").length, 1);
     assert.equal(portfolio.projects["tall-curtains-curved-residential-bay"].caseStudy?.status, "approved");
     assert.equal(newPortfolioProjects.filter(project => project.slug === "tall-layered-curtains-and-voiles").length, 1);
@@ -51,7 +65,7 @@ test("the reference preserves the owner's dimension references and does not inhe
 });
 
 test("the finished photograph and consultation destination resolve to existing assets and routes", async () => {
-  for (const story of [approved, layered]) {
+  for (const story of [approved, layered, lShapedBedroom, fourWindowWall, pelmetBox]) {
     for (const image of story.media) {
       const metadata = await sharp(`public${image.src}`).metadata();
       assert.equal(metadata.width, image.width);
