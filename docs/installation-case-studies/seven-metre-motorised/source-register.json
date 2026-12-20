@@ -1,0 +1,62 @@
+{
+  "reference": "APX-CS-0007",
+  "slug": "seven-metre-layered-motorised-curtains",
+  "status": "Review draft; publication not authorised",
+  "ownerConfirmations": [
+    {
+      "text": "This was a major installation - over 7m high and 5M wide - with automated tracks - double layered - Heavy Curtains - need not only suitable tracks but suitable motor - for this we recommend mains installation as height would make it hard access for recharge or battery replacement- Pencil pleat - standard headers Mitower for installation and a very big table at the workshop",
+      "source": "Owner message with three photographs; spelling normalised for equipment/installation only"
+    },
+    {
+      "text": "7M tall Curtains - main powered - both motorised - standard lining",
+      "source": "Owner clarification in this conversation",
+      "interpretation": "Curtain height around seven metres, both layers motorised, actual mains supply and standard lining confirmed. Initial over-seven description and later seven-metre statement reconciled as approximate scale."
+    }
+  ],
+  "photographs": {
+    "attachments": [
+      "F4EFD2F6-6A6E-40D9-872E-7992515A5F95/1-Photo-1.jpg",
+      "F4EFD2F6-6A6E-40D9-872E-7992515A5F95/2-Photo-2.jpg",
+      "F4EFD2F6-6A6E-40D9-872E-7992515A5F95/3-Photo-3.jpg"
+    ],
+    "selected": [
+      "1-Photo-1.jpg",
+      "2-Photo-2.jpg"
+    ],
+    "selectionReason": "First and second views demonstrate different curtain positions. Third is a similar open view and is retained as supplied source evidence without duplicating it in the layout.",
+    "processing": "Orientation and WebP conversion only; no retouching, generated installation evidence or invented motion",
+    "derivatives": [
+      "/projects/portfolio/seven-metre-motorised-curtains-open.webp",
+      "/projects/portfolio/seven-metre-motorised-curtains-drawn.webp"
+    ]
+  },
+  "accessReferences": [
+    {
+      "url": "https://www.popupproducts.co.uk/product/mitower/",
+      "checked": "2026-12-20",
+      "supports": "Access-tower product family named by owner",
+      "limits": "No exact model, working height, platform height, load, assembly or compliance claim applied to this installation"
+    },
+    {
+      "url": "https://altrex.com/en/scaffolding/mitower-plus-mobile-access-tower/2139",
+      "checked": "2026-12-20",
+      "supports": "Different MiTOWER variants exist; a name alone does not establish the job's access configuration",
+      "limits": "Variant is not claimed as used"
+    }
+  ],
+  "scopeReferences": {
+    "electrical": "Owner's established business responsibility confirmation in this conversation: applicable hardwiring, testing and certification by an appropriately qualified electrician. No project-specific certificate or actual connection method supplied.",
+    "motorisedGuidance": "Use existing /motorised-curtain-systems and professional resources for general selection principles; no manufacturer assumed for this project."
+  },
+  "limits": [
+    "Curtain drop is recorded as approximate seven metres, not an exact surveyed dimension",
+    "Five metres is reported overall width; opening width and track length are not interchanged",
+    "Both layers motorised and mains supply confirmed; independent control, motor count and actual models remain unrecorded",
+    "No inferred measured curtain load, torque, voltage, duty cycle, circuit or fixing detail",
+    "No inferred MiTOWER model, platform height, working setup, crew count, training record or inspection certificate",
+    "No universal claim that mains power eliminates maintenance or is compulsory for all tall curtains",
+    "No tower/workshop photograph, video, before-view, customer quote, location or installation date invented"
+  ],
+  "publication": "Owner authorised publication with the instruction Deploy after the PR #67 review. Approved for the public gallery and sitemap on 20 December 2026. Publication is not an installation date. Technical source limits remain unchanged.",
+  "publicationApproval": "../release-67/publication-approval.json"
+}

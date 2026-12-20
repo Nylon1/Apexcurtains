@@ -19,7 +19,7 @@ export default function ProjectPhotograph({ photo, hero = false }: { photo: Proj
   const [open, setOpen] = useState(false);
   return <figure className={`portfolio-photograph${hero ? " portfolio-photograph-hero" : ""}`}>
     <button type="button" className="portfolio-enlarge" aria-label={`Enlarge photograph: ${photo.caption}`} onClick={() => setOpen(true)}>
-      <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} sizes={hero ? "(max-width: 850px) 90vw, 55vw" : "(max-width: 650px) 90vw, 44vw"} loading={hero ? "eager" : "lazy"} fetchPriority={hero ? "high" : undefined} unoptimized={photo.src.startsWith("http")} />
+      <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} sizes={hero ? "(max-width: 850px) 90vw, 55vw" : "(max-width: 650px) 90vw, 44vw"} loading={hero ? "eager" : "lazy"} fetchPriority={hero ? "high" : undefined} unoptimized={photo.src.startsWith("http")} style={hero && photo.heroFraming ? { aspectRatio: photo.heroFraming.aspectRatio, height: "auto", objectFit: "cover", objectPosition: photo.heroFraming.position } : undefined} />
       <span>Enlarge photograph</span>
     </button>
     <figcaption>{photo.caption}</figcaption>

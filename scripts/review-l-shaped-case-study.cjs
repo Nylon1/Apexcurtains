@@ -7,6 +7,8 @@ const configuration = {
   'l-shaped': { directory: 'l-shaped-bedroom', slug: 'tall-l-shaped-bedroom-curtains-and-voiles', specificationRows: 10, challengeId: 'l-shaped-architecture', challengePattern: /single stack on the side window/, prefill: 'Corner' },
   'four-window': { directory: 'four-window-wall', slug: 'four-window-curtain-stack-back', specificationRows: 8, challengeId: 'architectural-challenge', challengePattern: /wall areas between the windows/ },
   pelmet: { directory: 'pelmet-box', slug: 'tall-wave-curtains-pelmet-box', specificationRows: 5, challengeId: 'architectural-challenge', challengePattern: /defined upper edge/ },
+  'wall-coverage': { directory: 'wall-coverage', slug: 'wide-wall-heavy-pinch-pleat-curtains', specificationRows: 8, challengeId: 'architectural-challenge', challengePattern: /surrounding wall areas/ },
+  'seven-metre': { directory: 'seven-metre-motorised', slug: 'seven-metre-layered-motorised-curtains', specificationRows: 10, challengeId: 'project-scale', challengeLabel: 'The scale of the project', challengePattern: /both motorised and mains powered/ },
 }[key];
 if (!configuration) throw new Error('Unknown review study');
 const { slug, specificationRows, challengeId, challengePattern, prefill } = configuration;
@@ -14,14 +16,17 @@ const publication = {
   'l-shaped': require('../lib/installation-l-shaped-bedroom.json').caseStudy,
   'four-window': require('../lib/installation-four-window-wall.json').caseStudy,
   pelmet: require('../lib/installation-pelmet-box.json').caseStudy,
+  'wall-coverage': require('../lib/installation-wide-wall-curtains.json').caseStudy,
+  'seven-metre': require('../lib/installation-seven-metre-motorised.json').caseStudy,
 }[key];
 const published = publication.status === 'approved';
-const projectCount = 36;
+const projectCount = 38;
 const output = process.env.REVIEW_OUT || `docs/installation-case-studies/${configuration.directory}`;
 const report = { base, checkedAt: new Date().toISOString(), pages: [], errors: [], enquiriesSubmitted: 0 };
 async function settle(page) {
   await page.waitForLoadState('networkidle');
-  await page.evaluate(async () => { await document.fonts.ready; await Promise.all([...document.querySelectorAll('main img')].map(i => i.decode().catch(() => {}))); });
+  // Warm below-fold media for visual/asset checks only, never performance measurements.
+  await page.evaluate(async () => { await document.fonts.ready; const images = [...document.querySelectorAll('main img')]; images.forEach(i => { i.loading = 'eager'; }); await Promise.all(images.map(i => i.decode().catch(() => {}))); });
 }
 (async () => {
   fs.mkdirSync(output + '/screenshots', { recursive: true });
@@ -49,6 +54,15 @@ async function settle(page) {
         assert.equal(await page.locator('#pelmet-benefits .installation-points li').count(), 4);
         assert.match(await page.locator('#performance-context').textContent(), /general construction principle/);
       }
+      if (key === 'wall-coverage') {
+        assert.match(await page.locator('#heading-and-lining').textContent(), /single decorative curtain layer/);
+        assert.match(await page.locator('#forest-cs').textContent(), /Forest CS was used because the curtains were heavy/);
+      }
+      if (key === 'seven-metre') {
+        assert.equal(await page.locator('.portfolio-photograph').count(), 2);
+        assert.match(await page.locator('#mains-power').textContent(), /fitted arrangement is confirmed as mains powered/);
+        assert.match(await page.locator('#high-level-access').textContent(), /exact model, configuration/);
+      }
       const graph = (await page.locator('main script[type="application/ld+json"]').allTextContents()).map(JSON.parse).flatMap(s => s['@graph'] || []);
       assert.ok(graph.some(s => s['@type'] === 'Article'));
       if (published) assert.ok(graph.some(s => s['@type'] === 'Article' && s.datePublished === publication.publishedAt));
@@ -65,12 +79,29 @@ async function settle(page) {
       assert.ok(!checked.overflow && !checked.brokenImages && !checked.axe.length, JSON.stringify(checked));
       await page.screenshot({ path: output + '/screenshots/' + device + '.jpg', type: 'jpeg', quality: 80, fullPage: true });
       await page.screenshot({ path: output + '/screenshots/opening-' + device + '.jpg', type: 'jpeg', quality: 85 });
-      await page.getByRole('navigation', { name: 'In this case study' }).getByRole('link', { name: 'The architectural challenge' }).click();
+      await page.getByRole('navigation', { name: 'In this case study' }).getByRole('link', { name: configuration.challengeLabel || 'The architectural challenge' }).click();
       assert.ok(page.url().endsWith('#' + challengeId));
-      await page.getByRole('button', { name: /^Enlarge photograph:/ }).click();
+      await page.getByRole('button', { name: /^Enlarge photograph:/ }).first().click();
       await page.getByRole('dialog', { name: 'Enlarged project photograph' }).waitFor();
+      if (key === 'wall-coverage') {
+        await page.getByRole('dialog', { name: 'Enlarged project photograph' }).locator('img').evaluate(image => image.decode());
+        const framing = await page.evaluate(() => {
+          const hero = document.querySelector('.portfolio-photograph-hero img').getBoundingClientRect();
+          const full = document.querySelector('.portfolio-lightbox img');
+          return { displayedRatio: hero.width / hero.height, originalRatio: full.naturalWidth / full.naturalHeight, fullCrop: full.style.objectFit };
+        });
+        assert.ok(Math.abs(framing.displayedRatio - 1.6) < 0.02);
+        assert.equal(framing.fullCrop, '');
+        assert.ok(Math.abs(framing.originalRatio - 0.75) < 0.005);
+      }
       await page.keyboard.press('Escape');
       assert.equal(await page.getByRole('dialog').count(), 0);
+      if (key === 'seven-metre') {
+        await page.getByRole('button', { name: /^Enlarge photograph:/ }).nth(1).click();
+        await page.getByRole('dialog', { name: 'Enlarged project photograph' }).waitFor();
+        await page.keyboard.press('Escape');
+        assert.equal(await page.getByRole('dialog').count(), 0);
+      }
       for (const href of await page.locator('.portfolio-guidance-links a').evaluateAll(links => links.map(a => a.getAttribute('href')))) assert.equal((await context.request.get(base + href)).status(), 200, href);
       await page.getByRole('link', { name: 'Discuss a similar project', exact: true }).first().click();
       await page.locator('select[name=shape]').waitFor();
