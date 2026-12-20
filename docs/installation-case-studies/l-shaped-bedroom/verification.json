@@ -1,0 +1,16 @@
+{
+  "caseStudy": "APX-CS-0003",
+  "status": "Review draft; production unchanged",
+  "checkedAt": "2026-12-20",
+  "localProductionBuild": "passed",
+  "typecheck": "passed",
+  "targetedLint": "passed",
+  "portfolioTests": { "passed": 6, "failed": 0 },
+  "seoFoundation": { "passed": 18, "failed": 0 },
+  "browserEvidence": "browser-review.json",
+  "responsiveWidths": [1440, 390, 360],
+  "accessibility": "No automated WCAG 2 A/AA or WCAG 2.1 AA violations in main content. Desktop/mobile openings visually reviewed.",
+  "publicationBoundary": "Draft excluded from the 33-project public inventory and gallery sitemap. Preview uses noindex/nofollow. No publication date, installation date or reviewer invented.",
+  "limitations": ["Emulated mobile, not physical-phone testing", "No enquiry submitted", "No new Lighthouse or field-performance result claimed", "Corner track connection and exact finished curtain drop unconfirmed"],
+  "scope": "One data-driven project draft, original photo derivative and review evidence. Existing page components, design, enquiry delivery and production content unchanged."
+}

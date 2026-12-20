@@ -1,0 +1,49 @@
+{
+  "base": "http://localhost:3017",
+  "checkedAt": "2026-12-20T10:52:33.678Z",
+  "pages": [
+    {
+      "device": "desktop",
+      "overflow": false,
+      "brokenImages": 0,
+      "axe": [],
+      "noindex": true,
+      "chapterNavigation": true,
+      "photoDialog": true,
+      "relatedLinks": true,
+      "editableConsultationPrefill": "Corner"
+    },
+    {
+      "device": "mobile",
+      "overflow": false,
+      "brokenImages": 0,
+      "axe": [],
+      "noindex": true,
+      "chapterNavigation": true,
+      "photoDialog": true,
+      "relatedLinks": true,
+      "editableConsultationPrefill": "Corner"
+    },
+    {
+      "device": "smallMobile",
+      "overflow": false,
+      "brokenImages": 0,
+      "axe": [],
+      "noindex": true,
+      "chapterNavigation": true,
+      "photoDialog": true,
+      "relatedLinks": true,
+      "editableConsultationPrefill": "Corner"
+    }
+  ],
+  "errors": [],
+  "enquiriesSubmitted": 0,
+  "noJavaScript": {
+    "chapters": 6,
+    "specifications": 10
+  },
+  "publicationBoundary": {
+    "publishedProjects": 33,
+    "draftAbsentFromGalleryAndSitemap": true
+  }
+}

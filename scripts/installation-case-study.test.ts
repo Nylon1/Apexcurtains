@@ -4,6 +4,7 @@ import { existsSync } from "node:fs";
 import sharp from "sharp";
 import approved from "../lib/installation-curved-bay.json";
 import layered from "../lib/installation-layered-windows.json";
+import lShapedBedroom from "../lib/installation-l-shaped-bedroom.json";
 import type { PortfolioStory } from "../lib/portfolio-types";
 import { getInstallationReview } from "../lib/installation-case-studies";
 import { newPortfolioProjects, portfolio } from "../lib/portfolio";
@@ -16,12 +17,15 @@ test("the review draft is inaccessible in production and absent from the publish
   try {
     Object.assign(process.env, { NODE_ENV: "production", VERCEL_ENV: "production" });
     assert.equal(getInstallationReview(installationDraftSlug, fixture), null);
+    assert.equal(getInstallationReview("tall-l-shaped-bedroom-curtains-and-voiles"), null);
     delete process.env.VERCEL_ENV;
     assert.equal(getInstallationReview(installationDraftSlug, fixture), null);
     process.env.VERCEL_ENV = "preview";
+    assert.equal(getInstallationReview("tall-l-shaped-bedroom-curtains-and-voiles")?.story?.caseStudy?.status, "draft");
     assert.equal(getInstallationReview(installationDraftSlug, fixture)?.story?.caseStudy?.status, "draft");
     assert.equal(getInstallationReview("another-project"), null);
     assert.ok(!newPortfolioProjects.some((project) => project.slug === installationDraftSlug));
+    assert.ok(!newPortfolioProjects.some((project) => project.slug === "tall-l-shaped-bedroom-curtains-and-voiles"));
     assert.equal(Object.keys(portfolio.projects).length + Object.keys(portfolio.archive).length, 33);
     assert.equal(newPortfolioProjects.filter(project => project.slug === "tall-curtains-curved-residential-bay").length, 1);
     assert.equal(portfolio.projects["tall-curtains-curved-residential-bay"].caseStudy?.status, "approved");
@@ -51,7 +55,7 @@ test("the reference preserves the owner's dimension references and does not inhe
 });
 
 test("the finished photograph and consultation destination resolve to existing assets and routes", async () => {
-  for (const story of [approved, layered]) {
+  for (const story of [approved, layered, lShapedBedroom]) {
     for (const image of story.media) {
       const metadata = await sharp(`public${image.src}`).metadata();
       assert.equal(metadata.width, image.width);
