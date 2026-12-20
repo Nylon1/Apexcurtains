@@ -61,6 +61,9 @@ jobs:
       - name: Sitemap serialization checks
         run: npm run test:sitemap
 
+      - name: Portfolio evidence and unpublished case-study boundaries
+        run: npm run test:portfolio
+
       - name: Healthcare catalogue and private enquiry checks
         run: npm run healthcare:check && npm run test:healthcare
 

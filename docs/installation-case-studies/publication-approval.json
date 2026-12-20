@@ -1,0 +1,19 @@
+{
+  "reference": "APX-CS-0001",
+  "authorisation": "Publish and Add second case study",
+  "source": "Owner instruction in this conversation after reviewing PR #65 and the hosted reference",
+  "approvedScope": "Publish the approved first case study and add the second owner-supplied installation with the subsequently confirmed specifications and requested technical/privacy explanations through the same project portfolio, after checks pass.",
+  "technicalBasis": "The owner confirmed the first project's 3.2-metre curtain drop, five-metre run along the curved tracks, pencil pleat heading, standard lining, manual operation, ceiling fixing, measuring/making/installation scope and customer privacy/smooth-operation requirements.",
+  "limits": "No new supplier model, fixing capacity, fabric composition, measured operating performance or installation date is approved by inference. Do not attach a named reviewer or installation date without a record. The second installation does not inherit the first project's dimensions or specifications.",
+  "baseline": {
+    "commit": "dcdeb65bc28ab2f81ac327d2a70f43fcca7c47ad",
+    "deployment": "dpl_3T4RSfd6Ng9LwfyMGD1nBnLc7Hjm",
+    "tag": "apex-case-study-pre-release-2026-12-20"
+  },
+  "productionData": "No database migration or write is required. The previous production deployment and Git baseline remain available.",
+  "references": [
+    "APX-CS-0001",
+    "APX-CS-0002"
+  ],
+  "secondTechnicalBasis": "Owner confirms 4 m finished drop, over 5 m along tracks, wave pleat outer curtains, standard lining, two separately positioned manual tracks, Apex measure/make/install and the need to account for wave depth so the layers can function without interference."
+}

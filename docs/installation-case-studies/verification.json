@@ -1,0 +1,52 @@
+{
+  "status": "Draft review only",
+  "commands": {
+    "portfolio": "6 tests passed",
+    "sitemap": "4 tests passed",
+    "seo": "18 static checks passed",
+    "typescript": "Passed after route type generation",
+    "eslint": "Targeted files passed",
+    "build": "Next.js 16.4.6 production webpack build passed, 236 static pages generated"
+  },
+  "browser": {
+    "viewports": [
+      {
+        "device": "desktop",
+        "overflow": false,
+        "brokenImages": 0,
+        "automatedMainContentViolations": 0
+      },
+      {
+        "device": "mobile",
+        "overflow": false,
+        "brokenImages": 0,
+        "automatedMainContentViolations": 0
+      },
+      {
+        "device": "smallMobile",
+        "overflow": false,
+        "brokenImages": 0,
+        "automatedMainContentViolations": 0
+      }
+    ],
+    "noJavaScriptContent": true,
+    "consultation": "Curved or bay / residential; no test enquiry sent",
+    "legacyProject": "Original technical/interior sections and video element retained",
+    "sitemap": {
+      "draftExcluded": true,
+      "existingProjectEntries": 31
+    }
+  },
+  "content": {
+    "summaryWords": 96,
+    "bodyWords": 834,
+    "sourcePhotoBytes": 171892,
+    "unconfirmedFactsWithheld": true,
+    "existingPortfolioRecordsChanged": 0
+  },
+  "limitations": [
+    "One finished project photograph only; no before, making, fitting or movement evidence supplied.",
+    "No physical-phone or field-performance claim. No new Lighthouse performance exception requested or granted.",
+    "No production or database change. Review required before publication."
+  ]
+}

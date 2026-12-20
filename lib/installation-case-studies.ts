@@ -1,0 +1,30 @@
+import approvedBay from "@/lib/installation-curved-bay.json";
+import approvedLayered from "@/lib/installation-layered-windows.json";
+import type { Project } from "@/lib/gallery-projects";
+import type { PortfolioStory } from "@/lib/portfolio-types";
+
+const installationStudies: Record<string, PortfolioStory> = {
+  "tall-curtains-curved-residential-bay": approvedBay as PortfolioStory,
+  "tall-layered-curtains-and-voiles": approvedLayered as PortfolioStory,
+};
+
+export const publishedInstallationStudies: Record<string, PortfolioStory> = Object.fromEntries(
+  Object.entries(installationStudies).filter(([, story]) => story.caseStudy?.status === "approved"),
+);
+
+export function isUnpublishedInstallationStudy(slug: string): boolean {
+  return installationStudies[slug]?.caseStudy?.status === "draft";
+}
+
+/** Drafts never join the published portfolio, its filters or its sitemap. */
+export function getInstallationReview(slug: string, studies = installationStudies): Project | null {
+  const reviewEnvironment = process.env.NODE_ENV === "development" || process.env.VERCEL_ENV === "preview";
+  const story = studies[slug];
+  if (!story || story.caseStudy?.status !== "draft" || !reviewEnvironment) return null;
+  return {
+    id: -1001, slug, title: story.title, location: story.label,
+    category: story.category, room: story.room, heading: "", lining: "",
+    image_url: story.media[0].src, summary: story.summary,
+    brief: "", challenge: "", solution: "", result: "", tags: story.themes, story,
+  };
+}
