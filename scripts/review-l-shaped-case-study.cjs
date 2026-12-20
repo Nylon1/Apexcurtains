@@ -2,8 +2,11 @@ const { chromium } = require('playwright');
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const base = process.env.BASE_URL || 'http://localhost:3017';
-const output = process.env.REVIEW_OUT || 'docs/installation-case-studies/l-shaped-bedroom';
-const slug = 'tall-l-shaped-bedroom-curtains-and-voiles';
+const fourWindow = process.env.REVIEW_STUDY === 'four-window';
+const output = process.env.REVIEW_OUT || `docs/installation-case-studies/${fourWindow ? 'four-window-wall' : 'l-shaped-bedroom'}`;
+const slug = fourWindow ? 'four-window-curtain-stack-back' : 'tall-l-shaped-bedroom-curtains-and-voiles';
+const specificationRows = fourWindow ? 8 : 10;
+const challengeId = fourWindow ? 'architectural-challenge' : 'l-shaped-architecture';
 const report = { base, checkedAt: new Date().toISOString(), pages: [], errors: [], enquiriesSubmitted: 0 };
 async function settle(page) {
   await page.waitForLoadState('networkidle');
@@ -23,8 +26,9 @@ async function settle(page) {
       assert.equal(await page.locator('h1').count(), 1);
       assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), 'https://www.apexcurtains.com/gallery/' + slug);
       assert.match(await page.locator('meta[name=robots]').getAttribute('content'), /noindex, nofollow/);
-      assert.equal(await page.locator('.installation-specification tbody tr').count(), 10);
-      assert.match(await page.locator('#l-shaped-architecture').textContent(), /single stack on the side window/);
+      assert.equal(await page.locator('.installation-specification tbody tr').count(), specificationRows);
+      assert.match(await page.locator('#' + challengeId).textContent(), fourWindow ? /wall areas between the windows/ : /single stack on the side window/);
+      if (fourWindow) assert.match(await page.locator('#apex-solution').textContent(), /Tiebacks were used to make the gathered curtains neater and more compact/);
       const graph = (await page.locator('main script[type="application/ld+json"]').allTextContents()).map(JSON.parse).flatMap(s => s['@graph'] || []);
       assert.ok(graph.some(s => s['@type'] === 'Article'));
       assert.ok(!graph.some(s => s.datePublished || s.dateModified || s.reviewedBy));
@@ -40,7 +44,7 @@ async function settle(page) {
       await page.screenshot({ path: output + '/screenshots/' + device + '.jpg', type: 'jpeg', quality: 80, fullPage: true });
       await page.screenshot({ path: output + '/screenshots/opening-' + device + '.jpg', type: 'jpeg', quality: 85 });
       await page.getByRole('navigation', { name: 'In this case study' }).getByRole('link', { name: 'The architectural challenge' }).click();
-      assert.ok(page.url().endsWith('#l-shaped-architecture'));
+      assert.ok(page.url().endsWith('#' + challengeId));
       await page.getByRole('button', { name: /^Enlarge photograph:/ }).click();
       await page.getByRole('dialog', { name: 'Enlarged project photograph' }).waitFor();
       await page.keyboard.press('Escape');
@@ -48,8 +52,9 @@ async function settle(page) {
       for (const href of await page.locator('.portfolio-guidance-links a').evaluateAll(links => links.map(a => a.getAttribute('href')))) assert.equal((await context.request.get(base + href)).status(), 200, href);
       await page.getByRole('link', { name: 'Discuss a similar project', exact: true }).first().click();
       await page.locator('select[name=shape]').waitFor();
-      assert.equal(await page.locator('select[name=shape]').inputValue(), 'Corner');
-      report.pages.push({ device, ...checked, noindex: true, chapterNavigation: true, photoDialog: true, relatedLinks: true, editableConsultationPrefill: 'Corner' });
+      assert.equal(await page.locator('select[name=shape]').isEnabled(), true);
+      if (!fourWindow) assert.equal(await page.locator('select[name=shape]').inputValue(), 'Corner');
+      report.pages.push({ device, ...checked, noindex: true, chapterNavigation: true, photoDialog: true, relatedLinks: true, editableConsultation: true, ...(fourWindow ? {} : { editableConsultationPrefill: 'Corner' }) });
       await context.close();
     }
     const context = await browser.newContext({ javaScriptEnabled: false });
@@ -57,8 +62,8 @@ async function settle(page) {
     if (process.env.PREVIEW_SHARE) await page.goto(base + '/?\u005fvercel_share=' + process.env.PREVIEW_SHARE);
     await page.goto(base + '/gallery/' + slug);
     assert.equal(await page.locator('.installation-chapters section').count(), 6);
-    assert.equal(await page.locator('.installation-specification tbody tr').count(), 10);
-    report.noJavaScript = { chapters: 6, specifications: 10 };
+    assert.equal(await page.locator('.installation-specification tbody tr').count(), specificationRows);
+    report.noJavaScript = { chapters: 6, specifications: specificationRows };
     const xml = await (await context.request.get(base + '/sitemap-gallery.xml')).text();
     assert.equal((xml.match(/<url>/g) || []).length, 33);
     assert.ok(!xml.includes(slug));
