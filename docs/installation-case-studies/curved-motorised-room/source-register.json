@@ -1,7 +1,7 @@
 {
   "reference": "APX-CS-0008",
   "slug": "wide-curved-motorised-pencil-pleat-curtains",
-  "status": "Review draft; publication not authorised",
+  "status": "Owner-approved for publication",
   "ownerConfirmations": [
     {
       "text": "Curved window over 7m wide tracks and 3.5 M tall curtains. Required specialist technical design and planning to ensure tracks followed the shape of the curve. Motorised curtains with strong motor for heavy curtains. With curtains being so big, automation is a good solution otherwise can be very tiresome. Pencil pleat.",
@@ -65,5 +65,6 @@
     "Curtain positions are photographic states, not evidence of motion, commissioning or before/after installation.",
     "No location, exact property identity, installation date, testimonial or reviewer invented."
   ],
-  "publication": "Draft only; noindex/nofollow in preview, excluded from the 38-project gallery and sitemap. No publication date."
+  "publication": "Owner authorised publication with the instruction Publish the case studies - leave the last one for now on 20 December 2026. APX-CS-0008 is approved. APX-CS-0009 remains an internal, unregistered draft. Publication is not an installation date; all existing source limits remain in force.",
+  "publicationApproval": "../release-68/publication-approval.json"
 }

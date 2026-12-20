@@ -52,7 +52,7 @@
   ],
   "caseStudy": {
     "reference": "APX-CS-0008",
-    "status": "draft",
+    "status": "approved",
     "seoDescription": "A curved-window installation with a reported track extent over 7 m, 3.5 m pencil pleat curtains and mains-powered motorisation for heavy fabric.",
     "specifications": [
       {"label": "Window arrangement", "value": "Curved", "evidence": "owner-confirmed"},
@@ -128,6 +128,7 @@
       }
     ],
     "evidenceNote": "Owner-confirmed: curved track planning, reported track extent over seven metres, curtains 3.5 metres tall, pencil pleat, very heavy fabric, motorised mains operation and specialist measuring, fitting and installation. Lining, exact width reference, track/motor models, making scope, control type, support details, location and installation date remain unrecorded. APX-CS-0008 is an editorial reference. Supplied images retain their original framing and embedded credits.",
-    "consultationHref": "/architectural-curtain-project-planner?window=curved"
+    "consultationHref": "/architectural-curtain-project-planner?window=curved",
+    "publishedAt": "2026-12-20"
   }
 }

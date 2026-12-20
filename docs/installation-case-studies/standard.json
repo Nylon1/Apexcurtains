@@ -5,16 +5,16 @@
   "programme": {
     "target": 30,
     "priority": "Tall, double-height and oversized installations",
-    "completeReferenceDrafts": 1,
-    "remaining": 23,
-    "approvedForPublication": 7
+    "completeReferenceDrafts": 0,
+    "remaining": 22,
+    "approvedForPublication": 8
   },
   "infrastructure": {
     "library": "/gallery",
     "pagePattern": "/gallery/[existing-project-slug]",
     "reuse": "Expand existing project records in place. A newly supplied installation receives one new record. The Journal remains separate.",
     "database": "No migration or production CMS change",
-    "draft": "Unapproved projects remain development/preview only and outside the public gallery and sitemap. Seven installations are approved and live. APX-CS-0008 is a new owner-supplied curved motorised installation draft."
+    "draft": "Unapproved projects remain outside the public gallery and sitemap. Eight owner-confirmed installations are approved, with APX-CS-0008 released through PR #68. The latest high-level wave-curtain submission, provisionally APX-CS-0009, remains an internal intake draft, unregistered and unpublished at the owner's request."
   },
   "editorial": {
     "summaryWords": [

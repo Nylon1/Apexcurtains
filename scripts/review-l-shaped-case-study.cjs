@@ -22,7 +22,7 @@ const publication = {
   'curved-motorised': require('../lib/installation-curved-motorised-room.json').caseStudy,
 }[key];
 const published = publication.status === 'approved';
-const projectCount = 38;
+const projectCount = 39;
 const output = process.env.REVIEW_OUT || `docs/installation-case-studies/${configuration.directory}`;
 const report = { base, checkedAt: new Date().toISOString(), pages: [], errors: [], enquiriesSubmitted: 0 };
 async function settle(page) {

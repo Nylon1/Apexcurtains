@@ -31,7 +31,7 @@ test("the review draft is inaccessible in production and absent from the publish
     delete process.env.VERCEL_ENV;
     assert.equal(getInstallationReview(installationDraftSlug, fixture), null);
     process.env.VERCEL_ENV = "preview";
-    assert.equal(getInstallationReview("wide-curved-motorised-pencil-pleat-curtains")?.story?.caseStudy?.status, "draft");
+    assert.equal(getInstallationReview("wide-curved-motorised-pencil-pleat-curtains"), null);
     assert.equal(getInstallationReview("wide-wall-heavy-pinch-pleat-curtains"), null);
     assert.equal(getInstallationReview("seven-metre-layered-motorised-curtains"), null);
     assert.equal(getInstallationReview("tall-l-shaped-bedroom-curtains-and-voiles"), null);
@@ -40,13 +40,13 @@ test("the review draft is inaccessible in production and absent from the publish
     assert.equal(getInstallationReview(installationDraftSlug, fixture)?.story?.caseStudy?.status, "draft");
     assert.equal(getInstallationReview("another-project"), null);
     assert.ok(!newPortfolioProjects.some((project) => project.slug === installationDraftSlug));
-    assert.ok(!newPortfolioProjects.some((project) => project.slug === "wide-curved-motorised-pencil-pleat-curtains"));
-    for (const slug of ["tall-l-shaped-bedroom-curtains-and-voiles", "four-window-curtain-stack-back", "tall-wave-curtains-pelmet-box", "wide-wall-heavy-pinch-pleat-curtains", "seven-metre-layered-motorised-curtains"]) {
+    for (const slug of ["tall-l-shaped-bedroom-curtains-and-voiles", "four-window-curtain-stack-back", "tall-wave-curtains-pelmet-box", "wide-wall-heavy-pinch-pleat-curtains", "seven-metre-layered-motorised-curtains", "wide-curved-motorised-pencil-pleat-curtains"]) {
       assert.equal(newPortfolioProjects.filter(project => project.slug === slug).length, 1);
       assert.equal(portfolio.projects[slug].caseStudy?.status, "approved");
       assert.equal(portfolio.projects[slug].caseStudy?.publishedAt, "2026-12-20");
     }
-    assert.equal(Object.keys(portfolio.projects).length + Object.keys(portfolio.archive).length, 38);
+    assert.equal(Object.keys(portfolio.projects).length + Object.keys(portfolio.archive).length, 39);
+    assert.ok(!Object.values(portfolio.projects).some(story => story.caseStudy?.reference === "APX-CS-0009"), "The latest wave-curtain intake remains unpublished");
     assert.equal(newPortfolioProjects.filter(project => project.slug === "tall-curtains-curved-residential-bay").length, 1);
     assert.equal(portfolio.projects["tall-curtains-curved-residential-bay"].caseStudy?.status, "approved");
     assert.equal(newPortfolioProjects.filter(project => project.slug === "tall-layered-curtains-and-voiles").length, 1);
