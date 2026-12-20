@@ -1,0 +1,202 @@
+{
+  "title": "Seven-metre layered curtains with mains-powered automation",
+  "label": "Private high-level installation",
+  "summary": "This large curtain installation combines two motorised layers with a reported curtain height of around seven metres and an overall width of five metres. The heavy outer curtains have a pencil pleat heading and standard lining. Both layers are mains powered, with the power strategy chosen to avoid difficult routine access for charging or battery replacement at height. The owner identifies MiTOWER access equipment for installation and a very large workshop table for making. Two selected photographs record the tall glazed elevation with different curtain positions, connecting the scale of the room with the practical demands of manufacture, track and motor selection, fitting and future maintenance.",
+  "category": "High-level motorised layered curtains",
+  "room": "Tall glazed interior",
+  "themes": [
+    "Tall glazing",
+    "Layered curtains",
+    "Motorised",
+    "Installation"
+  ],
+  "technical": {
+    "title": "Plan the fabric, drive and access together",
+    "text": "Curtains approximately seven metres tall, two mains-powered motorised layers, pencil pleat outer curtains and standard lining."
+  },
+  "interior": {
+    "title": "Continuous folds across a tall interior",
+    "text": "The supplied views show different curtain positions beside an upper-level balustrade, retaining the full height of the treatment in the photographic record."
+  },
+  "facts": [
+    {
+      "label": "Reported curtain height",
+      "value": "Approximately 7 metres"
+    },
+    {
+      "label": "Operation",
+      "value": "Both layers motorised"
+    },
+    {
+      "label": "Power",
+      "value": "Mains powered"
+    }
+  ],
+  "media": [
+    {
+      "src": "/projects/portfolio/seven-metre-motorised-curtains-open.webp",
+      "width": 719,
+      "height": 1280,
+      "alt": "Two-layer full-height curtains across tall glazing beside an upper-level balustrade, with central glazing visible",
+      "caption": "A supplied view of the tall curtain arrangement with central glazing visible. The image is a photograph, not a record of the drive specifications or access-tower setup."
+    },
+    {
+      "src": "/projects/portfolio/seven-metre-motorised-curtains-drawn.webp",
+      "width": 648,
+      "height": 1281,
+      "alt": "A second supplied view of the same tall interior with fabric drawn across the large glazed opening",
+      "caption": "The second view records fabric across the opening. These are different photographed curtain positions, rather than a before-and-after installation sequence."
+    }
+  ],
+  "services": [
+    {
+      "href": "/tall-window-curtains",
+      "label": "Tall and double-height curtains"
+    },
+    {
+      "href": "/motorised-curtain-systems",
+      "label": "Motorised curtain systems"
+    },
+    {
+      "href": "/high-level-curtain-installation",
+      "label": "High-level curtain installation"
+    },
+    {
+      "href": "/oversized-curtain-manufacturing",
+      "label": "Specialist curtain manufacturing"
+    },
+    {
+      "href": "/curtain-headings",
+      "label": "Pencil pleat and other headings"
+    },
+    {
+      "href": "/professionals/specifier-resources",
+      "label": "Technical coordination resources"
+    },
+    {
+      "href": "/services/measure-consultation",
+      "label": "Survey and consultation"
+    }
+  ],
+  "caseStudy": {
+    "reference": "APX-CS-0007",
+    "status": "draft",
+    "seoDescription": "Approximately seven-metre pencil pleat curtains with two mains-powered motorised layers, standard lining, workshop handling and specialist high-level installation.",
+    "specifications": [
+      {
+        "label": "Reported curtain height",
+        "value": "Approximately 7 metres",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Reported overall width",
+        "value": "5 metres; exact opening-versus-track reference not supplied",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Curtain arrangement",
+        "value": "Two fabric layers",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Heading",
+        "value": "Pencil pleat",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Outer curtain lining",
+        "value": "Standard lining",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Curtain weight description",
+        "value": "Heavy curtains; measured weight not supplied",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Operation",
+        "value": "Both layers motorised",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Power supply",
+        "value": "Mains powered",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Installation access equipment",
+        "value": "MiTOWER named by owner; exact model/setup not supplied",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Workshop provision",
+        "value": "Very large worktable used for making",
+        "evidence": "owner-confirmed"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "project-scale",
+        "label": "The scale of the project",
+        "title": "A curtain installation measured at room scale",
+        "paragraphs": [
+          "The owner describes this as a major installation, initially reporting a height over seven metres and subsequently confirming curtains around seven metres tall. The reported overall width is five metres. These figures establish the scale of the treatment; the width has not been separately identified as the clear opening or the track run.",
+          "The arrangement has two fabric layers, both motorised and mains powered. The outer curtains are described as heavy, with a pencil pleat heading and standard lining. Those choices connect the interior appearance with the practical specification: a large amount of fabric must be made, handled, supported and moved as a complete system.",
+          "The photographs also show the curtain treatment in relation to an upper-level balustrade and the seating below. They provide visual context for its height without being used to derive dimensions or engineering specifications."
+        ]
+      },
+      {
+        "id": "workshop-making",
+        "label": "Workshop manufacture",
+        "title": "The worktable was part of the preparation",
+        "paragraphs": [
+          "The owner specifically notes the very large table used at the workshop. That is an important practical detail for curtains of this scale: the fabric needs an appropriate working area during making and handling, rather than being considered only as a finished item at the window.",
+          "The recorded heading is pencil pleat and the lining is standard. No fabric reference, fullness ratio, individual panel weight or seam layout has been supplied. The case study therefore records the confirmed construction choices without adding an invented cutting plan or manufacturing sequence.",
+          "For comparable large curtains, planning should allow for the fabric and lining to be supported while being laid out, worked on and moved through the workshop. Finished drop, hems, heading position and the complete lined curtain's behaviour need to be coordinated before installation. These are transferable making considerations, rather than a claim about unrecorded checks on this job."
+        ]
+      },
+      {
+        "id": "track-and-motor",
+        "label": "Track and motor selection",
+        "title": "A suitable track also needs a suitable drive",
+        "paragraphs": [
+          "The owner's central technical point is that heavy curtains need an appropriate motor as well as an appropriate track. The two elements have different roles within the same arrangement: the track and fittings support the curtain and define its travel, while the motor must operate the specified curtain through that route.",
+          "At this scale, selection should consider the complete moving curtain, including its lining, together with the selected carriers, route geometry and the manufacturer's limits for that configuration. A track's published loading figure cannot, by itself, establish that a particular motor or complete installation is suitable.",
+          "Both layers are confirmed as motorised, but the track manufacturer, motor model, actual curtain weight and control arrangement have not been supplied. No Forest or other drive is named by inference, and no motor rating, unsupported span, fixing capacity or performance figure is assigned to this installation."
+        ]
+      },
+      {
+        "id": "mains-power",
+        "label": "Power and everyday operation",
+        "title": "Mains power to avoid routine battery access at height",
+        "paragraphs": [
+          "The fitted arrangement is confirmed as mains powered. The owner recommends this approach for the installation's scale because routine access for recharging or replacing batteries would be difficult at the curtain height. This makes the power strategy part of the long-term use of the curtains, as well as an installation decision.",
+          "Mains power does not remove the need for future professional access. Motors, tracks, carriers, controls and the curtains themselves may still need inspection, adjustment, removal or servicing. A similar project should therefore retain a practical maintenance route after the room is complete.",
+          "The exact electrical connection and controls on this installation have not been recorded. Where electrical hardwiring is required, Apex's established process uses an appropriately qualified electrician, including applicable testing and certification. No voltage, cable route, connection detail or project-specific electrical certificate is inferred here."
+        ]
+      },
+      {
+        "id": "high-level-access",
+        "label": "High-level installation",
+        "title": "Access planned around the actual work position",
+        "paragraphs": [
+          "MiTOWER access equipment is identified by the owner as part of the installation. Its exact model, configuration, base position and working level have not been supplied. The curtain height is not treated as a specification for the tower's platform or rated reach.",
+          "For comparable work, the access solution needs to be selected for the actual working position, site conditions, equipment instructions and loads involved. Space for the tower and handling the curtains should be considered alongside the room's glazing, finishes, furniture and circulation routes.",
+          "The supplied photographs do not show the tower setup or workshop table. They are not used to invent an access photograph, crew size, assembly method or installation sequence. Customers should leave high-level curtain removal, rehanging and servicing to appropriately equipped professionals."
+        ]
+      },
+      {
+        "id": "interior-and-evidence",
+        "label": "The photographed result",
+        "title": "Different arrangements across the same tall elevation",
+        "paragraphs": [
+          "One selected photograph shows central glazing visible between the curtain areas, with a lighter layer present across parts of the elevation. Another shows fabric drawn across the opening. Together they record different positions of the treatment within the same room, rather than an original-window and completed-installation comparison.",
+          "The long fabric surfaces relate the high heading line to the floor, while the upper-level balustrade makes the room's vertical organisation visible. Warm lighting at the top changes how the fabric appears in the photographs, so no precise colour or fibre composition is assigned from the images.",
+          "The case illustrates why manufacture, track and motor selection, power and access need to be considered together for very tall curtains. The photographs document the appearance; the owner confirmations establish the recorded specification. A video, measured operating test or commissioning record has not been supplied."
+        ]
+      }
+    ],
+    "evidenceNote": "The owner confirms curtains around seven metres tall, a reported overall width of five metres, heavy curtains, pencil pleat heading, standard lining, two motorised layers, mains power, MiTOWER installation access equipment and a very large workshop table. Exact width reference, track/motor models, curtain weights, tower configuration, electrical connection, controls, property identity and installation date remain unrecorded. No product load or access rating is inferred. APX-CS-0007 is an editorial reference.",
+    "consultationHref": "/architectural-curtain-project-planner"
+  }
+}

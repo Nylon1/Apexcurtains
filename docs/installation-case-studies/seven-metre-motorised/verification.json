@@ -1,0 +1,16 @@
+{
+  "caseStudy": "APX-CS-0007",
+  "status": "Review draft; production unchanged",
+  "checkedAt": "2026-12-20",
+  "localProductionBuild": "passed",
+  "typecheck": "passed during production build",
+  "targetedLint": "passed",
+  "portfolioTests": { "passed": 6, "failed": 0 },
+  "responsiveWidths": [1440, 390, 360],
+  "browserEvidence": "browser-review.json",
+  "accessibility": "No main-content WCAG 2 A/AA or WCAG 2.1 AA violations; desktop/mobile openings visually reviewed",
+  "media": "Two original supplied views, with both enlargement dialogs and Escape dismissal checked; no invented motion/video or before-after sequence",
+  "publicationBoundary": "Both case studies 6 and 7 remain draft, outside the 36-project public gallery/sitemap and noindex/nofollow in preview",
+  "technicalBoundary": "Approximate seven-metre curtain height, reported five-metre overall width, both layers motorised, mains power and standard lining are owner-confirmed. Actual track/motor models, electrical connection and MiTOWER setup remain unrecorded.",
+  "limitations": ["Emulated mobile, not physical-phone testing", "No enquiry submitted", "No new Lighthouse or field-performance result", "No motor load, voltage, access rating or commissioning result inferred"]
+}
