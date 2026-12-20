@@ -5,16 +5,16 @@
   "programme": {
     "target": 30,
     "priority": "Tall, double-height and oversized installations",
-    "completeReferenceDrafts": 2,
-    "remaining": 25,
-    "approvedForPublication": 5
+    "completeReferenceDrafts": 0,
+    "remaining": 23,
+    "approvedForPublication": 7
   },
   "infrastructure": {
     "library": "/gallery",
     "pagePattern": "/gallery/[existing-project-slug]",
     "reuse": "Expand existing project records in place. A newly supplied installation receives one new record. The Journal remains separate.",
     "database": "No migration or production CMS change",
-    "draft": "Unapproved projects remain development/preview only and outside the public gallery and sitemap. Five owner-confirmed installations are approved; the three in PR #66 are the current release."
+    "draft": "Unapproved projects remain development/preview only and outside the public gallery and sitemap. Seven owner-confirmed installations are approved; the two in PR #67 are the current release."
   },
   "editorial": {
     "summaryWords": [

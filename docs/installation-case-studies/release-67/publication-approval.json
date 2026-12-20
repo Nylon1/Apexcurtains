@@ -1,0 +1,17 @@
+{
+  "authorisation": "Deploy",
+  "source": "Owner instruction in this conversation after the seven-metre preview and PR #67 were presented for review.",
+  "references": [
+    "APX-CS-0006",
+    "APX-CS-0007"
+  ],
+  "approvedScope": "Publish the two reviewed case studies in PR #67 using owner-confirmed facts and original supplied photographs after final release checks.",
+  "publicationDate": "2026-12-20",
+  "limits": "Does not create missing track/motor models, measured weights, fixing details, access equipment configuration, installation dates, electrical records, manufacturing scope or named technical reviewers. Existing source limits remain in force.",
+  "baseline": {
+    "commit": "9c4992abdf0d0f89e8e4c66a196a5221d9363a52",
+    "deployment": "dpl_61vhqGWH85w4RA3GrH8ffbB55DZv",
+    "tag": "apex-case-studies-pre-release-2026-12-20-r03"
+  },
+  "workflow": "Protected exact-head PR merge following required checks, Git-triggered production deployment and live verification. No database migration or production CMS write."
+}

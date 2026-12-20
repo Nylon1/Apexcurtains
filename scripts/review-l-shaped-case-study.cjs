@@ -20,7 +20,7 @@ const publication = {
   'seven-metre': require('../lib/installation-seven-metre-motorised.json').caseStudy,
 }[key];
 const published = publication.status === 'approved';
-const projectCount = 36;
+const projectCount = 38;
 const output = process.env.REVIEW_OUT || `docs/installation-case-studies/${configuration.directory}`;
 const report = { base, checkedAt: new Date().toISOString(), pages: [], errors: [], enquiriesSubmitted: 0 };
 async function settle(page) {

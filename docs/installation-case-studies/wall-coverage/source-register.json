@@ -62,5 +62,6 @@
     "No inferred exact curtain drop, country/town, fabric identity, fullness, fixings or installation date",
     "No thermal, acoustic, blackout, privacy or energy-saving outcome invented"
   ],
-  "publication": "Draft only, no publication date, noindex/nofollow in preview and excluded from the 36-project public inventory and sitemap"
+  "publication": "Owner authorised publication with the instruction Deploy after the PR #67 review. Approved for the public gallery and sitemap on 20 December 2026. Publication is not an installation date. Technical source limits remain unchanged.",
+  "publicationApproval": "../release-67/publication-approval.json"
 }

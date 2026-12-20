@@ -71,7 +71,7 @@
   ],
   "caseStudy": {
     "reference": "APX-CS-0006",
-    "status": "draft",
+    "status": "approved",
     "seoDescription": "Heavy double pinch pleat curtains with standard lining on a manual Forest CS track, extending across empty wall areas beside glazed doors.",
     "specifications": [
       {
@@ -177,6 +177,7 @@
       }
     ],
     "evidenceNote": "The owner confirms the wall-coverage purpose, single curtain layer, double pinch pleat heading, standard lining, manual operation, heavy curtains, Forest CS selection and a track extent over six metres wide. One original photograph records the open arrangement. Exact drop/height, fabric weight, fullness, fixing details, carrier/joint configuration, manufacturing and measuring scope, location and installation date are not supplied. A separate-property identity is not assumed. APX-CS-0006 is an editorial reference.",
-    "consultationHref": "/architectural-curtain-project-planner"
+    "consultationHref": "/architectural-curtain-project-planner",
+    "publishedAt": "2026-12-20"
   }
 }

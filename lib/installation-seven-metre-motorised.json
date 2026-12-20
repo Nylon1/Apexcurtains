@@ -80,7 +80,7 @@
   ],
   "caseStudy": {
     "reference": "APX-CS-0007",
-    "status": "draft",
+    "status": "approved",
     "seoDescription": "Approximately seven-metre pencil pleat curtains with two mains-powered motorised layers, standard lining, workshop handling and specialist high-level installation.",
     "specifications": [
       {
@@ -197,6 +197,7 @@
       }
     ],
     "evidenceNote": "The owner confirms curtains around seven metres tall, a reported overall width of five metres, heavy curtains, pencil pleat heading, standard lining, two motorised layers, mains power, MiTOWER installation access equipment and a very large workshop table. Exact width reference, track/motor models, curtain weights, tower configuration, electrical connection, controls, property identity and installation date remain unrecorded. No product load or access rating is inferred. APX-CS-0007 is an editorial reference.",
-    "consultationHref": "/architectural-curtain-project-planner"
+    "consultationHref": "/architectural-curtain-project-planner",
+    "publishedAt": "2026-12-20"
   }
 }
