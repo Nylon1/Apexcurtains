@@ -1,0 +1,17 @@
+{
+  "caseStudy": "APX-CS-0005",
+  "status": "Review draft; production unchanged",
+  "checkedAt": "2026-12-20",
+  "localProductionBuild": "passed",
+  "typecheck": "passed during production build",
+  "targetedLint": "passed",
+  "portfolioTests": { "passed": 6, "failed": 0 },
+  "browserEvidence": "browser-review.json",
+  "responsiveWidths": [1440, 390, 360],
+  "accessibility": "No automated WCAG 2 A/AA or WCAG 2.1 AA violations in main content. Desktop/mobile openings visually reviewed.",
+  "regression": "Existing L-shaped and four-window drafts rechecked with the shared review harness; both pass desktop/mobile, media, related-link, consultation and draft-boundary checks.",
+  "publicationBoundary": "All three drafts remain outside the 33-project public inventory and gallery sitemap. Preview noindex/nofollow; no publication or installation date invented.",
+  "sourceBoundary": "Visible pelmet benefits are distinguished from general light and thermal principles. Closed-top construction and measured performance are not claimed for the project.",
+  "limitations": ["Emulated mobile, not physical-phone testing", "No enquiry submitted", "No new Lighthouse or field-performance result claimed", "Dimensions, lining, operation, track configuration and exact pelmet supply/construction scope unconfirmed"],
+  "scope": "One source-backed project draft and original photo derivative using existing presentation; no production or enquiry delivery changes."
+}

@@ -2,11 +2,15 @@ const { chromium } = require('playwright');
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const base = process.env.BASE_URL || 'http://localhost:3017';
-const fourWindow = process.env.REVIEW_STUDY === 'four-window';
-const output = process.env.REVIEW_OUT || `docs/installation-case-studies/${fourWindow ? 'four-window-wall' : 'l-shaped-bedroom'}`;
-const slug = fourWindow ? 'four-window-curtain-stack-back' : 'tall-l-shaped-bedroom-curtains-and-voiles';
-const specificationRows = fourWindow ? 8 : 10;
-const challengeId = fourWindow ? 'architectural-challenge' : 'l-shaped-architecture';
+const key = process.env.REVIEW_STUDY || 'l-shaped';
+const configuration = {
+  'l-shaped': { directory: 'l-shaped-bedroom', slug: 'tall-l-shaped-bedroom-curtains-and-voiles', specificationRows: 10, challengeId: 'l-shaped-architecture', challengePattern: /single stack on the side window/, prefill: 'Corner' },
+  'four-window': { directory: 'four-window-wall', slug: 'four-window-curtain-stack-back', specificationRows: 8, challengeId: 'architectural-challenge', challengePattern: /wall areas between the windows/ },
+  pelmet: { directory: 'pelmet-box', slug: 'tall-wave-curtains-pelmet-box', specificationRows: 5, challengeId: 'architectural-challenge', challengePattern: /defined upper edge/ },
+}[key];
+if (!configuration) throw new Error('Unknown review study');
+const { slug, specificationRows, challengeId, challengePattern, prefill } = configuration;
+const output = process.env.REVIEW_OUT || `docs/installation-case-studies/${configuration.directory}`;
 const report = { base, checkedAt: new Date().toISOString(), pages: [], errors: [], enquiriesSubmitted: 0 };
 async function settle(page) {
   await page.waitForLoadState('networkidle');
@@ -27,8 +31,12 @@ async function settle(page) {
       assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), 'https://www.apexcurtains.com/gallery/' + slug);
       assert.match(await page.locator('meta[name=robots]').getAttribute('content'), /noindex, nofollow/);
       assert.equal(await page.locator('.installation-specification tbody tr').count(), specificationRows);
-      assert.match(await page.locator('#' + challengeId).textContent(), fourWindow ? /wall areas between the windows/ : /single stack on the side window/);
-      if (fourWindow) assert.match(await page.locator('#apex-solution').textContent(), /Tiebacks were used to make the gathered curtains neater and more compact/);
+      assert.match(await page.locator('#' + challengeId).textContent(), challengePattern);
+      if (key === 'four-window') assert.match(await page.locator('#apex-solution').textContent(), /Tiebacks were used to make the gathered curtains neater and more compact/);
+      if (key === 'pelmet') {
+        assert.equal(await page.locator('#pelmet-benefits .installation-points li').count(), 4);
+        assert.match(await page.locator('#performance-context').textContent(), /general construction principle/);
+      }
       const graph = (await page.locator('main script[type="application/ld+json"]').allTextContents()).map(JSON.parse).flatMap(s => s['@graph'] || []);
       assert.ok(graph.some(s => s['@type'] === 'Article'));
       assert.ok(!graph.some(s => s.datePublished || s.dateModified || s.reviewedBy));
@@ -53,8 +61,8 @@ async function settle(page) {
       await page.getByRole('link', { name: 'Discuss a similar project', exact: true }).first().click();
       await page.locator('select[name=shape]').waitFor();
       assert.equal(await page.locator('select[name=shape]').isEnabled(), true);
-      if (!fourWindow) assert.equal(await page.locator('select[name=shape]').inputValue(), 'Corner');
-      report.pages.push({ device, ...checked, noindex: true, chapterNavigation: true, photoDialog: true, relatedLinks: true, editableConsultation: true, ...(fourWindow ? {} : { editableConsultationPrefill: 'Corner' }) });
+      if (prefill) assert.equal(await page.locator('select[name=shape]').inputValue(), prefill);
+      report.pages.push({ device, ...checked, noindex: true, chapterNavigation: true, photoDialog: true, relatedLinks: true, editableConsultation: true, ...(prefill ? { editableConsultationPrefill: prefill } : {}) });
       await context.close();
     }
     const context = await browser.newContext({ javaScriptEnabled: false });
