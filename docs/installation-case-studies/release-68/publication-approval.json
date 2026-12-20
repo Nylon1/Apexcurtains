@@ -1,0 +1,17 @@
+{
+  "authorisation": "Publish the case studies - leave the last one for now",
+  "source": "Owner instruction in this conversation after review of the curved-window case study in PR #68 and the latest internal wave-curtain draft.",
+  "references": [
+    "APX-CS-0008"
+  ],
+  "approvedScope": "Publish the reviewed curved motorised pencil pleat case study in PR #68. The previous seven approved case studies remain live.",
+  "excluded": "The latest over-seven-metre wave curtain and voile submission, provisionally APX-CS-0009, remains internal and unregistered. No photographs or content from that submission are included in this release.",
+  "publicationDate": "2026-12-20",
+  "limits": "Does not supply missing lining, exact width reference, manufacturer/model, measured weights, fixing details, manufacturing scope, control details, installation date or reviewer. Existing evidence limits remain in force.",
+  "baseline": {
+    "commit": "fac6ebe6039abadbd9641f45e2b5dc89c3472775",
+    "deployment": "dpl_EjUhNb7bWnw4NtbJhwhWWQzstQ5T",
+    "tag": "apex-case-studies-pre-release-2026-12-20-r04"
+  },
+  "workflow": "Normal protected exact-head PR merge following required checks, Git-triggered production deployment and live verification. No database migration or production CMS write."
+}

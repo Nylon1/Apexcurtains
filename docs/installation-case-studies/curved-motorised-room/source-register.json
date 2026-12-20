@@ -1,0 +1,70 @@
+{
+  "reference": "APX-CS-0008",
+  "slug": "wide-curved-motorised-pencil-pleat-curtains",
+  "status": "Owner-approved for publication",
+  "ownerConfirmations": [
+    {
+      "text": "Curved window over 7m wide tracks and 3.5 M tall curtains. Required specialist technical design and planning to ensure tracks followed the shape of the curve. Motorised curtains with strong motor for heavy curtains. With curtains being so big, automation is a good solution otherwise can be very tiresome. Pencil pleat.",
+      "source": "Owner message with four photographs; spelling normalised only"
+    },
+    {
+      "text": "Mains as very heavy Curtains we reccomend mains - measure fit and installed by the specialised team -",
+      "source": "Owner clarification in this conversation",
+      "interpretation": "Actual mains supply, very heavy curtains, and specialist measuring/fitting/installation confirmed. Manufacture and lining not confirmed."
+    }
+  ],
+  "photographs": {
+    "attachmentFolder": "B9DEB42F-452E-44E3-ADDA-1269496898D9",
+    "attachments": [
+      "1-Photo-1.jpg",
+      "2-Photo-2.jpg",
+      "3-Photo-3.jpg",
+      "4-Photo-4.jpg"
+    ],
+    "selected": [
+      "4-Photo-4.jpg",
+      "2-Photo-2.jpg",
+      "3-Photo-3.jpg"
+    ],
+    "selectionReason": "Distinct covered-position, open-position and track-detail views. First photograph is a similar open view retained as source evidence without duplicating the layout.",
+    "processing": "Orientation and WebP conversion only. No retouching, watermark removal, invented motion, upscaling or fabricated before image. Original framing and embedded credits retained.",
+    "permission": "Owner supplied the installation photographs for the case-study programme and previously confirmed image reuse approval. Embedded credits remain visible; no credited identity is presented as an Apex employee or reviewer.",
+    "mediaRecord": "media-record.json"
+  },
+  "manufacturerReferences": [
+    {
+      "url": "https://www.forestgroup.com/en/products/forest-motorised-track-system",
+      "checked": "2026-12-20",
+      "supports": "General principle that motorised tracks may be curved, with configuration-specific limits.",
+      "limits": "Not evidence that FMS or a Forest motor was installed. No bend radius, length, loading or electrical limit imported into the project specification."
+    },
+    {
+      "url": "https://forestgroup.com/en/products/forest-shuttle-curtain-motor",
+      "checked": "2026-12-20",
+      "supports": "Different drives and product configurations exist; system selection must be product-specific.",
+      "limits": "No Shuttle model or control function attributed to this project."
+    },
+    {
+      "id": "shuttle",
+      "url": "https://www.forestgroup.com/user_files/download_files/download_2545_FOREST_ShuttleSeries_NEW_EN_201126_WEB.pdf",
+      "pages": 16,
+      "sha256": "27291a5e22393968c09b25d230d19af5a799ca7faa1b1c6d2808669ca868c753",
+      "title": "Forest Shuttle Series / FMS - November 2026",
+      "referencePages": "5-9",
+      "checked": "2026-11-27",
+      "role": "Existing governed technical reference only; not an as-built product identification"
+    }
+  ],
+  "limits": [
+    "Over seven metres is reported track extent; width straight across the room versus along the curve remains unspecified.",
+    "3.5 metres is reported curtain height, not inferred window height.",
+    "Actual mains operation confirmed; circuit, voltage, hardwiring and certificate not supplied.",
+    "No known installed track or motor model, motor count, measured curtain weight, bend radius, joints, carriers or fixings.",
+    "Lining, fibre, fullness, layering, track count, manufacture and customer privacy/blackout requirements not supplied.",
+    "The covered-position image retains central glazing visible; do not claim complete closure or blackout.",
+    "Curtain positions are photographic states, not evidence of motion, commissioning or before/after installation.",
+    "No location, exact property identity, installation date, testimonial or reviewer invented."
+  ],
+  "publication": "Owner authorised publication with the instruction Publish the case studies - leave the last one for now on 20 December 2026. APX-CS-0008 is approved. APX-CS-0009 remains an internal, unregistered draft. Publication is not an installation date; all existing source limits remain in force.",
+  "publicationApproval": "../release-68/publication-approval.json"
+}

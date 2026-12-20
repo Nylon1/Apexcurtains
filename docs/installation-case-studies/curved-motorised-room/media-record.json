@@ -1,0 +1,26 @@
+[
+  {
+    "source": "4-Photo-4.jpg",
+    "target": "curved-motorised-room-curtains-drawn.webp",
+    "width": 1149,
+    "height": 1280,
+    "bytes": 36904,
+    "sourceSha256": "aa513a91cd858384b531a9edcb2816048e544e9b2ec80b6f3f74c612fc361dcc"
+  },
+  {
+    "source": "2-Photo-2.jpg",
+    "target": "curved-motorised-room-curtains-open.webp",
+    "width": 1017,
+    "height": 1280,
+    "bytes": 41208,
+    "sourceSha256": "72a0e0276ef0334b38ee2278783734e37cf4508b69283e99fc52e9a9028131b9"
+  },
+  {
+    "source": "3-Photo-3.jpg",
+    "target": "curved-motorised-room-track-detail.webp",
+    "width": 982,
+    "height": 1280,
+    "bytes": 34144,
+    "sourceSha256": "8d06c0fd98e405ed85ad54fa69eb84d9485e5f5661ae85a8593fbc05d673da8a"
+  }
+]
