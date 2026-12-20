@@ -4,6 +4,8 @@ export type ProjectMedia = {
   height: number;
   alt: string;
   caption: string;
+  /** Optional display crop; the enlargement viewer retains the full original framing. */
+  heroFraming?: { aspectRatio: number; position: string };
 };
 
 export type InstallationCaseStudy = {

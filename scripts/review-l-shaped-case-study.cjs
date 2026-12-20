@@ -75,6 +75,17 @@ async function settle(page) {
       assert.ok(page.url().endsWith('#' + challengeId));
       await page.getByRole('button', { name: /^Enlarge photograph:/ }).click();
       await page.getByRole('dialog', { name: 'Enlarged project photograph' }).waitFor();
+      if (key === 'wall-coverage') {
+        await page.getByRole('dialog', { name: 'Enlarged project photograph' }).locator('img').evaluate(image => image.decode());
+        const framing = await page.evaluate(() => {
+          const hero = document.querySelector('.portfolio-photograph-hero img').getBoundingClientRect();
+          const full = document.querySelector('.portfolio-lightbox img');
+          return { displayedRatio: hero.width / hero.height, originalRatio: full.naturalWidth / full.naturalHeight, fullCrop: full.style.objectFit };
+        });
+        assert.ok(Math.abs(framing.displayedRatio - 1.6) < 0.02);
+        assert.equal(framing.fullCrop, '');
+        assert.ok(Math.abs(framing.originalRatio - 0.75) < 0.005);
+      }
       await page.keyboard.press('Escape');
       assert.equal(await page.getByRole('dialog').count(), 0);
       for (const href of await page.locator('.portfolio-guidance-links a').evaluateAll(links => links.map(a => a.getAttribute('href')))) assert.equal((await context.request.get(base + href)).status(), 200, href);

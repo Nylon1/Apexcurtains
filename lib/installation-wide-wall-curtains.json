@@ -36,7 +36,11 @@
       "width": 960,
       "height": 1280,
       "alt": "Dark-toned pinch pleat curtains covering broad wall areas beside central glazed balcony doors beneath a wide illuminated ceiling line",
-      "caption": "The supplied Apex photograph records the curtains across the wall areas beside the central doors. The owner confirms a single curtain layer with standard lining."
+      "caption": "The supplied Apex photograph records the curtains across the wall areas beside the central doors. The owner confirms a single curtain layer with standard lining. Enlarge to see the complete original framing.",
+      "heroFraming": {
+        "aspectRatio": 1.6,
+        "position": "50% 70%"
+      }
     }
   ],
   "services": [

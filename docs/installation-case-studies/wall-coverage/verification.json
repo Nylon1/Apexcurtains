@@ -5,11 +5,26 @@
   "localProductionBuild": "passed",
   "typecheck": "passed during production build",
   "targetedLint": "passed",
-  "portfolioTests": { "passed": 6, "failed": 0 },
-  "responsiveWidths": [1440, 390, 360],
+  "portfolioTests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "responsiveWidths": [
+    1440,
+    390,
+    360
+  ],
   "browserEvidence": "browser-review.json",
   "accessibility": "No main-content WCAG 2 A/AA or WCAG 2.1 AA violations; desktop/mobile openings visually reviewed",
   "sourceVerification": "Official Forest CS reference matches the existing governed SHA-256 record. Only the manual medium/heavy curtain classification is used; no numerical limits applied as installed specifications.",
   "publicationBoundary": "Case study remains noindex/nofollow in preview and outside the 36-project public gallery/sitemap. No installation or publication date assigned.",
-  "limitations": ["Emulated mobile, not physical-phone testing", "No enquiry submitted", "No new field-performance or Lighthouse result claimed", "Single decorative curtain layer confirmed; manufacturing/measuring scope and separate-property identity not assumed", "Unknown actual curtain weight, drop, fixings and carrier/joint layout omitted"]
+  "limitations": [
+    "Emulated mobile, not physical-phone testing",
+    "No enquiry submitted",
+    "No new field-performance or Lighthouse result claimed",
+    "Single decorative curtain layer confirmed; manufacturing/measuring scope and separate-property identity not assumed",
+    "Unknown actual curtain weight, drop, fixings and carrier/joint layout omitted"
+  ],
+  "framing": "Optional CSS hero framing shows the curtains on mobile. The image asset and full enlargement retain original framing; checked at all three viewport widths.",
+  "regression": "Existing published pelmet case rechecked at desktop 1440 and emulated 390/360 widths after the shared photo component change; all checks passed with existing image framing."
 }
