@@ -5,7 +5,7 @@
   "programme": {
     "target": 30,
     "priority": "Tall, double-height and oversized installations",
-    "completeReferenceDrafts": 0,
+    "completeReferenceDrafts": 1,
     "remaining": 23,
     "approvedForPublication": 7
   },
@@ -14,7 +14,7 @@
     "pagePattern": "/gallery/[existing-project-slug]",
     "reuse": "Expand existing project records in place. A newly supplied installation receives one new record. The Journal remains separate.",
     "database": "No migration or production CMS change",
-    "draft": "Unapproved projects remain development/preview only and outside the public gallery and sitemap. Seven owner-confirmed installations are approved; the two in PR #67 are the current release."
+    "draft": "Unapproved projects remain development/preview only and outside the public gallery and sitemap. Seven installations are approved and live. APX-CS-0008 is a new owner-supplied curved motorised installation draft."
   },
   "editorial": {
     "summaryWords": [

@@ -9,6 +9,7 @@ const configuration = {
   pelmet: { directory: 'pelmet-box', slug: 'tall-wave-curtains-pelmet-box', specificationRows: 5, challengeId: 'architectural-challenge', challengePattern: /defined upper edge/ },
   'wall-coverage': { directory: 'wall-coverage', slug: 'wide-wall-heavy-pinch-pleat-curtains', specificationRows: 8, challengeId: 'architectural-challenge', challengePattern: /surrounding wall areas/ },
   'seven-metre': { directory: 'seven-metre-motorised', slug: 'seven-metre-layered-motorised-curtains', specificationRows: 10, challengeId: 'project-scale', challengeLabel: 'The scale of the project', challengePattern: /both motorised and mains powered/ },
+  'curved-motorised': { directory: 'curved-motorised-room', slug: 'wide-curved-motorised-pencil-pleat-curtains', specificationRows: 8, challengeId: 'curved-architecture', challengeLabel: 'The curved architecture', challengePattern: /Specialist technical design and planning/, prefill: 'Curved or bay', photoCount: 3 },
 }[key];
 if (!configuration) throw new Error('Unknown review study');
 const { slug, specificationRows, challengeId, challengePattern, prefill } = configuration;
@@ -18,6 +19,7 @@ const publication = {
   pelmet: require('../lib/installation-pelmet-box.json').caseStudy,
   'wall-coverage': require('../lib/installation-wide-wall-curtains.json').caseStudy,
   'seven-metre': require('../lib/installation-seven-metre-motorised.json').caseStudy,
+  'curved-motorised': require('../lib/installation-curved-motorised-room.json').caseStudy,
 }[key];
 const published = publication.status === 'approved';
 const projectCount = 38;
@@ -63,6 +65,10 @@ async function settle(page) {
         assert.match(await page.locator('#mains-power').textContent(), /fitted arrangement is confirmed as mains powered/);
         assert.match(await page.locator('#high-level-access').textContent(), /exact model, configuration/);
       }
+      if (key === 'curved-motorised') {
+        assert.equal(await page.locator('.portfolio-photograph').count(), configuration.photoCount);
+        assert.match(await page.locator('#mains-and-maintenance').textContent(), /fitted system is mains powered/);
+      }
       const graph = (await page.locator('main script[type="application/ld+json"]').allTextContents()).map(JSON.parse).flatMap(s => s['@graph'] || []);
       assert.ok(graph.some(s => s['@type'] === 'Article'));
       if (published) assert.ok(graph.some(s => s['@type'] === 'Article' && s.datePublished === publication.publishedAt));
@@ -96,8 +102,8 @@ async function settle(page) {
       }
       await page.keyboard.press('Escape');
       assert.equal(await page.getByRole('dialog').count(), 0);
-      if (key === 'seven-metre') {
-        await page.getByRole('button', { name: /^Enlarge photograph:/ }).nth(1).click();
+      for (let i = 1; i < (configuration.photoCount || (key === 'seven-metre' ? 2 : 1)); i++) {
+        await page.getByRole('button', { name: /^Enlarge photograph:/ }).nth(i).click();
         await page.getByRole('dialog', { name: 'Enlarged project photograph' }).waitFor();
         await page.keyboard.press('Escape');
         assert.equal(await page.getByRole('dialog').count(), 0);
