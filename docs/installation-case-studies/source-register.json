@@ -1,17 +1,63 @@
 {
   "reference": "APX-CS-0001",
   "slug": "tall-curtains-curved-residential-bay",
-  "status": "Reference draft for review",
+  "status": "Owner authorised publication",
   "identity": "Newly supplied private residential bay installation. No claimed association with an existing portfolio project.",
   "sources": [
-    { "id": "owner-description", "kind": "Owner confirmation in this conversation", "text": "Tall and wide curtains installed for residential property - bay window - curved tracks" },
-    { "id": "owner-details", "kind": "Owner confirmation in this conversation", "text": "Location private 3.2M H 5wide Pencil pleat standard lining - apex measured made and installed - manual - ceiling fixed" },
-    { "id": "dimension-clarification", "kind": "Owner confirmation in this conversation", "text": "Curtains drop yes - 5M wide along tracks", "interpretation": "Finished curtain drop 3.2 metres; five-metre run along the curved track path. Window height and straight-line bay width are not supplied." },
-    { "id": "finished-photograph", "kind": "Owner-supplied photograph for this case-study request", "attachment": "30E84397-A28C-40D6-92AB-0BC1A76D5134/1-Photo-1.jpg", "derivative": "/projects/portfolio/tall-curved-residential-bay.webp", "processing": "Original composition preserved. Orientation normalised and WebP encoded at quality 90. No generated additions or replacement architecture.", "supportedObservations": ["Curtains drawn across the bay", "Silver-grey appearance under photographed lighting", "Curved ceiling perimeter and circular ceiling feature", "Pale seating with rounded backs"], "notEstablished": ["Fabric supplier, fibre or exact shade", "Track brand or bend radius", "Blackout or thermal performance", "Open stack positions", "Structural substrate or fixing capacities"] },
-    { "id": "customer-brief", "kind": "Owner confirmation in this conversation", "text": "Customer wanted privacy as well as smooth track for bay window - not sticky", "interpretation": "Customer requirements. Do not invent a measured friction value or completed operating test." }
+    {
+      "id": "owner-description",
+      "kind": "Owner confirmation in this conversation",
+      "text": "Tall and wide curtains installed for residential property - bay window - curved tracks"
+    },
+    {
+      "id": "owner-details",
+      "kind": "Owner confirmation in this conversation",
+      "text": "Location private 3.2M H 5wide Pencil pleat standard lining - apex measured made and installed - manual - ceiling fixed"
+    },
+    {
+      "id": "dimension-clarification",
+      "kind": "Owner confirmation in this conversation",
+      "text": "Curtains drop yes - 5M wide along tracks",
+      "interpretation": "Finished curtain drop 3.2 metres; five-metre run along the curved track path. Window height and straight-line bay width are not supplied."
+    },
+    {
+      "id": "finished-photograph",
+      "kind": "Owner-supplied photograph for this case-study request",
+      "attachment": "30E84397-A28C-40D6-92AB-0BC1A76D5134/1-Photo-1.jpg",
+      "derivative": "/projects/portfolio/tall-curved-residential-bay.webp",
+      "processing": "Original composition preserved. Orientation normalised and WebP encoded at quality 90. No generated additions or replacement architecture.",
+      "supportedObservations": [
+        "Curtains drawn across the bay",
+        "Silver-grey appearance under photographed lighting",
+        "Curved ceiling perimeter and circular ceiling feature",
+        "Pale seating with rounded backs"
+      ],
+      "notEstablished": [
+        "Fabric supplier, fibre or exact shade",
+        "Track brand or bend radius",
+        "Blackout or thermal performance",
+        "Open stack positions",
+        "Structural substrate or fixing capacities"
+      ]
+    },
+    {
+      "id": "customer-brief",
+      "kind": "Owner confirmation in this conversation",
+      "text": "Customer wanted privacy as well as smooth track for bay window - not sticky",
+      "interpretation": "Customer requirements. Do not invent a measured friction value or completed operating test."
+    }
   ],
-  "outstanding": ["Any permitted project name beyond Private residential project", "Fabric brand, range and composition", "Fullness and making details if available", "Track manufacturer/model if recorded", "Access equipment and fixing details if documented", "Installation month/year", "Before, making, fitting or open views and operation film if available", "Named technical reviewer and final editorial/publication approval"],
+  "outstanding": [
+    "Any permitted project name beyond Private residential project",
+    "Fabric brand, range and composition",
+    "Fullness and making details if available",
+    "Track manufacturer/model if recorded",
+    "Access equipment and fixing details if documented",
+    "Installation month/year",
+    "Before, making, fitting or open views and operation film if available"
+  ],
   "excludedExamples": "The user's 5.8-metre apex window, 4,200 mm width, blackout lining and APX-0001 specification were illustrative examples. None have been copied into this case study.",
   "recordingRules": "Unknown does not mean zero, standard or absent. Do not infer the installation date from the upload date. Location remains private.",
-  "previousPortfolio": "Existing 17 curated and 14 archive story records are unchanged. No claim is made that all are tall-window installations or that 30 expanded case studies are complete."
+  "previousPortfolio": "The pre-release 31 story records remain unchanged. APX-CS-0001 adds one confirmed installation through the same portfolio infrastructure.",
+  "publicationApproval": "publication-approval.json"
 }

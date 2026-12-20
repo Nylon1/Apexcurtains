@@ -1,0 +1,17 @@
+{
+  "candidate": "Two owner-authorised installation case studies",
+  "checkedAt": "2026-12-20",
+  "localBuild": "Next.js production build passed, 236 static pages generated",
+  "typecheck": "passed",
+  "targetedLint": "passed",
+  "portfolioTests": { "passed": 6, "failed": 0 },
+  "seoFoundation": { "passed": 18, "failed": 0 },
+  "sitemapTests": { "passed": 4, "failed": 0 },
+  "browserEvidence": ["browser-review.json", "layered-browser-review.json"],
+  "responsiveWidths": [1440, 390, 360],
+  "accessibilityScope": "Automated WCAG 2 A/AA and WCAG 2.1 AA checks on case-study main content; no violations detected. Manual visual inspection of both desktop/mobile openings and second privacy explanation.",
+  "publicInventory": "33 unique project records: 31 existing, unchanged, plus two approved installations",
+  "limitations": ["Emulated mobile, not physical-phone testing", "No customer enquiry submitted", "No new field or Lighthouse performance result claimed", "Existing performance gates and exceptions unchanged"],
+  "publication": "Pending final remote CI, protected merge and production verification",
+  "baselineTag": "apex-case-study-pre-release-2026-12-20"
+}

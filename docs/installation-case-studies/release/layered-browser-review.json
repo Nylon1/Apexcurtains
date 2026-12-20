@@ -1,0 +1,60 @@
+{
+  "base": "http://localhost:3017",
+  "checkedAt": "2026-12-20T10:25:45.333Z",
+  "pages": [
+    {
+      "device": "desktop",
+      "overflow": false,
+      "brokenImages": [],
+      "axe": [],
+      "heroTop": 144,
+      "benefitPoints": 4,
+      "photoDialogs": 2,
+      "relatedLinks": 5,
+      "consultationWorking": true,
+      "submittedEnquiries": 0
+    },
+    {
+      "device": "mobile",
+      "overflow": false,
+      "brokenImages": [],
+      "axe": [],
+      "heroTop": 435.9375,
+      "benefitPoints": 4,
+      "photoDialogs": 2,
+      "relatedLinks": 5,
+      "consultationWorking": true,
+      "submittedEnquiries": 0
+    },
+    {
+      "device": "smallMobile",
+      "overflow": false,
+      "brokenImages": [],
+      "axe": [],
+      "heroTop": 459.734375,
+      "benefitPoints": 4,
+      "photoDialogs": 2,
+      "relatedLinks": 5,
+      "consultationWorking": true,
+      "submittedEnquiries": 0
+    }
+  ],
+  "errors": [],
+  "noJavaScript": {
+    "chapters": 7,
+    "specifications": 9,
+    "benefitPoints": 4
+  },
+  "gallery": {
+    "allProjects": 33,
+    "tallFilter": true,
+    "layeredFilter": true,
+    "search": true
+  },
+  "regression": {
+    "homepage": true,
+    "journal": true,
+    "quotation": true,
+    "planner": true
+  }
+}

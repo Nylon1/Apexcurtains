@@ -33,6 +33,7 @@ export default function InstallationStudy({ study }: { study: InstallationCaseSt
             <p className="portfolio-eyebrow">{chapter.context === "coordination" ? "Coordination guidance" : chapter.label}</p>
             <h2 id={`${chapter.id}-title`}>{chapter.title}</h2>
             {chapter.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            {chapter.points && <ul className="installation-points">{chapter.points.map((point) => <li key={point.title}><strong>{point.title}</strong> {point.text}</li>)}</ul>}
           </section>
         ))}
         <aside className="installation-evidence" aria-label="About the project evidence">

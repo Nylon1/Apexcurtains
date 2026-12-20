@@ -21,6 +21,7 @@ export type InstallationCaseStudy = {
     label: string;
     title: string;
     paragraphs: string[];
+    points?: { title: string; text: string }[];
     /** General coordination guidance must not read as an as-built project claim. */
     context?: "project" | "coordination";
   }[];

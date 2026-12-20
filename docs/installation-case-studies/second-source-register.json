@@ -1,0 +1,43 @@
+{
+  "reference": "APX-CS-0002",
+  "slug": "tall-layered-curtains-and-voiles",
+  "status": "Owner confirmed project specifications and requested publication",
+  "source": "Owner requested a second case study and supplied two photographs in attachment DFA14C33-7C10-4031-BD52-60DA84696456.",
+  "observations": [
+    "Two tall windows",
+    "Neutral outer curtains gathered beside and between openings",
+    "Translucent sheers across the glazing",
+    "Ceiling perimeter lighting",
+    "Room photographed before furnishing is complete"
+  ],
+  "rules": "Original photographs and owner-confirmed specifications only. Sector, location, fabric supplier, exact track models, fixing method, track separation, voile heading construction and installation date are not inferred. Forest documentation supports general heading-coordination guidance only; it does not establish this installation used a Forest product.",
+  "ownerConfirmations": [
+    {
+      "text": "Wave pleat - standard lining - over 5 wide and 4m tall - 2 tracks positioned for wave and voile - track positioning must ensure both layers can work and function without any interference - measured made and installed",
+      "source": "Owner reply in this conversation"
+    },
+    {
+      "text": "Manual - yes to measurements",
+      "clarification": "Four metres is the finished curtain drop; over five metres is the extent along the tracks. Both layers manual."
+    },
+    {
+      "text": "Give details regarding 2 layers - ensuring the correct heading choice and installation of tracks needs care",
+      "purpose": "Explain coordination and project-specific clearances without universal spacing."
+    },
+    {
+      "text": "List benefit of 2 layers - one for privacy in day and other for greater privacy in night",
+      "purpose": "Explain potential benefits, conditioned on fabric and lighting. Do not attribute an unrecorded privacy requirement to this customer."
+    }
+  ],
+  "generalTechnicalReferences": [
+    {
+      "url": "https://forestgroup.com/user_files/download_files/download_2511_FOREST_FES_NEW_ENG_220926_WEB.pdf",
+      "document": "Forest Wave Series, file edition 220926, pages 4 and 5",
+      "supports": "Wave depth varies with the selected fold; fabric suitability and fold size require assessment. No published numerical capacity or clearance is copied into this project."
+    },
+    {
+      "url": "https://www.forestgroup.com/uk/easyflex-calculation",
+      "supports": "Coordination of carriers, matching heading tape, fullness and stack-back for the selected system."
+    }
+  ]
+}

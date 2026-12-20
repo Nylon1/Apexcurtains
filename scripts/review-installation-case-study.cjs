@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const base = process.env.BASE_URL || 'http://localhost:3017';
 const root = 'docs/installation-case-studies';
+const output = process.env.REVIEW_OUT || root;
 const slug = 'tall-curtains-curved-residential-bay';
 const out = { base, checkedAt: new Date().toISOString(), pages: [], interactions: [], errors: [] };
 
@@ -15,7 +16,7 @@ async function settle(page) {
 }
 
 (async () => {
-  fs.mkdirSync(root + '/screenshots', { recursive: true });
+  fs.mkdirSync(output + '/screenshots', { recursive: true });
   const browser = await chromium.launch({ channel: 'chrome', headless: true });
   try {
     for (const [device, viewport] of Object.entries({ desktop: { width: 1440, height: 1000 }, mobile: { width: 390, height: 844 }, smallMobile: { width: 360, height: 800 } })) {
@@ -25,14 +26,15 @@ async function settle(page) {
       assert.equal((await page.goto(base + '/gallery/' + slug)).status(), 200);
       await settle(page);
       assert.equal(await page.locator('h1').count(), 1);
-      assert.match(await page.locator('meta[name=robots]').getAttribute('content'), /noindex/);
+      assert.ok(!/noindex/i.test(await page.evaluate(() => document.querySelector('meta[name=robots]')?.getAttribute('content') || '')));
       assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), 'https://www.apexcurtains.com/gallery/' + slug);
       const schemas = (await page.locator('main script[type="application/ld+json"]').allTextContents()).map(JSON.parse);
       const graph = schemas.flatMap(s => s['@graph'] || []);
       assert.ok(graph.some(s => s['@type'] === 'Article'));
       assert.ok(graph.some(s => s['@type'] === 'ImageObject'));
       assert.ok(graph.some(s => s['@type'] === 'BreadcrumbList'));
-      assert.ok(!graph.some(s => s.datePublished || s.dateModified || s['@type'] === 'VideoObject'));
+      assert.ok(graph.some(s => s['@type'] === 'Article' && s.datePublished));
+      assert.ok(!graph.some(s => s['@type'] === 'VideoObject'));
       await page.addScriptTag({ path: require.resolve('axe-core/axe.min.js') });
       const result = await page.evaluate(async () => ({
         overflow: document.documentElement.scrollWidth > innerWidth + 1,
@@ -42,12 +44,12 @@ async function settle(page) {
         hero: (() => { const r = document.querySelector('.portfolio-photograph-hero').getBoundingClientRect(); return { top: r.top, width: r.width, height: r.height }; })(),
       }));
       out.pages.push({ device, ...result });
-      await page.screenshot({ path: root + '/screenshots/reference-' + device + '.jpg', type: 'jpeg', quality: 80, fullPage: true });
-      await page.screenshot({ path: root + '/screenshots/opening-' + device + '.jpg', type: 'jpeg', quality: 85 });
+      await page.screenshot({ path: output + '/screenshots/reference-' + device + '.jpg', type: 'jpeg', quality: 80, fullPage: true });
+      await page.screenshot({ path: output + '/screenshots/opening-' + device + '.jpg', type: 'jpeg', quality: 85 });
       await page.setViewportSize({ width: viewport.width, height: 2000 });
       await page.locator('.installation-specification').scrollIntoViewIfNeeded();
       await page.evaluate(() => window.scrollBy(0, -110));
-      await page.locator('.installation-specification').screenshot({ path: root + '/screenshots/specification-' + device + '.jpg', type: 'jpeg', quality: 85 });
+      await page.locator('.installation-specification').screenshot({ path: output + '/screenshots/specification-' + device + '.jpg', type: 'jpeg', quality: 85 });
       await page.setViewportSize(viewport);
       await page.getByRole('navigation', { name: 'In this case study' }).getByRole('link', { name: 'Bespoke manufacturing' }).click();
       assert.ok(page.url().endsWith('#manufacturing'));
@@ -74,8 +76,9 @@ async function settle(page) {
     const response = await fetch(base + '/sitemap-gallery.xml');
     const xml = await response.text();
     assert.equal(response.status, 200);
-    assert.ok(!xml.includes(slug));
-    out.sitemap = { draftExcluded: true, existingProjectEntries: (xml.match(/<url>/g) || []).length };
+    assert.ok(xml.includes(slug));
+    assert.ok(xml.includes('tall-layered-curtains-and-voiles'));
+    out.sitemap = { bothApprovedCaseStudiesIncluded: true, existingProjectEntries: (xml.match(/<url>/g) || []).length };
     const legacy = await browser.newPage({ viewport: { width: 390, height: 844 } });
     await legacy.goto(base + '/gallery/five-metre-motorised-curtains');
     await settle(legacy);
@@ -86,7 +89,7 @@ async function settle(page) {
     await legacy.close();
   } finally {
     await browser.close();
-    fs.writeFileSync(root + '/browser-review.json', JSON.stringify(out, null, 2));
+    fs.writeFileSync(output + '/browser-review.json', JSON.stringify(out, null, 2));
   }
   assert.ok(out.pages.every(p => !p.overflow && !p.broken.length && !p.axe.length), JSON.stringify(out.pages));
   assert.equal(out.errors.length, 0);

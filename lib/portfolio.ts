@@ -1,8 +1,12 @@
 import content from "@/lib/portfolio-content.json";
 import type { PortfolioEdition, PortfolioStory } from "@/lib/portfolio-types";
 import type { Project } from "@/lib/gallery-projects";
+import { publishedInstallationStudies } from "@/lib/installation-case-studies";
 
-export const portfolio = content as PortfolioEdition;
+export const portfolio = {
+  ...content,
+  projects: { ...content.projects, ...publishedInstallationStudies },
+} as PortfolioEdition;
 
 export function applyPortfolioStory(project: Project, story?: PortfolioStory): Project {
   if (!story) return project;
@@ -17,6 +21,7 @@ export function applyPortfolioStory(project: Project, story?: PortfolioStory): P
     heading: "",
     lining: "",
     story,
+    ...(!project.created_at && story.caseStudy?.publishedAt ? { created_at: story.caseStudy.publishedAt } : {}),
   };
 }
 

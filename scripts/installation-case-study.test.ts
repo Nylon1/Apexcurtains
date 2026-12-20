@@ -2,23 +2,31 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import sharp from "sharp";
-import draft from "../lib/installation-case-study-draft.json";
-import { getInstallationReview, installationDraftSlug } from "../lib/installation-case-studies";
+import approved from "../lib/installation-curved-bay.json";
+import layered from "../lib/installation-layered-windows.json";
+import type { PortfolioStory } from "../lib/portfolio-types";
+import { getInstallationReview } from "../lib/installation-case-studies";
 import { newPortfolioProjects, portfolio } from "../lib/portfolio";
 import { resolveArchitecturalWindow } from "../lib/architectural-windows/catalogue";
 
 test("the review draft is inaccessible in production and absent from the published project inventory", () => {
+  const installationDraftSlug = "unpublished-test-fixture";
+  const fixture: Record<string, PortfolioStory> = { [installationDraftSlug]: { ...layered, caseStudy: { ...layered.caseStudy, status: "draft" } } as PortfolioStory };
   const previous = { NODE_ENV: process.env.NODE_ENV, VERCEL_ENV: process.env.VERCEL_ENV };
   try {
     Object.assign(process.env, { NODE_ENV: "production", VERCEL_ENV: "production" });
-    assert.equal(getInstallationReview(installationDraftSlug), null);
+    assert.equal(getInstallationReview(installationDraftSlug, fixture), null);
     delete process.env.VERCEL_ENV;
-    assert.equal(getInstallationReview(installationDraftSlug), null);
+    assert.equal(getInstallationReview(installationDraftSlug, fixture), null);
     process.env.VERCEL_ENV = "preview";
-    assert.equal(getInstallationReview(installationDraftSlug)?.story?.caseStudy?.status, "draft");
+    assert.equal(getInstallationReview(installationDraftSlug, fixture)?.story?.caseStudy?.status, "draft");
     assert.equal(getInstallationReview("another-project"), null);
     assert.ok(!newPortfolioProjects.some((project) => project.slug === installationDraftSlug));
-    assert.equal(Object.keys(portfolio.projects).length + Object.keys(portfolio.archive).length, 31);
+    assert.equal(Object.keys(portfolio.projects).length + Object.keys(portfolio.archive).length, 33);
+    assert.equal(newPortfolioProjects.filter(project => project.slug === "tall-curtains-curved-residential-bay").length, 1);
+    assert.equal(portfolio.projects["tall-curtains-curved-residential-bay"].caseStudy?.status, "approved");
+    assert.equal(newPortfolioProjects.filter(project => project.slug === "tall-layered-curtains-and-voiles").length, 1);
+    assert.equal(portfolio.projects["tall-layered-curtains-and-voiles"].caseStudy?.status, "approved");
   } finally {
     for (const [key, value] of Object.entries(previous)) {
       if (value === undefined) delete process.env[key]; else process.env[key] = value;
@@ -27,24 +35,31 @@ test("the review draft is inaccessible in production and absent from the publish
 });
 
 test("the reference preserves the owner's dimension references and does not inherit illustrative specifications", () => {
-  const specs = draft.caseStudy.specifications;
+  const specs = approved.caseStudy.specifications;
   assert.equal(specs.find((fact) => fact.label === "Finished curtain drop")?.value, "3.2 metres");
   assert.equal(specs.find((fact) => fact.label === "Track run")?.value, "5 metres measured along the curved tracks");
   assert.ok(!specs.some((fact) => /window height|opening width/i.test(fact.label)));
   assert.ok(specs.every((fact) => fact.value && fact.evidence));
-  assert.ok(!/5\.8|4,200|5,800|symmetrical apex/i.test(JSON.stringify(draft)));
-  assert.ok(!JSON.stringify(draft).includes("\u2014"));
-  assert.equal("publishedAt" in draft.caseStudy, false);
-  assert.equal("reviewer" in draft.caseStudy, false);
+  assert.ok(!/5\.8|4,200|5,800|symmetrical apex/i.test(JSON.stringify(approved)));
+  assert.ok(!JSON.stringify(approved).includes("\u2014"));
+  assert.ok(approved.caseStudy.publishedAt);
+  assert.equal(layered.caseStudy.specifications.find(fact => fact.label === "Finished curtain drop")?.value, "4 metres");
+  assert.equal(layered.caseStudy.specifications.find(fact => fact.label === "Arrangement width")?.value, "Over 5 metres measured along the tracks");
+  assert.ok(!JSON.stringify(layered).includes("3.2"));
+  assert.ok(layered.caseStudy.publishedAt);
+  assert.equal("reviewer" in layered.caseStudy, false);
 });
 
 test("the finished photograph and consultation destination resolve to existing assets and routes", async () => {
-  const image = draft.media[0];
-  const metadata = await sharp(`public${image.src}`).metadata();
-  assert.equal(metadata.width, image.width);
-  assert.equal(metadata.height, image.height);
-  for (const link of draft.services) assert.ok(existsSync(`app${link.href}/page.tsx`), link.href);
-  const url = new URL(draft.caseStudy.consultationHref, "https://www.apexcurtains.com");
+  for (const story of [approved, layered]) {
+    for (const image of story.media) {
+      const metadata = await sharp(`public${image.src}`).metadata();
+      assert.equal(metadata.width, image.width);
+      assert.equal(metadata.height, image.height);
+    }
+    for (const link of story.services) assert.ok(existsSync(`app${link.href}/page.tsx`), link.href);
+  }
+  const url = new URL(approved.caseStudy.consultationHref, "https://www.apexcurtains.com");
   assert.ok(existsSync(`app${url.pathname}/page.tsx`));
   assert.equal(resolveArchitecturalWindow(url.searchParams.get("window") ?? undefined), "Curved or bay");
   assert.equal(url.searchParams.get("type"), "residential");
