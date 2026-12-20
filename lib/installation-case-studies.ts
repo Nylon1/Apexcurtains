@@ -3,6 +3,7 @@ import approvedLayered from "@/lib/installation-layered-windows.json";
 import lShapedBedroom from "@/lib/installation-l-shaped-bedroom.json";
 import fourWindowWall from "@/lib/installation-four-window-wall.json";
 import pelmetBox from "@/lib/installation-pelmet-box.json";
+import wideWallCurtains from "@/lib/installation-wide-wall-curtains.json";
 import type { Project } from "@/lib/gallery-projects";
 import type { PortfolioStory } from "@/lib/portfolio-types";
 
@@ -12,6 +13,7 @@ const installationStudies: Record<string, PortfolioStory> = {
   "tall-l-shaped-bedroom-curtains-and-voiles": lShapedBedroom as PortfolioStory,
   "four-window-curtain-stack-back": fourWindowWall as PortfolioStory,
   "tall-wave-curtains-pelmet-box": pelmetBox as PortfolioStory,
+  "wide-wall-heavy-pinch-pleat-curtains": wideWallCurtains as PortfolioStory,
 };
 
 export const publishedInstallationStudies: Record<string, PortfolioStory> = Object.fromEntries(

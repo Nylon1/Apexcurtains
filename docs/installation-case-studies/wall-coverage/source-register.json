@@ -1,0 +1,65 @@
+{
+  "reference": "APX-CS-0006",
+  "slug": "wide-wall-heavy-pinch-pleat-curtains",
+  "status": "Review draft; publication not authorised for this new case study",
+  "ownerConfirmations": [
+    {
+      "text": "This Curtais was layered to cover the side walls which looked empty",
+      "source": "Owner message with photograph"
+    },
+    {
+      "text": "Double pinch pleat - standard lining - manual - over 6M wide Curtain track used - heavy curtains - so used CS forest track -",
+      "source": "Owner technical details in this conversation"
+    },
+    {
+      "text": "Single layer Curtains",
+      "source": "Owner clarification overriding any interpretation of two decorative fabric layers"
+    }
+  ],
+  "photograph": {
+    "attachment": "27650371-8FED-4822-A571-B80880A6C132/1-Photo-1.jpg",
+    "derivative": "/projects/portfolio/wide-wall-heavy-pinch-pleat-curtains.webp",
+    "processing": "Orientation and WebP conversion only; no retouching or invented closed arrangement",
+    "observations": [
+      "Dark-toned curtains beside central glazed doors",
+      "Broad fabric areas across the elevation",
+      "Room shown without final furniture arrangement"
+    ]
+  },
+  "manufacturerReference": {
+    "governedSourceId": "cs",
+    "existingRegister": "lib/specifier-resources.json",
+    "existingVerification": "docs/architectural-window-review/source-verification.json",
+    "url": "https://www.forestgroup.com/user_files/download_files/download_2452_FOREST_CS_EN_270726_WEB.pdf",
+    "document": "Forest CS Series, filename edition 270726",
+    "relevantPages": [
+      1,
+      2
+    ],
+    "pageNumbering": "Human page numbers",
+    "checkedOn": "2026-12-20",
+    "sha256": "f3c864774529c2f2a3603cdfdf09e5558eee5165ebd179dd366b571b206c968f",
+    "matchesGovernedReference": true,
+    "supports": "Manual heavy-duty CS classification for medium/heavy curtains only",
+    "notClaimed": [
+      "No installed loading limit",
+      "No universal fixing or bracket spacing",
+      "No inferred carrier type or recessed model",
+      "No inferred exact stock length, one-piece rail or joint arrangement",
+      "No measured operating force or life expectancy"
+    ]
+  },
+  "additionalSourceCheck": {
+    "url": "https://forestgroup.com/uk/products/cs-contract-system",
+    "checkedOn": "2026-12-20",
+    "note": "Product classification corroborated. UK product-page download links to older filename edition 260126; the existing governed 270726 reference was separately rechecked and retained."
+  },
+  "limits": [
+    "Single decorative curtain layer with lining, not curtains and voile",
+    "Over six metres is the owner's reported track width/extent, not an unsupported span or measured opening width",
+    "Separate-property identity and Apex measuring/manufacturing scope not assumed",
+    "No inferred exact curtain drop, country/town, fabric identity, fullness, fixings or installation date",
+    "No thermal, acoustic, blackout, privacy or energy-saving outcome invented"
+  ],
+  "publication": "Draft only, no publication date, noindex/nofollow in preview and excluded from the 36-project public inventory and sitemap"
+}

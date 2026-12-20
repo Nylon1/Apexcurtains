@@ -7,6 +7,7 @@ const configuration = {
   'l-shaped': { directory: 'l-shaped-bedroom', slug: 'tall-l-shaped-bedroom-curtains-and-voiles', specificationRows: 10, challengeId: 'l-shaped-architecture', challengePattern: /single stack on the side window/, prefill: 'Corner' },
   'four-window': { directory: 'four-window-wall', slug: 'four-window-curtain-stack-back', specificationRows: 8, challengeId: 'architectural-challenge', challengePattern: /wall areas between the windows/ },
   pelmet: { directory: 'pelmet-box', slug: 'tall-wave-curtains-pelmet-box', specificationRows: 5, challengeId: 'architectural-challenge', challengePattern: /defined upper edge/ },
+  'wall-coverage': { directory: 'wall-coverage', slug: 'wide-wall-heavy-pinch-pleat-curtains', specificationRows: 8, challengeId: 'architectural-challenge', challengePattern: /surrounding wall areas/ },
 }[key];
 if (!configuration) throw new Error('Unknown review study');
 const { slug, specificationRows, challengeId, challengePattern, prefill } = configuration;
@@ -14,6 +15,7 @@ const publication = {
   'l-shaped': require('../lib/installation-l-shaped-bedroom.json').caseStudy,
   'four-window': require('../lib/installation-four-window-wall.json').caseStudy,
   pelmet: require('../lib/installation-pelmet-box.json').caseStudy,
+  'wall-coverage': require('../lib/installation-wide-wall-curtains.json').caseStudy,
 }[key];
 const published = publication.status === 'approved';
 const projectCount = 36;
@@ -48,6 +50,10 @@ async function settle(page) {
       if (key === 'pelmet') {
         assert.equal(await page.locator('#pelmet-benefits .installation-points li').count(), 4);
         assert.match(await page.locator('#performance-context').textContent(), /general construction principle/);
+      }
+      if (key === 'wall-coverage') {
+        assert.match(await page.locator('#heading-and-lining').textContent(), /single decorative curtain layer/);
+        assert.match(await page.locator('#forest-cs').textContent(), /Forest CS was used because the curtains were heavy/);
       }
       const graph = (await page.locator('main script[type="application/ld+json"]').allTextContents()).map(JSON.parse).flatMap(s => s['@graph'] || []);
       assert.ok(graph.some(s => s['@type'] === 'Article'));
