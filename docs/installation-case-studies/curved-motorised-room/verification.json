@@ -1,0 +1,30 @@
+{
+  "caseStudy": "APX-CS-0008",
+  "status": "Review draft; production unchanged",
+  "checkedAt": "2026-12-20",
+  "localProductionBuild": "passed",
+  "typecheck": "passed during production build",
+  "targetedLint": "passed",
+  "portfolioTests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "responsiveWidths": [
+    1440,
+    390,
+    360
+  ],
+  "browserEvidence": "browser-review.json",
+  "accessibility": "No main-content WCAG 2 A/AA or WCAG 2.1 AA violations found",
+  "photography": "Three original supplied images; full framing and embedded credits retained; all enlargement dialogs and Escape checked",
+  "consultation": "Curved or bay context remains editable; no dimensions prefilled and no enquiry submitted",
+  "manufacturerVerification": "manufacturer-verification.json",
+  "publicationBoundary": "Draft remains noindex/nofollow in preview, blocked in production and excluded from the 38-project gallery/sitemap. No publication date.",
+  "limits": [
+    "Emulated mobile, not physical-phone testing",
+    "No new field-performance or Lighthouse result claimed",
+    "No video or motion result claimed",
+    "Lining, actual track/motor model and exact width reference omitted",
+    "Measuring/fitting/installation confirmed; manufacture not assumed"
+  ]
+}
