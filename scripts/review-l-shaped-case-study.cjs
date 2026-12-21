@@ -11,7 +11,7 @@ const configuration = {
   'seven-metre': { directory: 'seven-metre-motorised', slug: 'seven-metre-layered-motorised-curtains', specificationRows: 10, challengeId: 'project-scale', challengeLabel: 'The scale of the project', challengePattern: /both motorised and mains powered/ },
   'curved-motorised': { directory: 'curved-motorised-room', slug: 'wide-curved-motorised-pencil-pleat-curtains', specificationRows: 8, challengeId: 'curved-architecture', challengeLabel: 'The curved architecture', challengePattern: /Specialist technical design and planning/, prefill: 'Curved or bay', photoCount: 3 },
   'arched-voile': { directory: 'arched-voile', slug: 'lightweight-voile-following-arched-window', specificationRows: 6, challengeId: 'arched-window-shape', challengeLabel: 'The window shape', challengePattern: /lightweight voile/, prefill: 'Arched', photoCount: 2 },
-  'behind-arches': { directory: 'voiles-behind-arches', slug: 'voiles-behind-decorative-arches', specificationRows: 5, challengeId: 'architecture-frames-fabric', challengeLabel: 'The architectural solution', challengePattern: /Apex describes installing the voiles behind the arches/, prefill: 'Arched', photoCount: 5 },
+  'behind-arches': { directory: 'voiles-behind-arches', slug: 'voiles-behind-decorative-arches', specificationRows: 7, challengeId: 'architecture-frames-fabric', challengeLabel: 'The architectural solution', challengePattern: /Apex installed standard rectangular voiles/, prefill: 'Arched', photoCount: 5 },
 }[key];
 if (!configuration) throw new Error('Unknown review study');
 const { slug, specificationRows, challengeId, challengePattern, prefill } = configuration;

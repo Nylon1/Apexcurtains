@@ -1,22 +1,35 @@
 {
-  "title": "Conventional voiles framed by decorative arches",
+  "title": "Rectangular voiles behind decorative arches",
   "label": "Private arched-window installation",
-  "summary": "Apex installed conventionally shaped voiles behind decorative arched openings, allowing the architecture to create the impression of an arch-shaped curtain. The visible curve belongs to the opening in front of the fabric, while space behind it accommodates the curtain arrangement. The supplied photographs show pale voiles, gathered side arrangements, a cord detail and installation activity beside an arched window. This case study explores why the space behind an arch can be as important as its front outline, and how fabric, concealed support, dressing and future access should be considered together. Apex recommends assessing this approach where the available rear space makes it practical.",
+  "summary": "Apex installed rectangular voiles on level tracks concealed behind decorative arched openings. The voiles can be drawn along the level tracks, while the architecture in front creates the impression of an arch-shaped curtain. This separates the visible curve from the curtain construction and its route of travel. Five photographs from the same project record the dressed openings, fabric and cord details, installation activity and wider room context. The case study explores why the space behind an arch can make this approach practical, and how concealed support, fabric clearance, gathering positions and future access need to be coordinated.",
   "category": "Voiles behind arched openings",
   "room": "Decorative arched interior",
-  "themes": ["Shaped windows", "Voiles", "Installation"],
+  "themes": [
+    "Shaped windows",
+    "Voiles",
+    "Installation"
+  ],
   "technical": {
-    "title": "Let the opening provide the visible shape",
-    "text": "Conventionally shaped voiles installed behind the arches, with the architectural opening framing the fabric. Suitability depends on the available space and access behind the arch."
+    "title": "A level track behind the arch",
+    "text": "Drawable rectangular voiles hang from level tracks concealed behind the arches. The opening provides the visible curve while the curtains travel along a level route."
   },
   "interior": {
     "title": "Soft fabric within an ornamental frame",
     "text": "Pale voiles and gathered folds sit behind decorative mouldings, with close-up cord details and broader room views in the supplied photographic record."
   },
   "facts": [
-    {"label": "Window feature", "value": "Decorative arches"},
-    {"label": "Curtain position", "value": "Behind the arches"},
-    {"label": "Confirmed service", "value": "Apex installation"}
+    {
+      "label": "Window feature",
+      "value": "Decorative arches"
+    },
+    {
+      "label": "Operation",
+      "value": "Drawable on level tracks"
+    },
+    {
+      "label": "Confirmed service",
+      "value": "Apex installation"
+    }
   ],
   "media": [
     {
@@ -24,7 +37,7 @@
       "width": 789,
       "height": 1280,
       "alt": "Pale voiles gathered at both sides behind an ornate arched opening, with daylight visible through the fabric",
-      "caption": "The supplied dressed view shows the arch framing the fabric in front of the concealed curtain arrangement."
+      "caption": "Rectangular voiles on concealed level tracks, dressed within the decorative arch. The architecture provides the visible curved outline."
     },
     {
       "src": "/projects/portfolio/voiles-behind-arch-tie-detail.webp",
@@ -45,35 +58,86 @@
       "width": 831,
       "height": 1280,
       "alt": "A supplied room view with three voile-covered arched openings behind an ornate sofa and beneath a chandelier",
-      "caption": "An additional supplied room view shows three arches as a repeated architectural feature. The visible opening shapes frame the pale fabric behind them."
+      "caption": "The same project includes this supplied room view with three visible arches. The opening shapes frame the pale fabric behind them."
     },
     {
       "src": "/projects/portfolio/voiles-behind-arch-interior.webp",
       "width": 804,
       "height": 1280,
       "alt": "Voile gathered to one side behind an ornate arch, with decorative sculpture in the foreground",
-      "caption": "This supplied interior view records another gathered arrangement and the relationship between the voile, decorative arch and room furnishings."
+      "caption": "Another view from the same project records a gathered arrangement beside the decorative arch and room furnishings."
     }
   ],
   "services": [
-    {"href": "/arched-window-curtains", "label": "Arched-window curtain arrangements"},
-    {"href": "/curtain-tiebacks", "label": "Curtain tiebacks and dressing"},
-    {"href": "/curtain-fabrics", "label": "Fabric selection and behaviour"},
-    {"href": "/curtain-tracks", "label": "Specialist curtain-track guidance"},
-    {"href": "/professionals/specifier-resources", "label": "Architectural coordination resources"},
-    {"href": "/curtain-care-and-styling", "label": "Curtain care and styling"},
-    {"href": "/services/measure-consultation", "label": "Specialist survey and consultation"}
+    {
+      "href": "/arched-window-curtains",
+      "label": "Arched-window curtain arrangements"
+    },
+    {
+      "href": "/curtain-tiebacks",
+      "label": "Curtain tiebacks and dressing"
+    },
+    {
+      "href": "/curtain-fabrics",
+      "label": "Fabric selection and behaviour"
+    },
+    {
+      "href": "/curtain-tracks",
+      "label": "Specialist curtain-track guidance"
+    },
+    {
+      "href": "/professionals/specifier-resources",
+      "label": "Architectural coordination resources"
+    },
+    {
+      "href": "/curtain-care-and-styling",
+      "label": "Curtain care and styling"
+    },
+    {
+      "href": "/services/measure-consultation",
+      "label": "Specialist survey and consultation"
+    }
   ],
   "caseStudy": {
     "reference": "APX-CS-0011",
     "status": "draft",
-    "seoDescription": "Apex-installed voiles positioned behind decorative arches so the architecture frames the fabric, with concealed-space planning, dressing and installation photographs.",
+    "seoDescription": "Drawable rectangular voiles installed by Apex on level tracks concealed behind decorative arches, with five project photographs and space-planning insight.",
     "specifications": [
-      {"label": "Architectural feature", "value": "Arched openings", "evidence": "owner-confirmed"},
-      {"label": "Fabric treatment", "value": "Voiles", "evidence": "owner-confirmed"},
-      {"label": "Curtain position", "value": "Behind the arches", "evidence": "owner-confirmed"},
-      {"label": "Construction approach", "value": "Conventional curtain shape; the opening creates the arched appearance", "evidence": "owner-confirmed"},
-      {"label": "Confirmed Apex service", "value": "Installation", "evidence": "owner-confirmed"}
+      {
+        "label": "Architectural feature",
+        "value": "Arched openings",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Fabric treatment",
+        "value": "Voiles",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Curtain position",
+        "value": "Behind the arches",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Construction approach",
+        "value": "Standard rectangular voiles; the opening creates the arched appearance",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Track arrangement",
+        "value": "Level tracks concealed behind the arches",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Operation",
+        "value": "Voiles can be drawn",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Confirmed Apex service",
+        "value": "Installation",
+        "evidence": "owner-confirmed"
+      }
     ],
     "chapters": [
       {
@@ -81,8 +145,8 @@
         "label": "The architectural solution",
         "title": "The arch frames a conventional curtain",
         "paragraphs": [
-          "Apex describes installing the voiles behind the arches using a conventional curtain shape. From the room, the opening in front of the fabric provides the curved outline. The treatment therefore appears to belong to the arch without depending on the visible fabric edge being cut to that same curve.",
-          "This is an important distinction between the shape seen from the room and the arrangement supporting the cloth behind it. Looking only at the front elevation can make two quite different curtain solutions appear similar. The position of the hanging line and the space available behind the opening determine what is actually possible.",
+          "Apex installed standard rectangular voiles on level tracks concealed behind the arches. From the room, the opening in front of the fabric provides the curved outline. The treatment therefore appears to belong to the arch without requiring the fabric to be cut to that same curve.",
+          "The voiles can be drawn along the level tracks behind the architectural frame. The visible arch and the route of travel are separate: the curtain does not need to climb the rising curve of the opening. Space behind the arch allows a conventional rectangular treatment to sit within a shaped composition.",
           "The supplied dressed views show pale fabric within decorative mouldings, with folds gathered towards the sides. The architectural frame remains prominent, while the curtain arrangement occupies the space behind it."
         ]
       },
@@ -100,11 +164,10 @@
       {
         "id": "support-and-everyday-use",
         "label": "Support and everyday use",
-        "title": "Resolve the hidden arrangement before the final dressing",
-        "context": "coordination",
+        "title": "A drawable curtain behind a fixed architectural frame",
         "paragraphs": [
-          "A conventional curtain positioned behind an arch should be specified around its intended use, rather than around concealment alone. For a new project, agree whether the fabric is retained in place or intended to draw, where it will gather and how the glazing remains accessible.",
-          "The supplied photographs show fabric in different dressed and fitting arrangements, but they are not a complete operating sequence. The exact track route, operating method and hardware model for this record are still being confirmed. No motorisation, fixed-glider detail or full opening range is inferred from the images.",
+          "The owner confirms that the voiles are drawable and supported on level tracks behind the arches. This provides a moving curtain arrangement while the decorative frame stays visually prominent in front. The method depends on the rear space accommodating the hanging line and the fabric throughout its intended movement.",
+          "All five supplied photographs belong to one project. They record dressed fabric, installation activity and different interior views, rather than a complete opening sequence. The precise control method, track model and measured opening range have not been supplied; drawable does not establish manual or motorised operation.",
           "Whichever hardware is chosen for comparable work, its support must be appropriate for the actual substrate and complete curtain. Fixings, clearances and release points need to be coordinated behind the arch before the final appearance is agreed. This is an individual specification decision rather than a standard detail that can be copied from a photograph."
         ]
       },
@@ -140,7 +203,7 @@
         ]
       }
     ],
-    "evidenceNote": "The owner confirms that Apex installed conventionally shaped voiles behind the arches so the opening creates an arched appearance, and recommends assessing this method where there is sufficient space behind the arch. Dimensions, precise track alignment, operating method, heading, product models and measuring/manufacturing scope remain unrecorded. The relationship of all five supplied views to a single project is awaiting confirmation. No person, location, installation date or measured performance result is inferred. APX-CS-0011 is an editorial reference.",
+    "evidenceNote": "The owner confirms one project across all five photographs, Apex installation, standard rectangular voiles, level tracks concealed behind the arches and a drawable arrangement. The openings provide the apparent arched curtain outline. Dimensions, heading, control method, product models, exact fixings and measuring/manufacturing scope remain unrecorded. No person, location, installation date or measured performance result is inferred. APX-CS-0011 is an editorial reference.",
     "consultationHref": "/architectural-curtain-project-planner?window=arched"
   }
 }

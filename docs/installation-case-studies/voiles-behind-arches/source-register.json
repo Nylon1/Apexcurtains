@@ -6,7 +6,12 @@
     {
       "text": "These arches - we installed the voiles behind as normally shaped curtains - but created the illusion of arched shaped - if there is space behind arch - this is the best method -",
       "source": "Owner message with five photographs",
-      "interpretation": "Apex installation, voiles positioned behind the arches using conventional curtain shapes, architectural framing creates apparent arch shape, preferred subject to available rear space. Rectangular construction, level track alignment, operation and single-project relationship requested separately rather than inferred."
+      "interpretation": "Initial installation and behind-arch method notes; the subsequent owner clarification confirms rectangular construction, level tracks, drawability and single-project photograph association."
+    },
+    {
+      "text": "Yes exactly - can be drawn - hung from behind - pictures are from 1 project",
+      "source": "Owner confirmation in this conversation, responding to the explicit question about standard rectangular voiles, level tracks concealed behind the arches, drawability and one-project photo association.",
+      "interpretation": "Standard rectangular voiles on level tracks behind arches, drawable arrangement, all five images from one project confirmed. Manual versus powered controls and product details remain unrecorded."
     }
   ],
   "photographs": {
@@ -49,11 +54,7 @@
       "supports": "Existing guidance distinguishes level support above the arch, fixed shaped arrangements and plan curves; no service page content is changed."
     }
   ],
-  "pendingOwnerFacts": [
-    "Standard rectangular voiles and level-track alignment",
-    "Fixed or drawing operation",
-    "Whether all five photographs belong to the same project"
-  ],
+  "pendingOwnerFacts": [],
   "limits": [
     "No track/motor manufacturer, heading construction, dimensions, mass, fullness or lining supplied.",
     "Apex installation confirmed; measuring and making scope not inferred.",
@@ -64,5 +65,10 @@
     "Apex preferred-method statement is conditional on rear space, support, clearance and access, not a universal best-system claim.",
     "APX-CS-0009 remains withheld and unregistered; APX-CS-0010 remains a separate review draft."
   ],
-  "publication": "Draft noindex/nofollow in preview, blocked in production, excluded from the 39-project gallery/sitemap. No publication date."
+  "publication": "Draft noindex/nofollow in preview, blocked in production, excluded from the 39-project gallery/sitemap. No publication date.",
+  "unrecordedFacts": [
+    "Dimensions and heading",
+    "Track manufacturer/model, control method and exact fixings",
+    "Measuring and manufacturing scope"
+  ]
 }
