@@ -10,6 +10,8 @@ const configuration = {
   'wall-coverage': { directory: 'wall-coverage', slug: 'wide-wall-heavy-pinch-pleat-curtains', specificationRows: 8, challengeId: 'architectural-challenge', challengePattern: /surrounding wall areas/ },
   'seven-metre': { directory: 'seven-metre-motorised', slug: 'seven-metre-layered-motorised-curtains', specificationRows: 10, challengeId: 'project-scale', challengeLabel: 'The scale of the project', challengePattern: /both motorised and mains powered/ },
   'curved-motorised': { directory: 'curved-motorised-room', slug: 'wide-curved-motorised-pencil-pleat-curtains', specificationRows: 8, challengeId: 'curved-architecture', challengeLabel: 'The curved architecture', challengePattern: /Specialist technical design and planning/, prefill: 'Curved or bay', photoCount: 3 },
+  'arched-voile': { directory: 'arched-voile', slug: 'lightweight-voile-following-arched-window', specificationRows: 6, challengeId: 'arched-window-shape', challengeLabel: 'The window shape', challengePattern: /lightweight voile/, prefill: 'Arched', photoCount: 2 },
+  'behind-arches': { directory: 'voiles-behind-arches', slug: 'voiles-behind-decorative-arches', specificationRows: 7, challengeId: 'architecture-frames-fabric', challengeLabel: 'The architectural solution', challengePattern: /Apex installed standard rectangular voiles/, prefill: 'Arched', photoCount: 5 },
 }[key];
 if (!configuration) throw new Error('Unknown review study');
 const { slug, specificationRows, challengeId, challengePattern, prefill } = configuration;
@@ -20,6 +22,8 @@ const publication = {
   'wall-coverage': require('../lib/installation-wide-wall-curtains.json').caseStudy,
   'seven-metre': require('../lib/installation-seven-metre-motorised.json').caseStudy,
   'curved-motorised': require('../lib/installation-curved-motorised-room.json').caseStudy,
+  'arched-voile': require('../lib/installation-arched-voile.json').caseStudy,
+  'behind-arches': require('../lib/installation-voiles-behind-arches.json').caseStudy,
 }[key];
 const published = publication.status === 'approved';
 const projectCount = 39;
@@ -68,6 +72,14 @@ async function settle(page) {
       if (key === 'curved-motorised') {
         assert.equal(await page.locator('.portfolio-photograph').count(), configuration.photoCount);
         assert.match(await page.locator('#mains-and-maintenance').textContent(), /fitted system is mains powered/);
+      }
+      if (key === 'arched-voile') {
+        assert.equal(await page.locator('.portfolio-photograph').count(), configuration.photoCount);
+        assert.match(await page.locator('#operation-and-support').textContent(), /fixed gliders inside the curved track/);
+      }
+      if (key === 'behind-arches') {
+        assert.equal(await page.locator('.portfolio-photograph').count(), configuration.photoCount);
+        assert.match(await page.locator('#space-behind-arch').textContent(), /no universal minimum pocket dimension/);
       }
       const graph = (await page.locator('main script[type="application/ld+json"]').allTextContents()).map(JSON.parse).flatMap(s => s['@graph'] || []);
       assert.ok(graph.some(s => s['@type'] === 'Article'));

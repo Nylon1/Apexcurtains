@@ -1,0 +1,15 @@
+{
+  "authorisation": "Publish all drafts",
+  "source": "Owner instruction in this conversation on 21 December 2026 after the arched-case-study and engineering-article draft reviews.",
+  "references": ["APX-CS-0010", "APX-CS-0011"],
+  "approvedScope": "Publish the two reviewed arched-window installation stories in PR #69, using the owner's confirmations and existing genuine photographs.",
+  "excluded": "APX-CS-0009 remains the separately withheld and unregistered installation. Older Media Studio and business dashboard programmes are outside this website publication release.",
+  "publicationDate": "2026-12-21",
+  "limits": "Publication does not supply unknown dimensions, product models, exact fixing details, control method for drawable voiles, missing manufacturing scope, identities or installation dates. Existing evidence limits remain in force.",
+  "baseline": {
+    "commit": "ccc7f71cf65c19e5edfb9ad288d8a1c150a297a8",
+    "deployment": "dpl_D8gtVVo2bSsX6H3Tv9zxtwTEpfbM",
+    "tag": "apex-publications-pre-release-2026-12-21"
+  },
+  "workflow": "Protected exact-head PR merge after required checks, Git-triggered deployment and live verification. No database migration, CMS write, performance-gate change or admin platform activation."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "source": "1-Photo-2.jpg",
+    "file": "public/projects/portfolio/arched-window-lightweight-voile.webp",
+    "width": 589,
+    "height": 1280,
+    "bytes": 40446,
+    "sourceSha256": "5453044edb0c490a7a0fb8640e9647a9ee88d932a086810552a4959f4d4ef9d0"
+  },
+  {
+    "source": "2-Photo-3.jpg",
+    "file": "public/projects/portfolio/arched-window-voile-heading-view.webp",
+    "width": 780,
+    "height": 1280,
+    "bytes": 59034,
+    "sourceSha256": "8622da2e3929c96ccae0d89e7dc38ab17caf02816f80b4f6549d412b4520e871"
+  }
+]

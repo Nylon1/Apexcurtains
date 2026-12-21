@@ -1,0 +1,31 @@
+{
+  "caseStudy": "APX-CS-0011",
+  "status": "Review draft; production unchanged",
+  "checkedAt": "2026-12-21",
+  "confirmedScope": "Apex installed drawable rectangular voiles on level tracks concealed behind the arches; all five images belong to one project",
+  "hostedBuild": "Vercel READY for 4ee5dc83e4272ddf2cbfad0fca3063640592d8ca",
+  "targetedLint": "passed",
+  "portfolioTests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "responsiveWidths": [
+    1440,
+    390,
+    360
+  ],
+  "browserEvidence": "browser-review.json",
+  "accessibility": "No main-content WCAG 2 A/AA or WCAG 2.1 AA violations found",
+  "photography": "Five original supplied images; full framing and embedded credits retained; all five photo dialogs/Escape checked",
+  "consultation": "Editable Arched context; no dimensions prefilled; no enquiry submitted",
+  "publicationBoundary": "Noindex/nofollow preview draft, unavailable in production and outside the 39-project gallery/sitemap; no publication date",
+  "regression": "Fixed arch-following case APX-CS-0010 is unchanged; its prior shared-build browser checks remain recorded separately.",
+  "limits": [
+    "Control method, heading, track models, dimensions and measuring/manufacturing scope remain unrecorded",
+    "No dimensions, product identity, universal recess size, privacy guarantee or fabrication scope invented",
+    "No new Lighthouse/field-performance result or physical-phone test claimed",
+    "APX-CS-0009 remains internal and unregistered"
+  ],
+  "projectAssociation": "All five photographs owner-confirmed as one project",
+  "specificationRows": 7
+}

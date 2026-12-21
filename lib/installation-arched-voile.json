@@ -1,0 +1,184 @@
+{
+  "title": "Fixed lightweight voile following an arched window",
+  "label": "Private arched-window project",
+  "summary": "Lightweight voile follows the curved upper line of this arched window on a curved track with fixed gliders. The fixed arrangement retains the fabric along the shape of the arch, rather than providing a conventional draw-across curtain. The supplied room view shows the fine fabric across the glazing beneath a deep reveal, with the window outline and exterior still visible. A second view exposes more of the hanging line while the fabric is being handled. This case study connects the confirmed fixed-track solution with the appeal of semi-privacy, soft fabric folds and an architectural shape that remains legible.",
+  "category": "Fixed arch-following voile",
+  "room": "Arched glazed interior",
+  "themes": [
+    "Shaped windows",
+    "Voiles",
+    "Installation"
+  ],
+  "technical": {
+    "title": "A curved track with fixed gliders",
+    "text": "Lightweight voile follows the arch on a curved track with fixed gliders. The treatment is fixed rather than intended for everyday drawing."
+  },
+  "interior": {
+    "title": "Keep the architecture visible through the fabric",
+    "text": "A fine pale layer sits within the arched reveal, with the glazing, exterior view and warm timber floor visible in the supplied photographs."
+  },
+  "facts": [
+    {
+      "label": "Window shape",
+      "value": "Arched"
+    },
+    {
+      "label": "Fabric",
+      "value": "Lightweight voile"
+    },
+    {
+      "label": "Operation",
+      "value": "Fixed voile"
+    }
+  ],
+  "media": [
+    {
+      "src": "/projects/portfolio/arched-window-lightweight-voile.webp",
+      "width": 589,
+      "height": 1280,
+      "alt": "Lightweight pale voile following the curved top of an arched glazed opening above a timber floor",
+      "caption": "The supplied room view shows the voile across the glazing with its upper line following the arch. Original framing, including its black borders, is retained."
+    },
+    {
+      "src": "/projects/portfolio/arched-window-voile-heading-view.webp",
+      "width": 780,
+      "height": 1280,
+      "alt": "A second view of the arched opening with more glazing exposed and a person reaching towards the voile heading",
+      "caption": "The second supplied view exposes more of the hanging line while the fabric is being handled. The owner confirms a fixed treatment, so this is not presented as an everyday opening position."
+    }
+  ],
+  "services": [
+    {
+      "href": "/arched-window-curtains",
+      "label": "Arched-window curtain arrangements"
+    },
+    {
+      "href": "/curtain-fabrics",
+      "label": "Fabric selection and behaviour"
+    },
+    {
+      "href": "/curtain-headings",
+      "label": "Curtain heading choices"
+    },
+    {
+      "href": "/curtain-tracks",
+      "label": "Specialist curtain-track guidance"
+    },
+    {
+      "href": "/professionals/specifier-resources",
+      "label": "Architectural coordination resources"
+    },
+    {
+      "href": "/curtain-care-and-styling",
+      "label": "Curtain dressing and care"
+    },
+    {
+      "href": "/services/measure-consultation",
+      "label": "Specialist survey and consultation"
+    }
+  ],
+  "caseStudy": {
+    "reference": "APX-CS-0010",
+    "status": "approved",
+    "seoDescription": "Fixed lightweight voile following an arched window on a curved track with fixed gliders, with original photographs and semi-privacy considerations.",
+    "specifications": [
+      {
+        "label": "Window geometry",
+        "value": "Arched",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Fabric description",
+        "value": "Lightweight voile",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Treatment outline",
+        "value": "Follows the shape of the arch",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Operation",
+        "value": "Fixed voile",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Supporting arrangement",
+        "value": "Curved track with fixed gliders inside",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Photographic record",
+        "value": "Room view and closer heading/window view",
+        "evidence": "photograph"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "arched-window-shape",
+        "label": "The window shape",
+        "title": "A curved head that remains part of the composition",
+        "paragraphs": [
+          "The defining feature of this opening is its rounded upper outline. The curved reveal and window head sit above tall glazing, with the voile following that shape rather than establishing a separate horizontal line above it. The owner confirms lightweight voile on a curved track with fixed gliders.",
+          "In the wider photograph, the glazing and exterior scene remain visible through the fabric. The arch is still legible as part of the room, while the fine vertical folds give the opening a softer surface. The relationship between the fabric line and the reveal is the central design detail.",
+          "The second view reveals more of the shaped hanging line and the glazing below it while a person handles the fabric. It is useful evidence of the arrangement, but not a demonstration of routine opening: the owner confirms that the voile is fixed."
+        ]
+      },
+      {
+        "id": "lightweight-voile",
+        "label": "The fabric choice",
+        "title": "Light and a degree of screening",
+        "paragraphs": [
+          "The lightweight fabric allows the form of the window to remain visible. Against the pale reveal, its folds create a fine repeated rhythm without the visual mass of a heavier outer curtain. This is particularly relevant where the curved upper outline is the feature the treatment follows.",
+          "For comparable projects, voile selection should consider drape, transparency and how the cloth behaves beneath a shaped heading. A fabric sample viewed against the actual glazing is more useful than judging its appearance from a small flat swatch alone.",
+          "For customers considering voile for semi-privacy, the distinction from an opaque curtain matters. Fine fabric can reduce direct views in suitable daytime conditions, while keeping some visual connection with the exterior. Visibility changes with the cloth, viewing angle and balance of indoor and outdoor light; it should not be relied on for guaranteed privacy after dark."
+        ]
+      },
+      {
+        "id": "shaped-hanging-line",
+        "label": "The shaped hanging line",
+        "title": "The elevation matters as much as the width",
+        "context": "coordination",
+        "paragraphs": [
+          "This installation uses a curved track with fixed gliders to follow the rising and falling upper outline. The fixed gliders retain the voile's attachment positions along that shaped line. The solution does not depend on a conventional curtain travelling over the arch.",
+          "For a similar opening, surveying should record the crown, the points where the arch meets the sides, the reveal depth and the intended position of the fabric. An arch need not be perfectly circular or symmetrical. A photograph is useful for the first discussion, but is not a fabrication template.",
+          "A shaped hanging line also changes the relationship between the attachment points and the agreed hem position. For comparable work, the making and hanging strategy must be coordinated with the actual profile. The recorded solution here is a curved track with fixed gliders; its manufacturer, radius, attachment spacing and heading construction have not been supplied."
+        ]
+      },
+      {
+        "id": "operation-and-support",
+        "label": "The fixed-track solution",
+        "title": "Fixed gliders retain the arch-following line",
+        "paragraphs": [
+          "The owner confirms a fixed voile, supported by fixed gliders inside the curved track. Keeping the gliders in their intended positions retains the distribution of the fabric along the arch instead of treating the rising sections as a normal draw-across route.",
+          "Fixed describes the everyday arrangement. It does not remove the need to plan how the voile can be released, cleaned and rehung by an appropriate person. For comparable openings, the access needed for window cleaning, handles and any opening leaves should also be considered alongside the retained fabric.",
+          "The photographs do not establish the exact glider-locking mechanism, fixing background or release method. Those details should be confirmed for the selected hardware. A generic bendable bay track is not, by itself, a specification for a fixed vertical arch, and no universal fixing capacity or product identity is assigned here."
+        ]
+      },
+      {
+        "id": "interior-composition",
+        "label": "The interior",
+        "title": "Fine folds against a deep reveal and warm timber",
+        "paragraphs": [
+          "The pale voile sits against the deeper wall colour around the reveal. Below, the timber floor introduces a warmer surface and a stronger pattern. The fine fabric folds connect these contrasting areas without hiding the arched upper line.",
+          "A low cabinet with a curved end is visible beside the opening, while the exterior balustrade and trees can be seen through the glazing. These are observations from the supplied room views, rather than a claim about a commissioned furniture scheme or a particular interior style.",
+          "The first photograph shows fabric gathering at the floor in places. An agreed hem position should be part of the making brief for any comparable project; the image alone does not establish an intended floor allowance. Exact fibre composition, shade and fullness also remain unrecorded."
+        ]
+      },
+      {
+        "id": "planning-a-similar-arch",
+        "label": "Planning a similar project",
+        "title": "Start with the shape and intended everyday use",
+        "context": "coordination",
+        "paragraphs": [
+          "For a similar arched window, begin with a complete room view, a closer image of the curved head and any available drawings. Approximate dimensions can help explain the scale, provided they are clearly distinguished from the measurements needed to make and fit the final treatment.",
+          "Discuss whether the priority is a fixed treatment following the arch, preserving the shape above a separate level curtain, or covering the whole opening with a moving curtain elsewhere. A fixed voile can suit the first approach, while the actual privacy requirement and access to the glazing need their own assessment.",
+          "This photographic study illustrates the appearance of lightweight voile held along an arch by fixed gliders. It records that particular approach without suggesting every arched window can use identical hardware. The related arched-window guide and consultation route help establish what suits the individual opening."
+        ]
+      }
+    ],
+    "evidenceNote": "The owner confirms an arched window, lightweight fixed voile and a curved track with fixed gliders inside. Two supplied photographs record the arrangement; the second shows fabric being handled rather than normal draw operation. Dimensions, heading, track model, fixing/release detail, Apex's exact measuring/making/fitting scope, location and installation date remain unrecorded. The person shown is not identified. APX-CS-0010 is an editorial reference.",
+    "consultationHref": "/architectural-curtain-project-planner?window=arched",
+    "publishedAt": "2026-12-21"
+  }
+}
