@@ -1,7 +1,7 @@
 {
   "reference": "APX-CS-0010",
   "slug": "lightweight-voile-following-arched-window",
-  "status": "Review draft; no publication authorisation",
+  "status": "Approved for publication by owner instruction Publish all drafts on 21 December 2026.",
   "ownerConfirmations": [
     {
       "text": "Arches window - light weight voile - followed the shape of the arch -",
@@ -70,5 +70,6 @@
     "No dimension derived from the person, floorboards, glazing divisions or camera perspective.",
     "APX-CS-0009 remains withheld and is not replaced or included."
   ],
-  "publication": "Draft only, noindex/nofollow in preview, blocked in production and absent from the 39-project gallery/sitemap. No publication date."
+  "publication": "Draft only, noindex/nofollow in preview, blocked in production and absent from the 39-project gallery/sitemap. No publication date.",
+  "publicationApproval": "../release-69/publication-approval.json"
 }

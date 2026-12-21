@@ -14,7 +14,7 @@
     "pagePattern": "/gallery/[existing-project-slug]",
     "reuse": "Expand existing project records in place. A newly supplied installation receives one new record. The Journal remains separate.",
     "database": "No migration or production CMS change",
-    "draft": "Eight case studies are approved and live. APX-CS-0010 fixed arch-following voile and APX-CS-0011 conventional voiles behind decorative arches are review drafts in PR #69, unavailable in production and absent from the gallery/sitemap. The separately withheld APX-CS-0009 remains internal and unregistered."
+    "draft": "Ten case studies are approved for publication, including APX-CS-0010 and APX-CS-0011 under the owner instruction Publish all drafts on 21 December 2026. APX-CS-0009 remains separately withheld, internal and unregistered. Synthetic unapproved drafts remain excluded from production and sitemap."
   },
   "editorial": {
     "summaryWords": [

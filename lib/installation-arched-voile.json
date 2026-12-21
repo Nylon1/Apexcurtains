@@ -79,7 +79,7 @@
   ],
   "caseStudy": {
     "reference": "APX-CS-0010",
-    "status": "draft",
+    "status": "approved",
     "seoDescription": "Fixed lightweight voile following an arched window on a curved track with fixed gliders, with original photographs and semi-privacy considerations.",
     "specifications": [
       {
@@ -178,6 +178,7 @@
       }
     ],
     "evidenceNote": "The owner confirms an arched window, lightweight fixed voile and a curved track with fixed gliders inside. Two supplied photographs record the arrangement; the second shows fabric being handled rather than normal draw operation. Dimensions, heading, track model, fixing/release detail, Apex's exact measuring/making/fitting scope, location and installation date remain unrecorded. The person shown is not identified. APX-CS-0010 is an editorial reference.",
-    "consultationHref": "/architectural-curtain-project-planner?window=arched"
+    "consultationHref": "/architectural-curtain-project-planner?window=arched",
+    "publishedAt": "2026-12-21"
   }
 }

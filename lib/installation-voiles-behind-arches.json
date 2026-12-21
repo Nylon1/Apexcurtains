@@ -100,7 +100,7 @@
   ],
   "caseStudy": {
     "reference": "APX-CS-0011",
-    "status": "draft",
+    "status": "approved",
     "seoDescription": "Drawable rectangular voiles installed by Apex on level tracks concealed behind decorative arches, with five project photographs and space-planning insight.",
     "specifications": [
       {
@@ -204,6 +204,7 @@
       }
     ],
     "evidenceNote": "The owner confirms one project across all five photographs, Apex installation, standard rectangular voiles, level tracks concealed behind the arches and a drawable arrangement. The openings provide the apparent arched curtain outline. Dimensions, heading, control method, product models, exact fixings and measuring/manufacturing scope remain unrecorded. No person, location, installation date or measured performance result is inferred. APX-CS-0011 is an editorial reference.",
-    "consultationHref": "/architectural-curtain-project-planner?window=arched"
+    "consultationHref": "/architectural-curtain-project-planner?window=arched",
+    "publishedAt": "2026-12-21"
   }
 }

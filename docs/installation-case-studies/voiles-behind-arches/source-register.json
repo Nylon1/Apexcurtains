@@ -1,7 +1,7 @@
 {
   "reference": "APX-CS-0011",
   "slug": "voiles-behind-decorative-arches",
-  "status": "Review draft; publication not authorised",
+  "status": "Approved for publication by owner instruction Publish all drafts on 21 December 2026.",
   "ownerConfirmations": [
     {
       "text": "These arches - we installed the voiles behind as normally shaped curtains - but created the illusion of arched shaped - if there is space behind arch - this is the best method -",
@@ -70,5 +70,6 @@
     "Dimensions and heading",
     "Track manufacturer/model, control method and exact fixings",
     "Measuring and manufacturing scope"
-  ]
+  ],
+  "publicationApproval": "../release-69/publication-approval.json"
 }
