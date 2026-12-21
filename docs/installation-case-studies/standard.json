@@ -1,13 +1,13 @@
 {
   "name": "Apex Architectural Installation Case Study Standard",
-  "revision": "R02",
+  "revision": "R03",
   "status": "Evidence-led installation case-study standard",
   "programme": {
     "target": 30,
     "priority": "Tall, double-height and oversized installations",
-    "completeReferenceDrafts": 2,
-    "remaining": 22,
-    "approvedForPublication": 8
+    "completeReferenceDrafts": 0,
+    "remaining": 20,
+    "approvedForPublication": 10
   },
   "infrastructure": {
     "library": "/gallery",
