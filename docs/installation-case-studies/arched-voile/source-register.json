@@ -1,0 +1,70 @@
+{
+  "reference": "APX-CS-0010",
+  "slug": "lightweight-voile-following-arched-window",
+  "status": "Review draft; no publication authorisation",
+  "ownerConfirmations": [
+    {
+      "text": "Arches window - light weight voile - followed the shape of the arch -",
+      "source": "Owner message with two supplied photographs",
+      "interpretation": "Arched window, lightweight voile and arch-following outline confirmed. No measurements, operating method, heading or hardware model supplied."
+    }
+  ],
+  "photographs": {
+    "attachmentFolder": "2AF5B201-71B5-42DB-AC11-732C6B4EDBD0",
+    "attachments": [
+      "1-Photo-2.jpg",
+      "2-Photo-3.jpg"
+    ],
+    "selected": [
+      "1-Photo-2.jpg",
+      "2-Photo-3.jpg"
+    ],
+    "roles": [
+      "Room view with voile across glazing",
+      "Second view with more glazing and hanging line visible, and a person at the heading"
+    ],
+    "processing": "Orientation and WebP conversion only. Original framing, black borders and visible room/fabric details retained. No retouching, upscaling, face identification, generated evidence or invented operating sequence.",
+    "mediaRecord": "media-record.json",
+    "permission": "Owner supplied photographs in the continuing genuine-installation case-study programme; previous reuse approval retained. Exact individual identity and employment role are not inferred."
+  },
+  "manufacturerReferences": [
+    {
+      "id": "ks",
+      "url": "https://www.forestgroup.com/user_files/download_files/download_2502_FOREST_KS_NEW_EN_150926_WEB.pdf",
+      "pages": 8,
+      "sha256": "af923c0c3712c08ca78b3ae48d26f590a0d9a7c8339a682df3bed0b6d947d357",
+      "title": "Forest KS brochure - September 2026",
+      "referencePages": "2-4",
+      "checked": "2026-11-27",
+      "role": "Existing governed reference for special-shaped track possibilities only; no installed manufacturer/model attributed."
+    },
+    {
+      "url": "https://www.forestgroup.com/uk/products/ks-klick-system",
+      "checked": "2026-12-21",
+      "supports": "Current product-specific bending and shaped possibilities; orientation and actual operation still require individual assessment.",
+      "limits": "No radius, loading, mounting, carrier detail or operating capability is applied to the installation."
+    }
+  ],
+  "existingGuidance": {
+    "route": "/arched-window-curtains",
+    "source": "lib/architectural-windows/shaped-pages.ts",
+    "relationship": "Extends the portfolio with a photographic arch-following example. The existing guide distinguishes curved plan routes, vertical arches, fixed treatments and level-track alternatives. No existing service content or URL is changed."
+  },
+  "pendingOwnerFacts": [
+    "Apex measuring, making and installation scope",
+    "Height, width and measurement references",
+    "Whether fixed, manually drawn or otherwise operated",
+    "Heading, track model and retention arrangement"
+  ],
+  "limits": [
+    "Do not identify the heading as wave, pencil pleat, eyelet or another construction from appearance alone.",
+    "Do not infer operation or maximum travel from a person reaching towards the heading.",
+    "The views do not document a full operating cycle or before-and-after sequence.",
+    "Do not transfer plan-bending limits to a rising/falling arch in elevation.",
+    "No measured privacy, blackout, light, thermal or acoustic result claimed.",
+    "No historic designation, location, installation date, crew identity or employment status inferred.",
+    "No dimension derived from the person, floorboards, glazing divisions or camera perspective.",
+    "APX-CS-0009 remains withheld and is not replaced or included."
+  ],
+  "publication": "Draft only, noindex/nofollow in preview, blocked in production and absent from the 39-project gallery/sitemap. No publication date."
+}

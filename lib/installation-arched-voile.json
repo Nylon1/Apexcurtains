@@ -1,0 +1,174 @@
+{
+  "title": "Lightweight voile following an arched window",
+  "label": "Private arched-window project",
+  "summary": "Lightweight voile follows the curved upper line of this arched window, keeping the shape of the opening visible through a fine fabric layer. The supplied room view shows the voile spread across the glazing beneath a deep curved reveal. A second view reveals more of the window and the shaped hanging line, with a person reaching towards the heading. Together, the photographs connect the architectural outline with the way the fabric is supported. This case study explores the visible treatment, the appeal of lightweight voile and the project-specific surveying, support and operating decisions that an arch-following arrangement requires.",
+  "category": "Arch-following voile",
+  "room": "Arched glazed interior",
+  "themes": [
+    "Shaped windows",
+    "Voiles",
+    "Installation"
+  ],
+  "technical": {
+    "title": "Follow the arch in elevation",
+    "text": "A lightweight voile treatment following the curved upper outline of an arched opening. The exact hardware and operating arrangement remain unrecorded."
+  },
+  "interior": {
+    "title": "Keep the architecture visible through the fabric",
+    "text": "A fine pale layer sits within the arched reveal, with the glazing, exterior view and warm timber floor visible in the supplied photographs."
+  },
+  "facts": [
+    {
+      "label": "Window shape",
+      "value": "Arched"
+    },
+    {
+      "label": "Fabric",
+      "value": "Lightweight voile"
+    },
+    {
+      "label": "Arrangement",
+      "value": "Follows the arch"
+    }
+  ],
+  "media": [
+    {
+      "src": "/projects/portfolio/arched-window-lightweight-voile.webp",
+      "width": 589,
+      "height": 1280,
+      "alt": "Lightweight pale voile following the curved top of an arched glazed opening above a timber floor",
+      "caption": "The supplied room view shows the voile across the glazing with its upper line following the arch. Original framing, including its black borders, is retained."
+    },
+    {
+      "src": "/projects/portfolio/arched-window-voile-heading-view.webp",
+      "width": 780,
+      "height": 1280,
+      "alt": "A second view of the arched opening with more glazing exposed and a person reaching towards the voile heading",
+      "caption": "The second supplied view makes more of the arch-following hanging line visible. It is not a record of the complete operating cycle or a before-and-after sequence."
+    }
+  ],
+  "services": [
+    {
+      "href": "/arched-window-curtains",
+      "label": "Arched-window curtain arrangements"
+    },
+    {
+      "href": "/curtain-fabrics",
+      "label": "Fabric selection and behaviour"
+    },
+    {
+      "href": "/curtain-headings",
+      "label": "Curtain heading choices"
+    },
+    {
+      "href": "/curtain-tracks",
+      "label": "Specialist curtain-track guidance"
+    },
+    {
+      "href": "/professionals/specifier-resources",
+      "label": "Architectural coordination resources"
+    },
+    {
+      "href": "/curtain-care-and-styling",
+      "label": "Curtain dressing and care"
+    },
+    {
+      "href": "/services/measure-consultation",
+      "label": "Specialist survey and consultation"
+    }
+  ],
+  "caseStudy": {
+    "reference": "APX-CS-0010",
+    "status": "draft",
+    "seoDescription": "A lightweight voile treatment following an arched window, with original photographs and guidance on shaped hanging lines, fabric, surveying and operation.",
+    "specifications": [
+      {
+        "label": "Window geometry",
+        "value": "Arched",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Fabric description",
+        "value": "Lightweight voile",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Treatment outline",
+        "value": "Follows the shape of the arch",
+        "evidence": "owner-confirmed"
+      },
+      {
+        "label": "Photographic record",
+        "value": "Room view and closer heading/window view",
+        "evidence": "photograph"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "arched-window-shape",
+        "label": "The window shape",
+        "title": "A curved head that remains part of the composition",
+        "paragraphs": [
+          "The defining feature of this opening is its rounded upper outline. The curved reveal and window head sit above tall glazing, with the voile following that shape rather than establishing a separate horizontal line above it. The owner identifies the fabric as lightweight voile.",
+          "In the wider photograph, the glazing and exterior scene remain visible through the fabric. The arch is still legible as part of the room, while the fine vertical folds give the opening a softer surface. The relationship between the fabric line and the reveal is the central design detail.",
+          "The second view reveals more of the shaped hanging line and the glazing below it. These photographs record the arrangement from two positions; they do not provide surveyed dimensions or establish every detail of the concealed support."
+        ]
+      },
+      {
+        "id": "lightweight-voile",
+        "label": "The fabric choice",
+        "title": "A fine layer rather than an opaque screen",
+        "paragraphs": [
+          "The lightweight fabric allows the form of the window to remain visible. Against the pale reveal, its folds create a fine repeated rhythm without the visual mass of a heavier outer curtain. This is particularly relevant where the curved upper outline is the feature the treatment follows.",
+          "For comparable projects, voile selection should consider drape, transparency and how the cloth behaves beneath a shaped heading. A fabric sample viewed against the actual glazing is more useful than judging its appearance from a small flat swatch alone.",
+          "Voile may soften daylight and reduce direct views in suitable daytime conditions, but it does not guarantee privacy. Visibility changes with the fabric and the balance of indoor and outdoor light. No customer privacy brief, blackout requirement or measured light-control result has been supplied for this installation."
+        ]
+      },
+      {
+        "id": "shaped-hanging-line",
+        "label": "The shaped hanging line",
+        "title": "The elevation matters as much as the width",
+        "context": "coordination",
+        "paragraphs": [
+          "An arch rises and falls in elevation. A track curved horizontally around a bay is a different geometry, so its bending and operating details should not simply be transferred to an arch-following treatment. The selected hardware needs assessment for the intended orientation and fabric arrangement.",
+          "For a similar opening, surveying should record the crown, the points where the arch meets the sides, the reveal depth and the intended position of the fabric. An arch need not be perfectly circular or symmetrical. A photograph is useful for the first discussion, but is not a fabrication template.",
+          "If the hanging line changes height, the making and hanging strategy must also account for the agreed hem position. Heading construction, attachment points and available clearances need to be considered together. No exact track radius, heading type or manufacture method is inferred from these photographs."
+        ]
+      },
+      {
+        "id": "operation-and-support",
+        "label": "Operation and support",
+        "title": "A shaped outline and a moving curtain are separate decisions",
+        "context": "coordination",
+        "paragraphs": [
+          "The supplied views show the fabric in different arrangements, but do not establish whether the finished treatment is fixed, manually drawn or uses another operating method. A person reaching towards the heading is not, by itself, evidence of the complete opening sequence.",
+          "For comparable work, agree how the fabric is retained along the rising sections, where any moving fabric is intended to gather and how it is released for cleaning. Those details determine the practical use of the treatment alongside its appearance.",
+          "Lightweight fabric still needs suitable support. The selected fixings must suit the actual background and hardware, with the glazing, opening parts and reveal protected during planning and fitting. No universal fixing capacity, mounting arrangement or product model is assigned to this installation."
+        ]
+      },
+      {
+        "id": "interior-composition",
+        "label": "The interior",
+        "title": "Fine folds against a deep reveal and warm timber",
+        "paragraphs": [
+          "The pale voile sits against the deeper wall colour around the reveal. Below, the timber floor introduces a warmer surface and a stronger pattern. The fine fabric folds connect these contrasting areas without hiding the arched upper line.",
+          "A low cabinet with a curved end is visible beside the opening, while the exterior balustrade and trees can be seen through the glazing. These are observations from the supplied room views, rather than a claim about a commissioned furniture scheme or a particular interior style.",
+          "The first photograph shows fabric gathering at the floor in places. An agreed hem position should be part of the making brief for any comparable project; the image alone does not establish an intended floor allowance. Exact fibre composition, shade and fullness also remain unrecorded."
+        ]
+      },
+      {
+        "id": "planning-a-similar-arch",
+        "label": "Planning a similar project",
+        "title": "Start with the shape and intended everyday use",
+        "context": "coordination",
+        "paragraphs": [
+          "For a similar arched window, begin with a complete room view, a closer image of the curved head and any available drawings. Approximate dimensions can help explain the scale, provided they are clearly distinguished from the measurements needed to make and fit the final treatment.",
+          "Discuss whether the priority is following the arch, preserving it above a separate level curtain, or covering the whole opening. The right arrangement also depends on access, the intended opening method and future removal and rehanging. Those choices should be resolved as part of the specialist assessment.",
+          "This photographic study illustrates the appearance of a lightweight arch-following voile. It does not turn that appearance into a universal operating specification. Use the related arched-window guide and consultation route to establish what is appropriate for the particular opening."
+        ]
+      }
+    ],
+    "evidenceNote": "The owner confirms an arched window, lightweight voile and a treatment following the arch. Two supplied photographs record the arrangement. Dimensions, heading, track system, operating method, retention detail, Apex's exact measuring/making/fitting scope, location and installation date are not yet recorded. The person shown is not identified. APX-CS-0010 is an editorial reference.",
+    "consultationHref": "/architectural-curtain-project-planner?window=arched"
+  }
+}

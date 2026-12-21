@@ -10,6 +10,7 @@ import pelmetBox from "../lib/installation-pelmet-box.json";
 import wideWallCurtains from "../lib/installation-wide-wall-curtains.json";
 import sevenMetreMotorised from "../lib/installation-seven-metre-motorised.json";
 import curvedMotorisedRoom from "../lib/installation-curved-motorised-room.json";
+import archedVoile from "../lib/installation-arched-voile.json";
 import type { PortfolioStory } from "../lib/portfolio-types";
 import { getInstallationReview } from "../lib/installation-case-studies";
 import { newPortfolioProjects, portfolio } from "../lib/portfolio";
@@ -22,6 +23,7 @@ test("the review draft is inaccessible in production and absent from the publish
   try {
     Object.assign(process.env, { NODE_ENV: "production", VERCEL_ENV: "production" });
     assert.equal(getInstallationReview(installationDraftSlug, fixture), null);
+    assert.equal(getInstallationReview("lightweight-voile-following-arched-window"), null);
     assert.equal(getInstallationReview("wide-curved-motorised-pencil-pleat-curtains"), null);
     assert.equal(getInstallationReview("tall-l-shaped-bedroom-curtains-and-voiles"), null);
     assert.equal(getInstallationReview("four-window-curtain-stack-back"), null);
@@ -31,6 +33,7 @@ test("the review draft is inaccessible in production and absent from the publish
     delete process.env.VERCEL_ENV;
     assert.equal(getInstallationReview(installationDraftSlug, fixture), null);
     process.env.VERCEL_ENV = "preview";
+    assert.equal(getInstallationReview("lightweight-voile-following-arched-window")?.story?.caseStudy?.status, "draft");
     assert.equal(getInstallationReview("wide-curved-motorised-pencil-pleat-curtains"), null);
     assert.equal(getInstallationReview("wide-wall-heavy-pinch-pleat-curtains"), null);
     assert.equal(getInstallationReview("seven-metre-layered-motorised-curtains"), null);
@@ -40,6 +43,7 @@ test("the review draft is inaccessible in production and absent from the publish
     assert.equal(getInstallationReview(installationDraftSlug, fixture)?.story?.caseStudy?.status, "draft");
     assert.equal(getInstallationReview("another-project"), null);
     assert.ok(!newPortfolioProjects.some((project) => project.slug === installationDraftSlug));
+    assert.ok(!newPortfolioProjects.some((project) => project.slug === "lightweight-voile-following-arched-window"));
     for (const slug of ["tall-l-shaped-bedroom-curtains-and-voiles", "four-window-curtain-stack-back", "tall-wave-curtains-pelmet-box", "wide-wall-heavy-pinch-pleat-curtains", "seven-metre-layered-motorised-curtains", "wide-curved-motorised-pencil-pleat-curtains"]) {
       assert.equal(newPortfolioProjects.filter(project => project.slug === slug).length, 1);
       assert.equal(portfolio.projects[slug].caseStudy?.status, "approved");
@@ -75,7 +79,7 @@ test("the reference preserves the owner's dimension references and does not inhe
 });
 
 test("the finished photograph and consultation destination resolve to existing assets and routes", async () => {
-  for (const story of [approved, layered, lShapedBedroom, fourWindowWall, pelmetBox, wideWallCurtains, sevenMetreMotorised, curvedMotorisedRoom]) {
+  for (const story of [approved, layered, lShapedBedroom, fourWindowWall, pelmetBox, wideWallCurtains, sevenMetreMotorised, curvedMotorisedRoom, archedVoile]) {
     for (const image of story.media) {
       const metadata = await sharp(`public${image.src}`).metadata();
       assert.equal(metadata.width, image.width);

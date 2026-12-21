@@ -6,6 +6,7 @@ import pelmetBox from "@/lib/installation-pelmet-box.json";
 import wideWallCurtains from "@/lib/installation-wide-wall-curtains.json";
 import sevenMetreMotorised from "@/lib/installation-seven-metre-motorised.json";
 import curvedMotorisedRoom from "@/lib/installation-curved-motorised-room.json";
+import archedVoile from "@/lib/installation-arched-voile.json";
 import type { Project } from "@/lib/gallery-projects";
 import type { PortfolioStory } from "@/lib/portfolio-types";
 
@@ -18,6 +19,7 @@ const installationStudies: Record<string, PortfolioStory> = {
   "wide-wall-heavy-pinch-pleat-curtains": wideWallCurtains as PortfolioStory,
   "seven-metre-layered-motorised-curtains": sevenMetreMotorised as PortfolioStory,
   "wide-curved-motorised-pencil-pleat-curtains": curvedMotorisedRoom as PortfolioStory,
+  "lightweight-voile-following-arched-window": archedVoile as PortfolioStory,
 };
 
 export const publishedInstallationStudies: Record<string, PortfolioStory> = Object.fromEntries(
