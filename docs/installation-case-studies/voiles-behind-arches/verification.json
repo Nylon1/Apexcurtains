@@ -1,0 +1,30 @@
+{
+  "caseStudy": "APX-CS-0011",
+  "status": "Review draft; production unchanged",
+  "checkedAt": "2026-12-21",
+  "confirmedScope": "Apex installed conventionally shaped voiles behind arches to let the openings frame the fabric",
+  "hostedBuild": "Vercel READY for de43515b047293dc97607598797faaf9e691accf",
+  "targetedLint": "passed",
+  "portfolioTests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "responsiveWidths": [
+    1440,
+    390,
+    360
+  ],
+  "browserEvidence": "browser-review.json",
+  "accessibility": "No main-content WCAG 2 A/AA or WCAG 2.1 AA violations found",
+  "photography": "Five original supplied images; full framing and embedded credits retained; all five photo dialogs/Escape checked",
+  "consultation": "Editable Arched context; no dimensions prefilled; no enquiry submitted",
+  "publicationBoundary": "Noindex/nofollow preview draft, unavailable in production and outside the 39-project gallery/sitemap; no publication date",
+  "regression": "Existing fixed arch-following voile APX-CS-0010 rechecked on the same hosted build at all three viewport widths; passed",
+  "limits": [
+    "Rectangular construction/level track alignment and operation await confirmation",
+    "Whether all five images belong to one project awaits owner confirmation before publication",
+    "No dimensions, product identity, universal recess size, privacy guarantee or fabrication scope invented",
+    "No new Lighthouse/field-performance result or physical-phone test claimed",
+    "APX-CS-0009 remains internal and unregistered"
+  ]
+}

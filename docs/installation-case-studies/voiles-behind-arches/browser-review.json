@@ -1,0 +1,53 @@
+{
+  "base": "https://apexcurtains-43nc-gtmsx6emw-hamzas-projects-4ef62f35.vercel.app",
+  "checkedAt": "2026-12-21T09:30:10.244Z",
+  "pages": [
+    {
+      "device": "desktop",
+      "overflow": false,
+      "brokenImages": 0,
+      "axe": [],
+      "indexablePageMetadata": false,
+      "chapterNavigation": true,
+      "photoDialog": true,
+      "relatedLinks": true,
+      "editableConsultation": true,
+      "editableConsultationPrefill": "Arched"
+    },
+    {
+      "device": "mobile",
+      "overflow": false,
+      "brokenImages": 0,
+      "axe": [],
+      "indexablePageMetadata": false,
+      "chapterNavigation": true,
+      "photoDialog": true,
+      "relatedLinks": true,
+      "editableConsultation": true,
+      "editableConsultationPrefill": "Arched"
+    },
+    {
+      "device": "smallMobile",
+      "overflow": false,
+      "brokenImages": 0,
+      "axe": [],
+      "indexablePageMetadata": false,
+      "chapterNavigation": true,
+      "photoDialog": true,
+      "relatedLinks": true,
+      "editableConsultation": true,
+      "editableConsultationPrefill": "Arched"
+    }
+  ],
+  "errors": [],
+  "enquiriesSubmitted": 0,
+  "noJavaScript": {
+    "chapters": 6,
+    "specifications": 5
+  },
+  "publicationBoundary": {
+    "publishedProjects": 39,
+    "approvedProjectListed": false,
+    "unapprovedProjectWithheld": true
+  }
+}
