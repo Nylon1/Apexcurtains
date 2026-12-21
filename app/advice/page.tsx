@@ -2,6 +2,7 @@ import { legacyAdviceDestinations, reviewedAdvice } from "@/lib/advice-editorial
 import AdvicePageClient from "@/components/advice/AdvicePageClient";
 import { createClient } from "@/lib/supabase/server";
 import type { AdvicePost } from "@/lib/advice-posts";
+import { withEngineeringArticle } from "@/lib/engineering-article";
 
 import { DressingCollectionPromo } from "@/components/advice/dressing/DressingConnections";
 
@@ -56,5 +57,5 @@ export default async function AdvicePage() {
     updated_at: item.updated_at || "",
   }));
 
-  return <AdvicePageClient posts={posts} collectionFeature={<DressingCollectionPromo />} />;
+  return <AdvicePageClient posts={withEngineeringArticle(posts) as AdvicePost[]} collectionFeature={<DressingCollectionPromo />} />;
 }

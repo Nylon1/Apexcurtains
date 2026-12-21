@@ -1,0 +1,16 @@
+{
+  "authorisation": "Publish all drafts",
+  "source": "Owner instruction in the conversation on 21 December 2026 following review of PR #70.",
+  "edition": "APX-RES-003 P01 preliminary public research edition",
+  "publicUrl": "/advice/architectural-curtain-engineering",
+  "scope": "Publish the source-reviewed research article, calculator, verified headline comparisons and conceptual access illustrations through the existing Advice presentation and inventory.",
+  "withheld": "Unconfirmed Mottura and Goelst numerical capacities remain absent from the public text, chart and calculated percentages. Internal D01 remains available only in preview/development.",
+  "assessmentLimits": "Editorial publication does not constitute supplier approval, structural design, electrical design, fixing capacity, motor clearance approval or confirmation of new Apex installation capabilities. Individual project technical assessment remains required.",
+  "baseline": {
+    "commit": "ccc7f71cf65c19e5edfb9ad288d8a1c150a297a8",
+    "deployment": "dpl_D8gtVVo2bSsX6H3Tv9zxtwTEpfbM",
+    "tag": "apex-publications-pre-release-2026-12-21"
+  },
+  "publicationDate": "2026-12-21",
+  "workflow": "Normal exact-head PR merge after checks, Git deployment and production verification. No CMS writes, storage activation, social account connections, external publishing or performance-gate changes."
+}

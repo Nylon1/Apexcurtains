@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { curtainWeight, defaultWeightInput, driveReferences, engineeringSources, referenceRatio, weightFields, type CurtainWeightInput, type WeightKey } from "@/lib/curtain-engineering";
 
-export default function EngineeringCalculators() {
+export default function EngineeringCalculators({ publicEdition = false }: { publicEdition?: boolean }) {
   const [values, setValues] = useState<Record<WeightKey, string>>(() => Object.fromEntries(Object.entries(defaultWeightInput).map(([key, value]) => [key, String(value)])) as Record<WeightKey, string>);
   const [geometry, setGeometry] = useState<"straight" | "curved">("straight");
   const numeric = Object.fromEntries(Object.entries(values).map(([key, value]) => [key, value.trim() === "" ? NaN : Number(value)])) as CurtainWeightInput;
@@ -48,6 +48,6 @@ export default function EngineeringCalculators() {
         </div>;
       })}
     </div>
-    <p className="eng-small">Mottura and Goelst references appear in the capacity comparison below. Their outstanding current-issue or configuration clarification excludes them from these calculated percentages.</p>
+    <p className="eng-small">{publicEdition ? "Unconfirmed Mottura and Goelst numerical capacities are withheld from this public edition and excluded from the calculator." : "Mottura and Goelst references appear in the capacity comparison below. Their outstanding current-issue or configuration clarification excludes them from these calculated percentages."}</p>
   </section>;
 }

@@ -1,5 +1,7 @@
 # Architectural curtain engineering draft
 
+Publication update, 21 December 2026: the owner has authorised publication with "Publish all drafts". The preliminary P01 public edition is `/advice/architectural-curtain-engineering`; its separate approval record is `publication-approval.json`. The D01 review below is retained as history. Unconfirmed Mottura and Goelst numerical capacities are withheld from public presentation. Project-specific supplier and engineering assessment remain required. Internal D01 access remains restricted.
+
 Reference: APX-RES-003. Revision D01. Research review: 21 December 2026.
 
 ## Scope and status
