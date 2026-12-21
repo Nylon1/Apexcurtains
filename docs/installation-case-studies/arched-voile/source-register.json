@@ -7,6 +7,11 @@
       "text": "Arches window - light weight voile - followed the shape of the arch -",
       "source": "Owner message with two supplied photographs",
       "interpretation": "Arched window, lightweight voile and arch-following outline confirmed. No measurements, operating method, heading or hardware model supplied."
+    },
+    {
+      "text": "Fixed voile - used a curve track with fixed gliders inside - voiles are very popular on arches for semi privacy",
+      "source": "Owner clarification in this conversation",
+      "interpretation": "Fixed treatment, curved track and fixed internal gliders confirmed. Semi-privacy is explained as a design consideration, with lighting-dependent limits rather than a guaranteed result or an invented customer brief."
     }
   ],
   "photographs": {
@@ -53,12 +58,11 @@
   "pendingOwnerFacts": [
     "Apex measuring, making and installation scope",
     "Height, width and measurement references",
-    "Whether fixed, manually drawn or otherwise operated",
-    "Heading, track model and retention arrangement"
+    "Heading, track model and exact fixing/release details"
   ],
   "limits": [
     "Do not identify the heading as wave, pencil pleat, eyelet or another construction from appearance alone.",
-    "Do not infer operation or maximum travel from a person reaching towards the heading.",
+    "The treatment is confirmed fixed. A person handling fabric does not establish a routine draw operation, movement mechanism or full operating cycle.",
     "The views do not document a full operating cycle or before-and-after sequence.",
     "Do not transfer plan-bending limits to a rising/falling arch in elevation.",
     "No measured privacy, blackout, light, thermal or acoustic result claimed.",
