@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-12-21T10:29:38.496Z",
+  "base": "http://localhost:3127",
+  "checks": [
+    "server-rendered content, noindex and no invented publication schema",
+    "225/250 gsm examples, empty-input validation, curved unknowns withheld, keyboard slider",
+    "all draft internal links return successful responses",
+    "article, default weight and ten references remain available without JavaScript",
+    "same production build returns 404 with VERCEL_ENV=production"
+  ],
+  "views": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "name": "narrow",
+      "width": 320,
+      "height": 800,
+      "overflow": false,
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "submissions": 0
+}
