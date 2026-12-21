@@ -2,8 +2,8 @@
   "caseStudy": "APX-CS-0011",
   "status": "Review draft; production unchanged",
   "checkedAt": "2026-12-21",
-  "confirmedScope": "Apex installed conventionally shaped voiles behind arches to let the openings frame the fabric",
-  "hostedBuild": "Vercel READY for de43515b047293dc97607598797faaf9e691accf",
+  "confirmedScope": "Apex installed drawable rectangular voiles on level tracks concealed behind the arches; all five images belong to one project",
+  "hostedBuild": "Vercel READY for 4ee5dc83e4272ddf2cbfad0fca3063640592d8ca",
   "targetedLint": "passed",
   "portfolioTests": {
     "passed": 6,
@@ -19,12 +19,13 @@
   "photography": "Five original supplied images; full framing and embedded credits retained; all five photo dialogs/Escape checked",
   "consultation": "Editable Arched context; no dimensions prefilled; no enquiry submitted",
   "publicationBoundary": "Noindex/nofollow preview draft, unavailable in production and outside the 39-project gallery/sitemap; no publication date",
-  "regression": "Existing fixed arch-following voile APX-CS-0010 rechecked on the same hosted build at all three viewport widths; passed",
+  "regression": "Fixed arch-following case APX-CS-0010 is unchanged; its prior shared-build browser checks remain recorded separately.",
   "limits": [
-    "Rectangular construction/level track alignment and operation await confirmation",
-    "Whether all five images belong to one project awaits owner confirmation before publication",
+    "Control method, heading, track models, dimensions and measuring/manufacturing scope remain unrecorded",
     "No dimensions, product identity, universal recess size, privacy guarantee or fabrication scope invented",
     "No new Lighthouse/field-performance result or physical-phone test claimed",
     "APX-CS-0009 remains internal and unregistered"
-  ]
+  ],
+  "projectAssociation": "All five photographs owner-confirmed as one project",
+  "specificationRows": 7
 }
