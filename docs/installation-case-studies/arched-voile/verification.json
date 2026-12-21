@@ -1,0 +1,31 @@
+{
+  "caseStudy": "APX-CS-0010",
+  "status": "Review draft; production unchanged",
+  "checkedAt": "2026-12-21",
+  "confirmedSolution": "Lightweight fixed voile on a curved track with fixed gliders inside, following the arch",
+  "localBaselineBuild": "passed before owner fixed-glider clarification",
+  "finalHostedBuild": "Vercel READY for 9e89103b6e60b950276406e193a1033cd3aeb0c5",
+  "targetedLint": "passed",
+  "portfolioTests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "responsiveWidths": [
+    1440,
+    390,
+    360
+  ],
+  "browserEvidence": "browser-review.json",
+  "accessibility": "No main-content WCAG 2 A/AA or WCAG 2.1 AA violations found",
+  "photography": "Two original supplied images, full framing and black borders retained; both photo dialogs and Escape checked; no invented motion or before/after sequence",
+  "consultation": "Editable Arched context; no dimensions prefilled; no enquiry sent",
+  "manufacturerEvidence": "manufacturer-verification.json",
+  "publicationBoundary": "Draft noindex/nofollow, blocked in production, absent from the 39-project gallery/sitemap; no publication date",
+  "withheldProject": "APX-CS-0009 remains internal and unregistered",
+  "limitations": [
+    "Emulated mobile, not physical-phone testing",
+    "No new field-performance or Lighthouse result claimed",
+    "Dimensions, heading, actual track model, exact fixing/release detail and Apex service scope remain unrecorded",
+    "Manufacturer research does not identify installed hardware or assign a numerical limit"
+  ]
+}
