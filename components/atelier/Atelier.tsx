@@ -68,24 +68,26 @@ type Step = (typeof steps)[number]["id"];
 
 export default function Atelier({
   initialJobs = [],
+  initialSelection,
   demo = false,
 }: {
   initialJobs?: Job[];
+  initialSelection?: { job: Job; assets: Asset[]; deliveries: Delivery[] };
   demo?: boolean;
 }) {
   const [jobs, setJobs] = useState(initialJobs),
-    [job, setJob] = useState<Job | null>(() => (demo ? sampleJob() : null)),
+    [job, setJob] = useState<Job | null>(() => (demo ? sampleJob() : initialSelection?.job ?? null)),
     [draft, setDraft] = useState<JobData | null>(() =>
-      demo ? sampleJob().data : null,
+      demo ? sampleJob().data : initialSelection?.job.data ?? null,
     );
   const [saved, setSaved] = useState(() =>
-      demo ? JSON.stringify(sampleJob().data) : "",
+      demo ? JSON.stringify(sampleJob().data) : initialSelection ? JSON.stringify(initialSelection.job.data) : "",
     ),
-    [assets, setAssets] = useState<Asset[]>([]),
-    [deliveries, setDeliveries] = useState<Delivery[]>([]);
+    [assets, setAssets] = useState<Asset[]>(initialSelection?.assets ?? []),
+    [deliveries, setDeliveries] = useState<Delivery[]>(initialSelection?.deliveries ?? []);
   const [step, setStep] = useState<Step>("customer"),
     [windowId, setWindowId] = useState(() =>
-      demo ? sampleJob().data.windows[0].id : "",
+      demo ? sampleJob().data.windows[0].id : initialSelection?.job.data.windows[0]?.id ?? "",
     );
   const [search, setSearch] = useState(""),
     [busy, setBusy] = useState(false),
@@ -941,6 +943,7 @@ export default function Atelier({
                           true,
                         )}
                         {jf("surveyDate", "Survey date", "date")}
+                        {jf("surveyTime", "Consultation time (London)", "time")}
                         {jf(
                           "fittingDate",
                           "Fitting appointment",

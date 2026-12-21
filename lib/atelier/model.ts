@@ -126,6 +126,7 @@ export const jobDataSchema = z.object({
   fitterEmail: text(254),
   surveyor: text(150),
   surveyDate: text(30),
+  surveyTime: text(10),
   fittingDate: text(60),
   accessNotes: text(2000),
   extraTools: text(1500),
