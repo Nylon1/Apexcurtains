@@ -1,0 +1,42 @@
+[
+  {
+    "source": "4-Photo-4.jpg",
+    "target": "voiles-behind-arch-paired-dressing.webp",
+    "width": 789,
+    "height": 1280,
+    "bytes": 56292,
+    "sourceSha256": "9c05cbeb887dd337a1ed86b6f0ef9e83c82597ae12f68ac41fa878e1a9e85368"
+  },
+  {
+    "source": "5-Photo-5.jpg",
+    "target": "voiles-behind-arch-tie-detail.webp",
+    "width": 825,
+    "height": 1280,
+    "bytes": 45886,
+    "sourceSha256": "fedec40ae701ef5772766c4654b6c1cc938af9e2c8af7c3050dccb95aca7147e"
+  },
+  {
+    "source": "2-Photo-2.jpg",
+    "target": "voiles-behind-arch-fitting.webp",
+    "width": 711,
+    "height": 1280,
+    "bytes": 81892,
+    "sourceSha256": "45ffbee12d03e0464921678690a5fe4c87cf982ccc6af6fe24437e37f064bb22"
+  },
+  {
+    "source": "1-Photo-1.jpg",
+    "target": "voiles-behind-arches-room.webp",
+    "width": 831,
+    "height": 1280,
+    "bytes": 84328,
+    "sourceSha256": "3282c224377cb2105e1c7d864dd3099817792a935f8b8fcb377e5f206bf2367d"
+  },
+  {
+    "source": "3-Photo-3.jpg",
+    "target": "voiles-behind-arch-interior.webp",
+    "width": 804,
+    "height": 1280,
+    "bytes": 73580,
+    "sourceSha256": "a6c5d841fc41958b46eb9e19a83be77f066958f613a662d164f3c0abe2372026"
+  }
+]
