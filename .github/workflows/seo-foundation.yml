@@ -82,6 +82,9 @@ jobs:
       - name: Journal website publication boundaries
         run: npm run test:journal-website
 
+      - name: Engineering draft calculations and publication boundaries
+        run: npm run test:engineering-draft
+
       - name: Production build
         run: npm run build
 

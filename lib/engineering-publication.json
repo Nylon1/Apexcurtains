@@ -1,0 +1,11 @@
+{
+  "reference": "APX-RES-003",
+  "revision": "P01",
+  "approved": true,
+  "publishedAt": "2026-12-21",
+  "authorisation": "Publish all drafts",
+  "edition": "Preliminary public research edition",
+  "limits": "Authorisation covers editorial publication, not approval of an installed system or construction specification. Unconfirmed Mottura and Goelst numerical capacities are withheld. Supplier confirmation and project-specific structural, electrical, access and installation assessment remain required.",
+  "internalDraft": "/advice/drafts/oversized-curtain-engineering",
+  "baseline": "apex-publications-pre-release-2026-12-21"
+}

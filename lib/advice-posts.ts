@@ -1,4 +1,5 @@
 import { createClient } from "@supabase/supabase-js";
+import { withEngineeringArticle } from "@/lib/engineering-article";
 
 export type AdvicePost = {
   id: string;
@@ -43,5 +44,5 @@ export async function getAdvicePosts(
     return [];
   }
 
-  return (data || []).filter((post) => !RETIRED_ADVICE_SLUGS.has(post.slug));
+  return withEngineeringArticle((data || []).filter((post) => !RETIRED_ADVICE_SLUGS.has(post.slug))) as AdvicePost[];
 }
