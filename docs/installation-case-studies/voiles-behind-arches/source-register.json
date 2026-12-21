@@ -1,0 +1,68 @@
+{
+  "reference": "APX-CS-0011",
+  "slug": "voiles-behind-decorative-arches",
+  "status": "Review draft; publication not authorised",
+  "ownerConfirmations": [
+    {
+      "text": "These arches - we installed the voiles behind as normally shaped curtains - but created the illusion of arched shaped - if there is space behind arch - this is the best method -",
+      "source": "Owner message with five photographs",
+      "interpretation": "Apex installation, voiles positioned behind the arches using conventional curtain shapes, architectural framing creates apparent arch shape, preferred subject to available rear space. Rectangular construction, level track alignment, operation and single-project relationship requested separately rather than inferred."
+    }
+  ],
+  "photographs": {
+    "attachmentFolder": "DE6B7F3F-0672-4D87-8DB7-08C677F266C8",
+    "attachments": [
+      "1-Photo-1.jpg",
+      "2-Photo-2.jpg",
+      "3-Photo-3.jpg",
+      "4-Photo-4.jpg",
+      "5-Photo-5.jpg"
+    ],
+    "selected": [
+      "4-Photo-4.jpg",
+      "5-Photo-5.jpg",
+      "2-Photo-2.jpg",
+      "1-Photo-1.jpg",
+      "3-Photo-3.jpg"
+    ],
+    "roles": [
+      "Dressed single arch",
+      "Gathered fabric and cord detail",
+      "Installation activity",
+      "Additional room view with three visible arches",
+      "Alternative interior view with sculpture"
+    ],
+    "processing": "Orientation and WebP conversion only; no retouching, watermark removal, upscaling, fabricated drawings or invented motion. Full source framing and embedded credits retained.",
+    "mediaRecord": "media-record.json",
+    "permission": "Owner supplied images for the continuing installation case-study programme; previous reuse approval retained. People and credited identities are not identified or assigned unrecorded roles."
+  },
+  "technicalReferences": [
+    {
+      "url": "https://www.forestgroup.com/en/support/calculation-tools",
+      "checked": "2026-12-21",
+      "supports": "Space coordination depends on the chosen tracks and curtains; available depth alone is not a universal specification.",
+      "limits": "Not a manufacturer endorsement of this installation. No product model, pocket dimension, load, clearance or operating capability assigned."
+    },
+    {
+      "route": "/arched-window-curtains",
+      "source": "lib/architectural-windows/shaped-pages.ts",
+      "supports": "Existing guidance distinguishes level support above the arch, fixed shaped arrangements and plan curves; no service page content is changed."
+    }
+  ],
+  "pendingOwnerFacts": [
+    "Standard rectangular voiles and level-track alignment",
+    "Fixed or drawing operation",
+    "Whether all five photographs belong to the same project"
+  ],
+  "limits": [
+    "No track/motor manufacturer, heading construction, dimensions, mass, fullness or lining supplied.",
+    "Apex installation confirmed; measuring and making scope not inferred.",
+    "The visible three arches in one view are not the total project aperture count.",
+    "Fitting activity is not a complete operating sequence or access-equipment approval.",
+    "A decorative style does not establish historic designation, location or building age.",
+    "No blackout, guaranteed privacy, energy, acoustic or customer satisfaction outcome invented.",
+    "Apex preferred-method statement is conditional on rear space, support, clearance and access, not a universal best-system claim.",
+    "APX-CS-0009 remains withheld and unregistered; APX-CS-0010 remains a separate review draft."
+  ],
+  "publication": "Draft noindex/nofollow in preview, blocked in production, excluded from the 39-project gallery/sitemap. No publication date."
+}

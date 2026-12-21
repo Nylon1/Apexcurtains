@@ -5,7 +5,7 @@
   "programme": {
     "target": 30,
     "priority": "Tall, double-height and oversized installations",
-    "completeReferenceDrafts": 1,
+    "completeReferenceDrafts": 2,
     "remaining": 22,
     "approvedForPublication": 8
   },
@@ -14,7 +14,7 @@
     "pagePattern": "/gallery/[existing-project-slug]",
     "reuse": "Expand existing project records in place. A newly supplied installation receives one new record. The Journal remains separate.",
     "database": "No migration or production CMS change",
-    "draft": "Eight case studies are approved and live. APX-CS-0010 is a new arched-voile review draft, unavailable in production and absent from the gallery/sitemap. The separately withheld APX-CS-0009 wave-curtain intake remains internal and unregistered."
+    "draft": "Eight case studies are approved and live. APX-CS-0010 fixed arch-following voile and APX-CS-0011 conventional voiles behind decorative arches are review drafts in PR #69, unavailable in production and absent from the gallery/sitemap. The separately withheld APX-CS-0009 remains internal and unregistered."
   },
   "editorial": {
     "summaryWords": [
